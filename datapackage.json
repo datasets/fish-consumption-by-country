@@ -1,0 +1,360 @@
+{
+  "name": "fish-consumption-by-country",
+  "title": "Fish and Seafood per Person by Country",
+  "description": "China now has as much fish and seafood per person as Japan, about 42 kg a year. In 1970 China had 4 kg and Japan 61. Fish and seafood available per person each year in about 180 countries and territories, 140 of them back to 1961.",
+  "keywords": [
+    "fish consumption by country",
+    "seafood consumption by country",
+    "fish consumption per capita",
+    "Japan fish consumption",
+    "China seafood consumption",
+    "fish eaten per person",
+    "world fish consumption",
+    "shellfish consumption"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Food and Agriculture Organization of the United Nations, FAOSTAT Food Balances (2010-)",
+      "path": "https://www.fao.org/faostat/en/#data/FBS"
+    },
+    {
+      "title": "Food and Agriculture Organization of the United Nations, FAOSTAT Food Balances (-2013, old methodology and population)",
+      "path": "https://www.fao.org/faostat/en/#data/FBSH"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "fish-per-person": {
+          "key": [
+            "year",
+            "area",
+            "series"
+          ],
+          "dateField": "year",
+          "minRows": 13000
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "fish-per-person",
+      "path": "data/fish-per-person.csv",
+      "title": "Fish and seafood available per person each year, by country and kind",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "area",
+          "series"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year."
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Country, region or group of countries."
+          },
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "The UN's three-digit code for the country or region (M49), or FAO's code for its own groups."
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "country, or group for regions, the world and other groups.",
+            "constraints": {
+              "enum": [
+                "country",
+                "group"
+              ]
+            }
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "description": "FAO's current figures (2010 onwards) or its older ones (1961 to 2013). They use different methods, so compare years within one series.",
+            "constraints": {
+              "enum": [
+                "2010 onwards",
+                "1961 to 2013"
+              ]
+            }
+          },
+          {
+            "name": "all_fish_kg",
+            "type": "number",
+            "description": "Kilograms of fish and seafood available per person in the year, all kinds together. Whole weight, with heads, bones and shells. Seaweed, whales and seals are not included."
+          },
+          {
+            "name": "freshwater_fish_kg",
+            "type": "number",
+            "description": "Kilograms per person: fish that live in fresh water for all or part of their lives, such as carp, tilapia and salmon. Blank where FAO gives no figure."
+          },
+          {
+            "name": "bottom_living_sea_fish_kg",
+            "type": "number",
+            "description": "Kilograms per person: sea fish that live near the bottom, such as cod and hake. Blank where FAO gives no figure."
+          },
+          {
+            "name": "open_water_sea_fish_kg",
+            "type": "number",
+            "description": "Kilograms per person: sea fish that live in open water, such as tuna, herring and sardines. Blank where FAO gives no figure."
+          },
+          {
+            "name": "other_sea_fish_kg",
+            "type": "number",
+            "description": "Kilograms per person: other sea fish. Blank where FAO gives no figure."
+          },
+          {
+            "name": "crustaceans_kg",
+            "type": "number",
+            "description": "Kilograms per person: prawns, crabs, lobsters and the like. Blank where FAO gives no figure."
+          },
+          {
+            "name": "squid_and_octopus_kg",
+            "type": "number",
+            "description": "Kilograms per person: squid, octopus and cuttlefish. Blank where FAO gives no figure."
+          },
+          {
+            "name": "other_shellfish_kg",
+            "type": "number",
+            "description": "Kilograms per person: other shellfish, such as oysters, mussels and clams. Blank where FAO gives no figure."
+          },
+          {
+            "name": "other_aquatic_animals_kg",
+            "type": "number",
+            "description": "Kilograms per person: other water animals, such as sea cucumbers. Blank where FAO gives no figure."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "china-and-japan",
+      "title": "China has caught up with Japan on fish: about 42 kg a person in 2024",
+      "description": "Kilograms of fish and seafood available per person each year. Japan's peak was 73 kg in 1988. The small breaks at 2010 are where FAO changed its method.",
+      "resources": [
+        "fish-per-person"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "indexof(['China', 'Japan', 'World'], datum.area) >= 0"
+          },
+          {
+            "filter": "(datum.series == '1961 to 2013' && datum.yr < 2010) || datum.series == '2010 onwards'"
+          },
+          {
+            "calculate": "toNumber(datum.all_fish_kg)",
+            "as": "kg"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "axis": {
+              "title": null,
+              "format": "d",
+              "tickCount": 7,
+              "grid": false
+            },
+            "scale": {
+              "domainMin": 1961,
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "kg",
+            "type": "quantitative",
+            "axis": {
+              "title": "Kilograms per person a year",
+              "tickCount": 5
+            },
+            "scale": {
+              "domain": [
+                0,
+                80
+              ]
+            }
+          },
+          "color": {
+            "field": "area",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "China",
+                "Japan",
+                "World"
+              ],
+              "range": [
+                "#111827",
+                "#b45309",
+                "#8b929d"
+              ]
+            },
+            "legend": {
+              "orient": "top",
+              "symbolType": "stroke",
+              "symbolStrokeWidth": 3
+            }
+          },
+          "detail": {
+            "field": "series"
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "area",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "kg",
+                  "title": "Kilograms per person",
+                  "format": ".0f"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "countries-2024",
+      "title": "Iceland has 86 kg of fish and seafood per person, four times the world average",
+      "description": "Kilograms available per person in 2024, in 13 selected countries and the world.",
+      "resources": [
+        "fish-per-person"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr == 2024 && indexof(['Iceland', 'Portugal', 'South Korea', 'Norway', 'China', 'Japan', 'Spain', 'France', 'United States', 'World', 'United Kingdom', 'Germany', 'India', 'Ethiopia'], datum.area) >= 0"
+          },
+          {
+            "calculate": "toNumber(datum.all_fish_kg)",
+            "as": "kg"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "area",
+            "type": "nominal",
+            "sort": {
+              "field": "kg",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "title": null,
+              "labelLimit": 200
+            }
+          },
+          "x": {
+            "field": "kg",
+            "type": "quantitative",
+            "axis": {
+              "title": "Kilograms per person in 2024",
+              "tickCount": 6
+            },
+            "scale": {
+              "domain": [
+                0,
+                95
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.area == 'World'",
+                  "value": "#111827"
+                },
+                "value": "#8b929d"
+              },
+              "tooltip": [
+                {
+                  "field": "area",
+                  "title": "Country"
+                },
+                {
+                  "field": "kg",
+                  "title": "Kilograms per person",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "kg",
+                "format": ".0f"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
