@@ -46,12 +46,14 @@ def read(series, folder):
     if not path.exists():
         url = BASE + inner + '.zip'
         subprocess.run(['curl', '-sSfg', '--retry', '4', '-m', '1200', '-A', UA, '-o', str(path), url], check=True)
-    rows = {}
+    rows, tonnes = {}, {}
     with zipfile.ZipFile(path) as z, z.open(inner + '.csv') as f:
         r = csv.DictReader(io.TextIOWrapper(f, 'utf-8-sig'))
         need = {'Area Code', 'Area Code (M49)', 'Area', 'Item Code', 'Element Code', 'Year', 'Unit', 'Value'}
         assert need <= set(r.fieldnames), r.fieldnames
         for row in r:
+            if row['Element Code'] == '5142' and row['Item Code'] == '2960' and row['Value'] and int(row['Area Code']) < 5000:
+                tonnes[row['Area Code'], int(row['Year'])] = float(row['Value'])     # fish for food, thousand tonnes
             if row['Element Code'] != '645' or row['Item Code'] not in ITEMS or not row['Value']:
                 continue
             assert row['Unit'] == 'kg/cap', row
@@ -63,6 +65,13 @@ def read(series, folder):
             v = float(row['Value'])
             assert 0 <= v < 700, (k, item, v)
             rows[k][item] = f'{v:.2f}'
+    # FAO repeats the last real year's fish tonnage until new data comes. Leave those years out.
+    for year in sorted({y for _, y in tonnes}, reverse=True):
+        pairs = [(t, tonnes.get((a, year - 1))) for (a, y), t in tonnes.items() if y == year and t > 20]
+        if sum(t == before for t, before in pairs) < 0.9 * len(pairs):
+            break
+        print('left out: fish figures for', year, 'repeat', year - 1)
+        rows = {k: v for k, v in rows.items() if k[0] != year}
     return rows
 
 

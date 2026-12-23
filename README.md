@@ -1,11 +1,11 @@
-China now has as much fish and seafood per person as Japan: about 42 kg a year each in 2024. In 1970 China had 4 kg and Japan 61. This dataset gives the fish and seafood available per person in about 180 countries and territories, 140 of them back to 1961, split into eight kinds.
+China now has as much fish and seafood per person as Japan: about 42 kg a year in 2021. In 1970 China had 4 kg and Japan 61. This dataset gives the fish and seafood available per person in about 180 countries and territories, 140 of them back to 1961, split into eight kinds.
 
 ## What stands out
 
-- **Japan met China coming down.** It had 73 kg a person at its peak in 1988. China drew level around 2021.
-- **The world has twice as much fish per person as in 1961.** It went from 9 kg to 20 kg. Freshwater fish such as carp and tilapia did most of it, going from 1.5 kg to 8 kg.
-- **Iceland has the most, at 86 kg.** Portugal has the most in the European Union, at 54 kg.
-- **India has more than three times what it had in 1970,** but that is still only 9 kg.
+- **Japan met China coming down.** It had 73 kg a person at its peak in 1988. China passed it in 2021.
+- **The world has twice as much fish per person as in 1961.** It went from 9 kg to about 20 kg in 2021. Freshwater fish such as carp and tilapia did most of it, going from 1.5 kg to 8 kg.
+- **Iceland has the most, at 91 kg.** Portugal has the most in the European Union, at 54 kg.
+- **India has roughly three times what it had in 1970,** but that is still only 9 kg.
 
 ## Data
 
@@ -19,6 +19,7 @@ China now has as much fish and seafood per person as Japan: about 42 kg a year e
 
 ## Caveats
 
+- **The figures stop at 2021.** FAO's file has rows for 2022 to 2024, but they repeat each country's 2021 fish tonnage and change only the population. We left them out. FAO plans to add real figures up to 2023 in June 2027.
 - **This is fish available, not fish eaten.** FAO takes what is caught and farmed, adds imports, subtracts exports, animal feed and other uses, and divides by population. It is the weight of the whole animal, with heads, bones and shells, so people eat well under these amounts.
 - **Don't join the two series without checking.** For China, Japan and the world they agree closely. For about a third of countries they differ by more than a tenth in 2012.
 - **Small places can mislead.** Visitors eat some of the fish in places such as Macao and the Maldives.
@@ -34,4 +35,4 @@ Food and Agriculture Organization of the United Nations (FAO), licensed under [C
 
 ## Upkeep
 
-Updated annually, when FAO revises its food balances. A GitHub Actions job looks every quarter, runs `python3 scripts/build.py` and a data check, and commits if the figures changed. The figures above are from FAO's release of 21 December 2026.
+Updated annually, when FAO adds new fish figures. A GitHub Actions job looks every quarter, runs `python3 scripts/build.py` and a data check, and commits if the figures changed. The figures above are from FAO's release of 21 December 2026.

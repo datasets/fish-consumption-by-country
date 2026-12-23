@@ -11,9 +11,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Afghanistan,004,country,2010 onwards,0.39,0.28,0.11,0.00,0.00,,,,
 2020,Afghanistan,004,country,2010 onwards,0.43,0.31,0.00,0.08,0.01,0.02,0.00,0.00,0.00
 2021,Afghanistan,004,country,2010 onwards,0.40,0.33,0.00,0.05,0.01,0.00,0.00,0.00,0.00
-2022,Afghanistan,004,country,2010 onwards,0.39,0.33,0.00,0.05,0.01,0.00,0.00,0.00,0.00
-2023,Afghanistan,004,country,2010 onwards,0.38,0.32,0.00,0.05,0.01,0.00,0.00,0.00,0.00
-2024,Afghanistan,004,country,2010 onwards,0.37,0.31,0.00,0.05,0.01,0.00,0.00,0.00,0.00
 2010,Albania,008,country,2010 onwards,6.15,0.83,0.87,2.89,0.47,0.20,0.38,0.52,0.00
 2011,Albania,008,country,2010 onwards,6.44,0.77,0.66,2.88,0.99,0.27,0.41,0.47,0.00
 2012,Albania,008,country,2010 onwards,7.13,0.66,1.47,3.35,0.18,0.75,0.41,0.32,0.00
@@ -26,9 +23,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Albania,008,country,2010 onwards,8.39,1.52,1.04,2.66,0.32,1.51,0.94,0.39,0.00
 2020,Albania,008,country,2010 onwards,8.83,1.46,1.14,3.84,0.12,1.48,0.70,0.08,0.00
 2021,Albania,008,country,2010 onwards,9.32,1.58,1.07,3.44,0.17,1.53,1.23,0.31,0.00
-2022,Albania,008,country,2010 onwards,9.39,1.59,1.08,3.46,0.17,1.54,1.24,0.31,0.00
-2023,Albania,008,country,2010 onwards,9.45,1.60,1.08,3.48,0.17,1.55,1.25,0.31,0.00
-2024,Albania,008,country,2010 onwards,9.51,1.61,1.09,3.51,0.17,1.56,1.26,0.31,0.00
 2010,Algeria,012,country,2010 onwards,3.90,0.05,0.38,2.97,0.38,0.08,0.03,0.01,
 2011,Algeria,012,country,2010 onwards,4.04,0.06,0.42,3.05,0.37,0.10,0.04,0.02,
 2012,Algeria,012,country,2010 onwards,4.08,0.35,0.44,2.95,0.15,0.13,0.05,0.01,0.00
@@ -41,9 +35,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Algeria,012,country,2010 onwards,3.85,0.19,0.31,2.92,0.29,0.09,0.03,0.01,0.00
 2020,Algeria,012,country,2010 onwards,3.02,0.13,0.37,2.41,0.01,0.08,0.02,0.00,0.00
 2021,Algeria,012,country,2010 onwards,2.83,0.07,0.36,2.28,0.02,0.08,0.03,0.00,0.00
-2022,Algeria,012,country,2010 onwards,2.79,0.07,0.36,2.24,0.02,0.08,0.03,0.00,0.00
-2023,Algeria,012,country,2010 onwards,2.75,0.07,0.35,2.21,0.02,0.08,0.03,0.00,0.00
-2024,Algeria,012,country,2010 onwards,2.71,0.07,0.35,2.18,0.02,0.07,0.03,0.00,0.00
 2010,Angola,024,country,2010 onwards,15.78,0.61,5.23,7.68,2.06,0.10,0.08,0.03,0.00
 2011,Angola,024,country,2010 onwards,19.61,0.79,5.75,10.25,2.54,0.16,0.09,0.03,0.00
 2012,Angola,024,country,2010 onwards,23.63,0.63,6.08,13.76,2.86,0.16,0.09,0.04,0.00
@@ -56,9 +47,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Angola,024,country,2010 onwards,13.92,0.64,2.61,9.61,1.02,0.01,0.03,0.01,0.00
 2020,Angola,024,country,2010 onwards,11.07,0.37,2.55,7.39,0.74,0.01,0.01,0.00,0.00
 2021,Angola,024,country,2010 onwards,15.26,0.80,4.02,9.90,0.48,0.01,0.04,0.01,0.00
-2022,Angola,024,country,2010 onwards,14.79,0.77,3.90,9.60,0.47,0.01,0.04,0.01,0.00
-2023,Angola,024,country,2010 onwards,14.34,0.75,3.78,9.31,0.45,0.01,0.04,0.01,0.00
-2024,Angola,024,country,2010 onwards,13.91,0.73,3.67,9.03,0.44,0.01,0.03,0.01,0.00
 2010,Antigua and Barbuda,028,country,2010 onwards,54.26,0.78,7.73,9.77,19.01,6.61,0.32,10.06,
 2011,Antigua and Barbuda,028,country,2010 onwards,55.81,0.83,6.60,12.41,21.12,7.21,0.34,7.31,
 2012,Antigua and Barbuda,028,country,2010 onwards,56.03,1.34,6.35,14.64,19.95,5.92,0.32,7.51,
@@ -71,9 +59,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Antigua and Barbuda,028,country,2010 onwards,55.68,1.18,4.26,11.10,25.19,6.73,0.43,6.80,
 2020,Antigua and Barbuda,028,country,2010 onwards,51.92,1.12,3.02,10.21,22.77,6.72,0.30,7.78,
 2021,Antigua and Barbuda,028,country,2010 onwards,53.27,1.94,4.23,11.22,20.04,7.76,0.33,7.75,
-2022,Antigua and Barbuda,028,country,2010 onwards,52.98,1.93,4.21,11.16,19.93,7.72,0.33,7.70,
-2023,Antigua and Barbuda,028,country,2010 onwards,52.71,1.92,4.19,11.10,19.83,7.68,0.33,7.67,
-2024,Antigua and Barbuda,028,country,2010 onwards,52.46,1.91,4.17,11.05,19.73,7.65,0.33,7.63,
 2010,Argentina,032,country,2010 onwards,5.72,0.13,2.12,1.52,0.03,0.26,0.82,0.84,0.00
 2011,Argentina,032,country,2010 onwards,5.88,0.16,2.27,1.70,0.01,0.22,0.63,0.90,0.00
 2012,Argentina,032,country,2010 onwards,5.73,0.23,2.56,1.43,0.00,0.13,0.68,0.70,0.00
@@ -86,9 +71,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Argentina,032,country,2010 onwards,6.81,0.22,3.43,1.04,0.01,1.17,0.29,0.64,0.00
 2020,Argentina,032,country,2010 onwards,7.12,0.29,2.84,1.32,0.00,1.27,0.53,0.88,0.00
 2021,Argentina,032,country,2010 onwards,7.15,0.42,2.70,1.23,0.00,1.36,0.28,1.16,0.00
-2022,Argentina,032,country,2010 onwards,7.13,0.42,2.69,1.23,0.00,1.36,0.28,1.16,0.00
-2023,Argentina,032,country,2010 onwards,7.11,0.42,2.69,1.23,0.00,1.35,0.28,1.15,0.00
-2024,Argentina,032,country,2010 onwards,7.09,0.42,2.68,1.22,0.00,1.35,0.27,1.15,0.00
 2010,Armenia,051,country,2010 onwards,2.63,1.45,0.11,0.97,0.07,0.01,0.01,0.01,0.00
 2011,Armenia,051,country,2010 onwards,3.27,1.49,0.12,1.47,0.17,0.01,0.00,0.01,0.01
 2012,Armenia,051,country,2010 onwards,3.47,1.95,0.04,1.05,0.39,0.02,0.01,0.01,0.00
@@ -101,9 +83,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Armenia,051,country,2010 onwards,5.49,4.36,0.05,0.60,0.19,0.25,0.00,0.04,0.00
 2020,Armenia,051,country,2010 onwards,4.49,2.87,0.05,1.14,0.10,0.28,0.01,0.04,0.00
 2021,Armenia,051,country,2010 onwards,4.99,3.33,0.06,1.02,0.13,0.36,0.01,0.07,0.00
-2022,Armenia,051,country,2010 onwards,4.97,3.32,0.06,1.02,0.13,0.36,0.01,0.07,0.00
-2023,Armenia,051,country,2010 onwards,4.86,3.25,0.06,1.00,0.12,0.35,0.01,0.07,0.00
-2024,Armenia,051,country,2010 onwards,4.81,3.22,0.06,0.99,0.12,0.35,0.01,0.07,0.00
 2010,Australia,036,country,2010 onwards,27.82,2.28,8.63,4.48,2.60,5.31,0.81,3.30,0.42
 2011,Australia,036,country,2010 onwards,27.31,2.47,8.09,4.64,2.39,5.15,0.77,3.31,0.49
 2012,Australia,036,country,2010 onwards,26.87,3.95,7.10,4.83,2.14,4.79,1.07,2.81,0.18
@@ -116,9 +95,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Australia,036,country,2010 onwards,24.26,4.18,5.55,5.45,1.83,3.62,1.14,2.43,0.07
 2020,Australia,036,country,2010 onwards,23.61,3.91,5.25,5.41,1.89,3.70,0.99,2.06,0.39
 2021,Australia,036,country,2010 onwards,24.70,4.45,5.38,5.14,2.05,3.77,1.17,2.66,0.08
-2022,Australia,036,country,2010 onwards,24.47,4.41,5.33,5.09,2.03,3.73,1.16,2.64,0.08
-2023,Australia,036,country,2010 onwards,24.24,4.37,5.28,5.04,2.01,3.70,1.15,2.61,0.08
-2024,Australia,036,country,2010 onwards,24.00,4.32,5.23,4.99,1.99,3.66,1.14,2.59,0.08
 2010,Austria,040,country,2010 onwards,13.61,3.93,2.69,3.92,0.82,1.31,0.16,0.72,0.06
 2011,Austria,040,country,2010 onwards,14.32,4.16,2.84,4.54,0.76,1.14,0.16,0.66,0.06
 2012,Austria,040,country,2010 onwards,13.79,4.13,2.84,4.26,0.78,1.05,0.22,0.48,0.03
@@ -131,9 +107,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Austria,040,country,2010 onwards,14.49,4.32,2.80,3.70,0.79,2.07,0.28,0.52,0.02
 2020,Austria,040,country,2010 onwards,13.10,3.83,2.54,3.54,0.69,1.80,0.23,0.45,0.01
 2021,Austria,040,country,2010 onwards,14.38,4.14,2.49,4.50,0.56,1.89,0.25,0.53,0.02
-2022,Austria,040,country,2010 onwards,14.23,4.10,2.46,4.45,0.55,1.87,0.24,0.53,0.02
-2023,Austria,040,country,2010 onwards,14.12,4.07,2.44,4.42,0.55,1.86,0.24,0.52,0.02
-2024,Austria,040,country,2010 onwards,14.14,4.07,2.44,4.43,0.55,1.86,0.24,0.52,0.02
 2010,Azerbaijan,031,country,2010 onwards,2.22,0.68,0.13,1.26,0.10,0.03,0.00,0.01,0.00
 2011,Azerbaijan,031,country,2010 onwards,2.17,0.17,0.12,1.79,0.04,0.04,0.00,0.00,0.00
 2012,Azerbaijan,031,country,2010 onwards,2.33,0.15,0.19,1.20,0.75,0.03,0.00,0.00,0.00
@@ -146,9 +119,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Azerbaijan,031,country,2010 onwards,2.05,0.77,0.26,0.95,0.03,0.04,0.00,0.01,0.00
 2020,Azerbaijan,031,country,2010 onwards,2.11,0.67,0.22,1.10,0.06,0.05,0.00,0.01,0.00
 2021,Azerbaijan,031,country,2010 onwards,2.15,0.68,0.16,1.13,0.11,0.05,0.01,0.01,0.00
-2022,Azerbaijan,031,country,2010 onwards,2.14,0.67,0.16,1.13,0.11,0.05,0.01,0.01,0.00
-2023,Azerbaijan,031,country,2010 onwards,2.14,0.67,0.16,1.12,0.11,0.05,0.01,0.01,0.00
-2024,Azerbaijan,031,country,2010 onwards,2.13,0.67,0.16,1.12,0.11,0.05,0.01,0.01,0.00
 2010,Bahamas,044,country,2010 onwards,28.81,0.86,3.46,10.87,1.88,10.36,0.15,1.09,0.15
 2011,Bahamas,044,country,2010 onwards,29.24,0.86,3.74,12.07,1.64,9.96,0.14,0.82,0.01
 2012,Bahamas,044,country,2010 onwards,29.58,0.84,3.02,13.07,1.42,9.33,0.18,1.72,0.00
@@ -161,15 +131,9 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Bahamas,044,country,2010 onwards,27.00,2.11,2.81,9.68,1.26,9.96,0.43,0.75,0.01
 2020,Bahamas,044,country,2010 onwards,24.08,2.51,0.96,9.20,0.70,9.78,0.08,0.84,0.01
 2021,Bahamas,044,country,2010 onwards,29.80,3.08,2.46,11.48,1.74,9.52,0.37,1.05,0.08
-2022,Bahamas,044,country,2010 onwards,29.71,3.07,2.46,11.45,1.74,9.50,0.37,1.05,0.08
-2023,Bahamas,044,country,2010 onwards,29.57,3.06,2.45,11.39,1.73,9.45,0.37,1.04,0.08
-2024,Bahamas,044,country,2010 onwards,29.43,3.04,2.43,11.34,1.72,9.41,0.37,1.04,0.08
 2019,Bahrain,048,country,2010 onwards,19.63,5.84,7.18,3.84,1.76,0.36,0.16,0.28,0.21
 2020,Bahrain,048,country,2010 onwards,20.99,4.89,7.19,5.87,2.41,0.15,0.13,0.32,0.03
 2021,Bahrain,048,country,2010 onwards,19.83,4.74,6.92,5.46,2.08,0.18,0.26,0.19,0.01
-2022,Bahrain,048,country,2010 onwards,19.42,4.65,6.77,5.35,2.04,0.17,0.25,0.18,0.01
-2023,Bahrain,048,country,2010 onwards,18.97,4.54,6.62,5.23,1.99,0.17,0.25,0.18,0.01
-2024,Bahrain,048,country,2010 onwards,18.53,4.43,6.46,5.10,1.94,0.17,0.24,0.17,0.01
 2010,Bangladesh,050,country,2010 onwards,19.38,15.36,0.58,0.50,1.49,1.46,0.00,0.00,0.00
 2011,Bangladesh,050,country,2010 onwards,19.70,16.69,0.59,0.49,0.73,1.21,0.00,0.00,0.00
 2012,Bangladesh,050,country,2010 onwards,20.68,17.12,0.61,0.48,1.06,1.41,0.00,0.00,0.00
@@ -182,9 +146,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Bangladesh,050,country,2010 onwards,26.60,22.37,0.57,0.53,1.87,1.25,0.00,0.00,0.00
 2020,Bangladesh,050,country,2010 onwards,27.07,22.78,0.60,0.49,1.90,1.30,0.00,0.00,0.00
 2021,Bangladesh,050,country,2010 onwards,27.59,23.22,0.71,0.57,1.77,1.33,0.00,0.01,0.00
-2022,Bangladesh,050,country,2010 onwards,27.31,22.98,0.70,0.56,1.75,1.32,0.00,0.01,0.00
-2023,Bangladesh,050,country,2010 onwards,26.98,22.70,0.69,0.55,1.73,1.30,0.00,0.01,0.00
-2024,Bangladesh,050,country,2010 onwards,26.66,22.43,0.69,0.55,1.70,1.29,0.00,0.01,0.00
 2010,Barbados,052,country,2010 onwards,39.25,0.86,3.71,22.10,9.88,1.91,0.11,0.69,
 2011,Barbados,052,country,2010 onwards,39.09,0.83,2.64,20.66,12.02,1.97,0.29,0.69,
 2012,Barbados,052,country,2010 onwards,39.28,0.97,3.34,19.87,12.42,1.84,0.18,0.66,
@@ -197,9 +158,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Barbados,052,country,2010 onwards,42.05,1.26,1.47,24.60,10.21,3.60,0.38,0.53,0.01
 2020,Barbados,052,country,2010 onwards,42.69,2.08,0.96,28.67,8.50,1.82,0.43,0.21,0.02
 2021,Barbados,052,country,2010 onwards,43.19,2.24,1.86,29.59,6.00,2.09,0.40,1.00,0.02
-2022,Barbados,052,country,2010 onwards,43.17,2.23,1.86,29.58,5.99,2.09,0.40,1.00,0.02
-2023,Barbados,052,country,2010 onwards,43.16,2.23,1.86,29.57,5.99,2.09,0.40,1.00,0.02
-2024,Barbados,052,country,2010 onwards,43.14,2.23,1.86,29.56,5.99,2.09,0.40,1.00,0.02
 2010,Belarus,112,country,2010 onwards,16.85,4.16,2.81,7.79,1.77,0.12,0.20,0.01,0.00
 2011,Belarus,112,country,2010 onwards,14.46,3.25,2.22,7.29,1.45,0.07,0.16,0.01,0.00
 2012,Belarus,112,country,2010 onwards,15.20,3.64,2.81,7.16,1.29,0.07,0.09,0.14,0.00
@@ -212,9 +170,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Belarus,112,country,2010 onwards,12.04,2.38,2.24,6.18,0.28,0.25,0.11,0.59,0.01
 2020,Belarus,112,country,2010 onwards,11.88,2.56,2.79,5.03,0.42,0.73,0.15,0.19,0.00
 2021,Belarus,112,country,2010 onwards,10.88,2.59,2.12,4.99,0.16,0.56,0.06,0.40,0.00
-2022,Belarus,112,country,2010 onwards,10.97,2.61,2.14,5.03,0.16,0.57,0.06,0.40,0.00
-2023,Belarus,112,country,2010 onwards,11.04,2.62,2.15,5.06,0.16,0.57,0.06,0.40,0.00
-2024,Belarus,112,country,2010 onwards,11.11,2.64,2.16,5.10,0.16,0.58,0.06,0.41,0.00
 2010,Belgium,056,country,2010 onwards,25.40,6.03,6.14,4.05,1.22,3.36,0.03,4.44,0.13
 2011,Belgium,056,country,2010 onwards,26.11,6.30,6.77,4.49,0.81,3.40,0.15,4.11,0.07
 2012,Belgium,056,country,2010 onwards,25.10,6.59,7.07,4.25,0.68,2.41,0.22,3.82,0.06
@@ -227,9 +182,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Belgium,056,country,2010 onwards,24.40,7.20,7.48,4.28,0.61,1.62,0.31,2.90,0.02
 2020,Belgium,056,country,2010 onwards,22.26,6.57,6.45,4.19,0.63,1.28,0.32,2.80,0.02
 2021,Belgium,056,country,2010 onwards,24.43,7.08,7.62,3.76,0.56,1.91,0.35,3.13,0.02
-2022,Belgium,056,country,2010 onwards,24.28,7.04,7.58,3.73,0.55,1.90,0.35,3.11,0.02
-2023,Belgium,056,country,2010 onwards,24.14,7.00,7.53,3.71,0.55,1.89,0.35,3.09,0.02
-2024,Belgium,056,country,2010 onwards,24.08,6.98,7.52,3.70,0.55,1.89,0.35,3.08,0.02
 2010,Belize,084,country,2010 onwards,15.33,1.91,1.37,6.77,0.46,2.45,0.07,2.22,0.07
 2011,Belize,084,country,2010 onwards,14.39,0.02,1.63,5.51,0.88,3.10,0.09,2.95,0.21
 2012,Belize,084,country,2010 onwards,14.28,0.21,1.26,5.22,1.01,2.95,0.07,3.39,0.17
@@ -242,9 +194,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Belize,084,country,2010 onwards,17.93,0.17,1.06,6.31,0.93,1.13,0.03,8.29,0.01
 2020,Belize,084,country,2010 onwards,17.81,0.17,0.84,6.64,0.73,1.63,0.01,7.74,0.05
 2021,Belize,084,country,2010 onwards,17.70,0.25,0.81,6.49,0.70,1.97,0.02,7.42,0.03
-2022,Belize,084,country,2010 onwards,17.37,0.25,0.79,6.37,0.69,1.93,0.02,7.28,0.03
-2023,Belize,084,country,2010 onwards,17.02,0.24,0.78,6.24,0.67,1.89,0.02,7.13,0.03
-2024,Belize,084,country,2010 onwards,16.77,0.24,0.77,6.16,0.67,1.86,0.02,7.03,0.03
 2010,Benin,204,country,2010 onwards,13.01,5.20,0.54,1.05,5.91,0.32,0.00,0.00,0.00
 2011,Benin,204,country,2010 onwards,12.76,4.89,0.54,0.64,6.31,0.33,0.00,0.05,0.00
 2012,Benin,204,country,2010 onwards,12.37,2.49,0.67,1.26,7.71,0.24,0.00,0.00,0.00
@@ -257,15 +206,9 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Benin,204,country,2010 onwards,16.03,2.64,1.67,10.30,1.16,0.26,0.00,0.00,0.00
 2020,Benin,204,country,2010 onwards,15.81,2.33,1.84,10.39,0.99,0.26,0.00,0.00,0.00
 2021,Benin,204,country,2010 onwards,15.29,2.51,1.55,9.62,1.35,0.25,0.00,0.00,0.00
-2022,Benin,204,country,2010 onwards,14.90,2.45,1.51,9.38,1.32,0.25,0.00,0.00,0.00
-2023,Benin,204,country,2010 onwards,14.53,2.39,1.47,9.15,1.28,0.24,0.00,0.00,0.00
-2024,Benin,204,country,2010 onwards,14.18,2.33,1.44,8.92,1.25,0.24,0.00,0.00,0.00
 2019,Bhutan,064,country,2010 onwards,6.40,2.54,0.05,0.04,3.77,0.00,0.00,0.00,0.00
 2020,Bhutan,064,country,2010 onwards,5.71,2.49,,0.26,2.93,0.02,,0.00,
 2021,Bhutan,064,country,2010 onwards,6.35,2.70,,0.03,3.60,0.02,,0.00,
-2022,Bhutan,064,country,2010 onwards,6.30,2.68,,0.03,3.57,0.02,,0.00,
-2023,Bhutan,064,country,2010 onwards,6.26,2.66,,0.03,3.55,0.02,,0.00,
-2024,Bhutan,064,country,2010 onwards,6.22,2.64,,0.03,3.53,0.02,,0.00,
 2010,Bolivia,068,country,2010 onwards,1.78,0.70,0.00,0.42,0.62,0.00,0.00,0.03,
 2011,Bolivia,068,country,2010 onwards,2.24,0.73,0.00,0.69,0.80,0.00,0.00,0.02,
 2012,Bolivia,068,country,2010 onwards,2.18,0.74,0.04,0.60,0.79,0.00,0.00,0.01,0.00
@@ -278,9 +221,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Bolivia,068,country,2010 onwards,2.82,1.02,0.00,0.49,1.29,0.01,0.00,0.01,0.00
 2020,Bolivia,068,country,2010 onwards,2.67,0.96,0.00,0.47,1.23,0.01,0.00,0.01,0.00
 2021,Bolivia,068,country,2010 onwards,2.18,0.97,0.00,0.26,0.93,0.01,0.00,0.01,
-2022,Bolivia,068,country,2010 onwards,2.15,0.95,0.00,0.26,0.92,0.01,0.00,0.01,
-2023,Bolivia,068,country,2010 onwards,2.12,0.94,0.00,0.26,0.91,0.01,0.00,0.01,
-2024,Bolivia,068,country,2010 onwards,2.09,0.93,0.00,0.25,0.90,0.01,0.00,0.01,
 2010,Bosnia and Herzegovina,070,country,2010 onwards,5.42,1.45,0.81,1.94,1.01,0.02,0.13,0.07,0.00
 2011,Bosnia and Herzegovina,070,country,2010 onwards,4.77,0.80,0.68,1.68,1.09,0.02,0.11,0.39,0.00
 2012,Bosnia and Herzegovina,070,country,2010 onwards,4.82,1.11,0.86,1.65,0.71,0.02,0.15,0.31,0.01
@@ -293,9 +233,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Bosnia and Herzegovina,070,country,2010 onwards,7.24,1.13,1.59,3.28,0.95,0.05,0.20,0.04,0.01
 2020,Bosnia and Herzegovina,070,country,2010 onwards,5.64,1.05,1.03,2.56,0.78,0.04,0.15,0.02,0.01
 2021,Bosnia and Herzegovina,070,country,2010 onwards,5.75,0.95,1.13,2.51,0.82,0.06,0.23,0.04,0.01
-2022,Bosnia and Herzegovina,070,country,2010 onwards,5.82,0.96,1.14,2.55,0.83,0.06,0.23,0.04,0.01
-2023,Bosnia and Herzegovina,070,country,2010 onwards,5.86,0.97,1.15,2.56,0.83,0.06,0.24,0.04,0.01
-2024,Bosnia and Herzegovina,070,country,2010 onwards,5.90,0.97,1.16,2.58,0.84,0.06,0.24,0.04,0.01
 2010,Botswana,072,country,2010 onwards,3.68,0.08,0.42,2.90,0.24,0.04,0.00,0.00,0.00
 2011,Botswana,072,country,2010 onwards,2.92,0.18,0.38,2.07,0.20,0.07,0.00,0.00,0.00
 2012,Botswana,072,country,2010 onwards,4.70,0.37,0.29,3.20,0.64,0.03,0.00,0.16,0.00
@@ -308,9 +245,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Botswana,072,country,2010 onwards,2.60,0.15,0.28,2.07,0.05,0.04,0.00,0.02,0.00
 2020,Botswana,072,country,2010 onwards,4.06,0.17,0.36,3.34,0.05,0.07,0.01,0.04,0.00
 2021,Botswana,072,country,2010 onwards,2.29,0.14,0.40,1.54,0.09,0.04,0.01,0.06,0.02
-2022,Botswana,072,country,2010 onwards,2.26,0.14,0.39,1.52,0.08,0.04,0.01,0.06,0.02
-2023,Botswana,072,country,2010 onwards,2.22,0.13,0.39,1.49,0.08,0.04,0.01,0.06,0.02
-2024,Botswana,072,country,2010 onwards,2.18,0.13,0.38,1.47,0.08,0.04,0.01,0.06,0.02
 2010,Brazil,076,country,2010 onwards,8.71,3.14,3.17,0.88,0.64,0.66,0.03,0.18,0.00
 2011,Brazil,076,country,2010 onwards,9.26,3.20,3.68,0.87,0.64,0.64,0.03,0.19,0.00
 2012,Brazil,076,country,2010 onwards,9.74,3.73,3.50,0.96,0.66,0.65,0.04,0.20,0.00
@@ -323,9 +257,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Brazil,076,country,2010 onwards,8.38,4.38,2.28,0.83,0.19,0.52,0.05,0.13,0.00
 2020,Brazil,076,country,2010 onwards,7.99,4.47,1.97,0.68,0.14,0.56,0.04,0.12,0.00
 2021,Brazil,076,country,2010 onwards,8.25,4.53,2.06,0.78,0.10,0.63,0.04,0.11,0.00
-2022,Brazil,076,country,2010 onwards,8.22,4.51,2.05,0.78,0.10,0.63,0.04,0.11,0.00
-2023,Brazil,076,country,2010 onwards,8.18,4.50,2.04,0.77,0.10,0.63,0.04,0.11,0.00
-2024,Brazil,076,country,2010 onwards,8.15,4.48,2.03,0.77,0.10,0.62,0.04,0.11,0.00
 2010,Bulgaria,100,country,2010 onwards,6.45,2.40,0.66,2.67,0.17,0.12,0.06,0.36,0.01
 2011,Bulgaria,100,country,2010 onwards,5.72,1.66,0.74,2.75,0.25,0.16,0.08,0.08,0.01
 2012,Bulgaria,100,country,2010 onwards,5.79,1.85,0.82,2.58,0.23,0.14,0.10,0.04,0.02
@@ -338,9 +269,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Bulgaria,100,country,2010 onwards,7.26,2.15,1.32,2.75,0.22,0.17,0.19,0.40,0.05
 2020,Bulgaria,100,country,2010 onwards,6.35,2.00,1.13,1.97,0.26,0.17,0.19,0.58,0.06
 2021,Bulgaria,100,country,2010 onwards,7.09,2.04,1.29,2.41,0.31,0.16,0.30,0.52,0.06
-2022,Bulgaria,100,country,2010 onwards,7.15,2.06,1.30,2.43,0.31,0.16,0.30,0.53,0.06
-2023,Bulgaria,100,country,2010 onwards,7.18,2.07,1.31,2.44,0.31,0.16,0.30,0.53,0.06
-2024,Bulgaria,100,country,2010 onwards,7.22,2.08,1.32,2.45,0.31,0.16,0.31,0.53,0.06
 2010,Burkina Faso,854,country,2010 onwards,5.12,0.69,0.00,2.83,1.54,0.04,0.00,0.01,
 2011,Burkina Faso,854,country,2010 onwards,6.51,0.80,0.00,2.74,2.92,0.04,0.00,0.00,
 2012,Burkina Faso,854,country,2010 onwards,6.63,1.02,0.00,2.66,2.89,0.05,0.00,0.01,
@@ -353,9 +281,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Burkina Faso,854,country,2010 onwards,9.04,1.36,0.00,5.63,2.02,0.03,,0.00,
 2020,Burkina Faso,854,country,2010 onwards,10.29,1.43,0.01,6.43,2.31,0.10,,0.00,0.00
 2021,Burkina Faso,854,country,2010 onwards,10.98,1.46,0.01,6.94,2.43,0.13,,0.00,0.01
-2022,Burkina Faso,854,country,2010 onwards,10.73,1.43,0.01,6.78,2.37,0.13,,0.00,0.01
-2023,Burkina Faso,854,country,2010 onwards,10.49,1.40,0.01,6.63,2.32,0.13,,0.00,0.01
-2024,Burkina Faso,854,country,2010 onwards,10.25,1.36,0.01,6.48,2.27,0.12,,0.00,0.01
 2010,Cabo Verde,132,country,2010 onwards,13.49,0.04,2.68,8.65,1.34,0.20,0.03,0.56,0.00
 2011,Cabo Verde,132,country,2010 onwards,12.59,0.10,2.64,7.05,1.65,0.27,0.25,0.61,0.00
 2012,Cabo Verde,132,country,2010 onwards,12.76,0.16,2.80,6.56,2.32,0.19,0.24,0.49,0.00
@@ -368,9 +293,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Cabo Verde,132,country,2010 onwards,12.48,0.70,4.41,4.98,0.61,0.70,0.39,0.69,0.01
 2020,Cabo Verde,132,country,2010 onwards,10.99,0.13,3.66,5.04,1.20,0.40,0.24,0.30,0.01
 2021,Cabo Verde,132,country,2010 onwards,9.14,0.11,3.86,3.06,1.33,0.42,0.09,0.27,0.02
-2022,Cabo Verde,132,country,2010 onwards,9.09,0.11,3.83,3.04,1.32,0.41,0.09,0.26,0.02
-2023,Cabo Verde,132,country,2010 onwards,9.04,0.11,3.81,3.02,1.31,0.41,0.09,0.26,0.02
-2024,Cabo Verde,132,country,2010 onwards,9.00,0.11,3.79,3.01,1.31,0.41,0.09,0.26,0.02
 2010,Cambodia,116,country,2010 onwards,35.79,29.82,0.01,0.07,4.27,0.87,0.28,0.47,0.00
 2011,Cambodia,116,country,2010 onwards,39.63,33.13,0.02,0.12,4.85,0.72,0.35,0.44,0.00
 2012,Cambodia,116,country,2010 onwards,40.85,32.90,0.02,0.18,4.85,0.88,0.47,1.54,0.00
@@ -383,9 +305,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Cambodia,116,country,2010 onwards,43.70,31.39,0.04,0.41,6.66,1.00,0.27,3.92,0.02
 2020,Cambodia,116,country,2010 onwards,44.13,32.46,0.05,0.46,6.05,1.02,0.28,3.78,0.02
 2021,Cambodia,116,country,2010 onwards,40.46,30.24,0.04,0.33,7.23,1.07,0.27,1.26,0.02
-2022,Cambodia,116,country,2010 onwards,39.92,29.84,0.04,0.33,7.13,1.05,0.27,1.24,0.02
-2023,Cambodia,116,country,2010 onwards,39.42,29.46,0.04,0.32,7.04,1.04,0.26,1.23,0.02
-2024,Cambodia,116,country,2010 onwards,38.94,29.10,0.04,0.32,6.96,1.03,0.26,1.21,0.02
 2010,Cameroon,120,country,2010 onwards,18.50,3.49,1.31,9.44,3.05,1.19,0.00,0.00,
 2011,Cameroon,120,country,2010 onwards,21.36,3.05,2.01,10.88,4.29,1.13,0.00,0.00,
 2012,Cameroon,120,country,2010 onwards,19.42,2.64,2.08,8.98,4.50,1.22,0.00,0.00,
@@ -398,9 +317,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Cameroon,120,country,2010 onwards,20.24,2.17,3.72,9.15,3.46,1.73,0.00,0.00,0.00
 2020,Cameroon,120,country,2010 onwards,19.93,1.75,4.14,9.17,3.29,1.58,0.00,0.00,0.00
 2021,Cameroon,120,country,2010 onwards,19.11,1.63,3.64,9.19,3.04,1.61,0.00,0.00,0.00
-2022,Cameroon,120,country,2010 onwards,18.61,1.58,3.54,8.95,2.96,1.57,0.00,0.00,0.00
-2023,Cameroon,120,country,2010 onwards,18.12,1.54,3.45,8.71,2.89,1.52,0.00,0.00,0.00
-2024,Cameroon,120,country,2010 onwards,17.66,1.50,3.36,8.49,2.81,1.49,0.00,0.00,0.00
 2010,Canada,124,country,2010 onwards,23.03,3.28,5.52,4.09,0.66,5.62,0.36,3.28,0.22
 2011,Canada,124,country,2010 onwards,23.52,4.01,5.47,4.12,0.31,5.67,0.36,3.35,0.25
 2012,Canada,124,country,2010 onwards,22.99,4.79,4.54,3.87,0.17,5.85,0.50,3.10,0.18
@@ -413,9 +329,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Canada,124,country,2010 onwards,21.63,5.23,5.10,3.39,0.35,3.65,0.39,3.23,0.29
 2020,Canada,124,country,2010 onwards,20.76,5.20,4.75,3.62,0.15,3.24,0.35,3.15,0.31
 2021,Canada,124,country,2010 onwards,21.28,5.53,5.24,3.01,0.17,3.57,0.40,3.13,0.23
-2022,Canada,124,country,2010 onwards,21.08,5.48,5.19,2.98,0.17,3.54,0.40,3.10,0.22
-2023,Canada,124,country,2010 onwards,20.82,5.41,5.13,2.94,0.17,3.49,0.39,3.06,0.22
-2024,Canada,124,country,2010 onwards,20.59,5.35,5.07,2.91,0.17,3.45,0.39,3.03,0.22
 2010,Chad,148,country,2010 onwards,7.45,7.38,0.00,0.06,0.00,0.00,0.00,0.00,0.00
 2011,Chad,148,country,2010 onwards,7.51,7.44,0.00,0.06,0.00,0.00,0.00,0.00,0.00
 2012,Chad,148,country,2010 onwards,7.66,7.56,0.00,0.09,0.01,0.00,0.00,0.00,0.00
@@ -428,9 +341,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Chad,148,country,2010 onwards,6.49,6.41,0.01,0.07,0.01,0.00,0.00,0.00,0.00
 2020,Chad,148,country,2010 onwards,6.16,6.09,,0.06,0.00,0.00,0.00,0.00,
 2021,Chad,148,country,2010 onwards,5.81,5.77,0.00,0.03,0.00,0.00,0.00,0.00,0.00
-2022,Chad,148,country,2010 onwards,5.61,5.58,0.00,0.03,0.00,0.00,0.00,0.00,0.00
-2023,Chad,148,country,2010 onwards,5.36,5.33,0.00,0.03,0.00,0.00,0.00,0.00,0.00
-2024,Chad,148,country,2010 onwards,5.10,5.07,0.00,0.03,0.00,0.00,0.00,0.00,0.00
 2010,Chile,152,country,2010 onwards,21.60,3.12,4.69,7.22,0.06,1.06,2.49,1.32,1.65
 2011,Chile,152,country,2010 onwards,29.97,5.88,4.26,11.46,0.01,1.50,4.27,1.11,1.48
 2012,Chile,152,country,2010 onwards,26.55,5.36,3.48,8.72,0.11,2.26,4.82,0.58,1.23
@@ -443,9 +353,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Chile,152,country,2010 onwards,34.28,2.97,1.70,13.30,0.02,3.05,1.28,10.27,1.69
 2020,Chile,152,country,2010 onwards,31.93,2.53,1.87,12.97,0.01,2.53,1.13,9.00,1.90
 2021,Chile,152,country,2010 onwards,32.22,0.68,1.16,13.43,0.01,5.18,1.17,9.19,1.40
-2022,Chile,152,country,2010 onwards,32.06,0.68,1.15,13.36,0.01,5.16,1.16,9.14,1.40
-2023,Chile,152,country,2010 onwards,31.89,0.67,1.15,13.29,0.01,5.13,1.16,9.09,1.39
-2024,Chile,152,country,2010 onwards,31.72,0.67,1.14,13.22,0.01,5.10,1.15,9.04,1.38
 2010,China,156,country,2010 onwards,32.38,15.17,3.34,0.59,0.89,3.28,0.66,7.73,0.72
 2011,China,156,country,2010 onwards,32.85,15.62,3.40,0.41,0.99,3.34,0.72,7.71,0.66
 2012,China,156,country,2010 onwards,33.87,15.65,3.41,0.37,0.76,3.68,0.75,8.61,0.64
@@ -458,9 +365,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,China,156,country,2010 onwards,41.06,18.41,3.27,0.29,1.62,6.01,0.54,10.11,0.81
 2020,China,156,country,2010 onwards,41.53,18.37,2.93,0.25,2.13,6.12,0.55,10.35,0.83
 2021,China,156,country,2010 onwards,41.95,18.41,2.71,0.38,1.78,6.36,0.70,10.63,0.97
-2022,China,156,country,2010 onwards,41.99,18.43,2.71,0.38,1.78,6.37,0.71,10.64,0.97
-2023,China,156,country,2010 onwards,42.07,18.46,2.72,0.38,1.79,6.38,0.71,10.66,0.97
-2024,China,156,country,2010 onwards,42.16,18.50,2.72,0.38,1.79,6.40,0.71,10.68,0.97
 2010,Colombia,170,country,2010 onwards,5.75,1.88,0.17,3.26,0.20,0.10,0.08,0.07,0.00
 2011,Colombia,170,country,2010 onwards,6.21,2.09,0.14,3.57,0.15,0.13,0.09,0.04,0.00
 2012,Colombia,170,country,2010 onwards,6.45,3.26,0.13,2.66,0.18,0.09,0.10,0.04,0.00
@@ -473,9 +377,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Colombia,170,country,2010 onwards,9.28,4.70,0.37,3.61,0.17,0.26,0.10,0.07,0.00
 2020,Colombia,170,country,2010 onwards,9.35,4.58,0.25,3.97,0.20,0.22,0.08,0.05,0.00
 2021,Colombia,170,country,2010 onwards,10.54,5.27,0.23,4.34,0.20,0.29,0.13,0.07,0.00
-2022,Colombia,170,country,2010 onwards,10.43,5.21,0.23,4.30,0.20,0.29,0.13,0.06,0.00
-2023,Colombia,170,country,2010 onwards,10.31,5.16,0.23,4.25,0.20,0.28,0.13,0.06,0.00
-2024,Colombia,170,country,2010 onwards,10.20,5.10,0.23,4.20,0.20,0.28,0.13,0.06,0.00
 2010,Comoros,174,country,2010 onwards,18.43,0.00,0.06,14.68,3.61,0.04,0.00,0.03,
 2011,Comoros,174,country,2010 onwards,16.97,0.00,0.03,13.48,3.40,0.05,0.00,0.00,
 2012,Comoros,174,country,2010 onwards,16.33,0.14,0.07,12.64,3.44,0.04,0.00,0.00,
@@ -488,9 +389,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Comoros,174,country,2010 onwards,18.12,0.12,2.52,13.31,2.11,0.01,,0.05,
 2020,Comoros,174,country,2010 onwards,19.06,0.00,2.26,14.82,1.96,0.01,,0.00,
 2021,Comoros,174,country,2010 onwards,17.65,0.03,2.35,13.15,2.05,0.01,,0.06,
-2022,Comoros,174,country,2010 onwards,17.31,0.03,2.31,12.90,2.01,0.01,,0.06,
-2023,Comoros,174,country,2010 onwards,16.98,0.03,2.27,12.65,1.97,0.01,,0.05,
-2024,Comoros,174,country,2010 onwards,16.67,0.03,2.22,12.42,1.94,0.01,,0.05,
 2010,Congo (Brazzaville),178,country,2010 onwards,18.85,6.97,6.53,4.50,0.38,0.44,0.02,0.01,0.00
 2011,Congo (Brazzaville),178,country,2010 onwards,21.44,7.34,5.34,7.59,0.97,0.15,0.03,0.02,0.00
 2012,Congo (Brazzaville),178,country,2010 onwards,23.22,8.14,6.85,7.49,0.45,0.26,0.01,0.02,0.00
@@ -503,9 +401,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Congo (Brazzaville),178,country,2010 onwards,24.21,7.19,8.27,8.27,0.39,0.07,0.01,0.00,0.00
 2020,Congo (Brazzaville),178,country,2010 onwards,22.52,7.13,6.98,7.90,0.39,0.10,0.01,0.00,0.00
 2021,Congo (Brazzaville),178,country,2010 onwards,24.33,7.12,8.93,7.82,0.36,0.09,0.01,0.00,0.00
-2022,Congo (Brazzaville),178,country,2010 onwards,23.75,6.96,8.72,7.63,0.35,0.08,0.01,0.00,0.00
-2023,Congo (Brazzaville),178,country,2010 onwards,23.19,6.79,8.51,7.45,0.34,0.08,0.01,0.00,0.00
-2024,Congo (Brazzaville),178,country,2010 onwards,22.64,6.63,8.31,7.27,0.34,0.08,0.01,0.00,0.00
 2010,Costa Rica,188,country,2010 onwards,10.47,4.97,0.70,1.38,1.25,1.19,0.33,0.66,0.00
 2011,Costa Rica,188,country,2010 onwards,11.85,5.08,0.74,1.86,2.17,1.17,0.28,0.55,0.00
 2012,Costa Rica,188,country,2010 onwards,11.65,4.83,1.00,2.61,1.40,1.14,0.24,0.40,0.03
@@ -518,9 +413,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Costa Rica,188,country,2010 onwards,13.98,7.07,0.43,4.30,0.44,0.91,0.33,0.49,0.00
 2020,Costa Rica,188,country,2010 onwards,13.97,6.94,0.55,4.67,0.34,0.82,0.23,0.42,0.00
 2021,Costa Rica,188,country,2010 onwards,13.52,6.65,0.42,4.50,0.25,0.90,0.36,0.43,0.00
-2022,Costa Rica,188,country,2010 onwards,13.46,6.62,0.42,4.48,0.24,0.90,0.36,0.43,0.00
-2023,Costa Rica,188,country,2010 onwards,13.40,6.59,0.42,4.46,0.24,0.89,0.36,0.43,0.00
-2024,Costa Rica,188,country,2010 onwards,13.33,6.56,0.42,4.44,0.24,0.89,0.36,0.43,0.00
 2010,Cote d'Ivoire,384,country,2010 onwards,13.33,0.38,0.70,7.97,4.23,0.05,0.00,0.01,0.00
 2011,Cote d'Ivoire,384,country,2010 onwards,14.00,0.43,0.76,9.14,3.64,0.03,0.00,0.00,0.00
 2012,Cote d'Ivoire,384,country,2010 onwards,12.57,0.49,0.59,7.16,4.28,0.05,0.00,0.00,0.00
@@ -533,9 +425,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Cote d'Ivoire,384,country,2010 onwards,23.25,3.37,1.41,15.32,3.05,0.10,0.00,0.00,0.00
 2020,Cote d'Ivoire,384,country,2010 onwards,24.01,3.40,1.60,15.77,3.13,0.10,0.01,0.00,0.00
 2021,Cote d'Ivoire,384,country,2010 onwards,24.92,3.71,1.56,15.67,3.90,0.07,0.00,0.00,0.00
-2022,Cote d'Ivoire,384,country,2010 onwards,24.30,3.62,1.52,15.28,3.80,0.07,0.00,0.00,0.00
-2023,Cote d'Ivoire,384,country,2010 onwards,23.70,3.53,1.49,14.90,3.71,0.07,0.00,0.00,0.00
-2024,Cote d'Ivoire,384,country,2010 onwards,23.13,3.45,1.45,14.54,3.62,0.07,0.00,0.00,0.00
 2010,Croatia,191,country,2010 onwards,18.55,1.75,3.60,8.52,0.22,0.67,2.01,1.77,0.00
 2011,Croatia,191,country,2010 onwards,20.44,1.79,3.64,9.68,0.80,0.61,2.48,1.44,0.00
 2012,Croatia,191,country,2010 onwards,19.23,1.49,3.54,9.69,1.05,0.73,2.15,0.51,0.07
@@ -548,9 +437,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Croatia,191,country,2010 onwards,20.82,1.68,5.37,8.62,0.07,1.08,3.00,0.97,0.02
 2020,Croatia,191,country,2010 onwards,19.23,1.42,4.50,10.14,0.27,0.75,1.69,0.44,0.01
 2021,Croatia,191,country,2010 onwards,19.75,1.50,5.08,8.43,0.10,1.04,2.76,0.75,0.09
-2022,Croatia,191,country,2010 onwards,19.84,1.51,5.10,8.47,0.10,1.05,2.77,0.75,0.09
-2023,Croatia,191,country,2010 onwards,19.89,1.51,5.11,8.49,0.10,1.05,2.78,0.76,0.09
-2024,Croatia,191,country,2010 onwards,20.00,1.52,5.14,8.54,0.10,1.06,2.80,0.76,0.09
 2010,Cuba,192,country,2010 onwards,5.59,2.57,0.66,0.87,1.17,0.04,0.04,0.25,0.00
 2011,Cuba,192,country,2010 onwards,5.42,2.00,0.80,1.31,0.83,0.16,0.03,0.29,0.00
 2012,Cuba,192,country,2010 onwards,5.45,2.13,1.07,1.21,0.32,0.33,0.04,0.35,0.00
@@ -573,9 +459,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Cyprus,196,country,2010 onwards,23.95,5.07,5.15,4.01,0.83,2.42,3.86,2.57,0.05
 2020,Cyprus,196,country,2010 onwards,18.31,3.31,4.29,4.07,0.91,1.64,2.53,1.55,0.02
 2021,Cyprus,196,country,2010 onwards,18.34,2.99,4.97,2.92,0.91,2.09,2.67,1.77,0.01
-2022,Cyprus,196,country,2010 onwards,18.14,2.96,4.92,2.89,0.90,2.07,2.65,1.75,0.01
-2023,Cyprus,196,country,2010 onwards,17.96,2.93,4.87,2.86,0.89,2.05,2.62,1.74,0.01
-2024,Cyprus,196,country,2010 onwards,17.78,2.90,4.82,2.83,0.88,2.03,2.59,1.72,0.01
 2010,Czechia,203,country,2010 onwards,9.73,3.66,2.03,2.96,0.56,0.17,0.02,0.27,0.05
 2011,Czechia,203,country,2010 onwards,9.27,3.46,1.79,2.83,0.67,0.20,0.02,0.20,0.10
 2012,Czechia,203,country,2010 onwards,8.62,2.93,1.98,2.76,0.55,0.21,0.02,0.16,0.01
@@ -588,9 +471,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Czechia,203,country,2010 onwards,10.61,3.46,3.00,2.97,0.71,0.23,0.05,0.19,0.00
 2020,Czechia,203,country,2010 onwards,10.05,3.30,2.39,3.22,0.60,0.28,0.03,0.22,0.01
 2021,Czechia,203,country,2010 onwards,10.64,3.53,2.82,2.96,0.52,0.42,0.06,0.34,0.01
-2022,Czechia,203,country,2010 onwards,10.50,3.48,2.78,2.92,0.51,0.41,0.05,0.33,0.01
-2023,Czechia,203,country,2010 onwards,10.37,3.43,2.75,2.88,0.50,0.41,0.05,0.33,0.01
-2024,Czechia,203,country,2010 onwards,10.44,3.46,2.77,2.90,0.51,0.41,0.05,0.33,0.01
 2010,Democratic Republic of the Congo,180,country,2010 onwards,4.88,3.27,0.46,0.70,0.45,0.00,0.00,0.00,0.00
 2011,Democratic Republic of the Congo,180,country,2010 onwards,4.86,3.11,0.49,0.92,0.34,0.00,0.00,0.00,0.00
 2012,Democratic Republic of the Congo,180,country,2010 onwards,4.75,3.06,0.44,0.67,0.58,0.00,0.00,0.00,0.00
@@ -603,9 +483,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Democratic Republic of the Congo,180,country,2010 onwards,4.03,2.60,0.31,1.09,0.04,0.00,0.00,0.00,0.00
 2020,Democratic Republic of the Congo,180,country,2010 onwards,3.52,2.33,0.24,0.84,0.12,0.00,0.00,0.00,0.00
 2021,Democratic Republic of the Congo,180,country,2010 onwards,3.51,2.39,0.22,0.86,0.04,0.00,0.00,0.00,0.00
-2022,Democratic Republic of the Congo,180,country,2010 onwards,3.40,2.32,0.21,0.83,0.04,0.00,0.00,0.00,0.00
-2023,Democratic Republic of the Congo,180,country,2010 onwards,3.29,2.24,0.20,0.81,0.03,0.00,0.00,0.00,0.00
-2024,Democratic Republic of the Congo,180,country,2010 onwards,3.18,2.17,0.20,0.78,0.03,0.00,0.00,0.00,0.00
 2010,Denmark,208,country,2010 onwards,23.10,2.36,1.67,13.10,0.04,5.12,0.01,0.74,0.06
 2011,Denmark,208,country,2010 onwards,23.00,1.43,1.33,10.98,0.01,7.25,0.01,1.94,0.04
 2012,Denmark,208,country,2010 onwards,22.66,1.49,3.03,10.41,0.01,5.17,0.08,2.45,0.02
@@ -618,9 +495,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Denmark,208,country,2010 onwards,24.15,1.31,4.43,9.84,0.01,7.15,0.08,1.27,0.06
 2020,Denmark,208,country,2010 onwards,22.20,0.87,4.41,8.37,0.00,7.05,0.03,1.41,0.06
 2021,Denmark,208,country,2010 onwards,22.12,0.52,5.42,7.63,0.00,7.10,0.07,1.34,0.04
-2022,Denmark,208,country,2010 onwards,21.95,0.52,5.38,7.57,0.00,7.04,0.07,1.33,0.04
-2023,Denmark,208,country,2010 onwards,21.78,0.52,5.33,7.51,0.00,6.99,0.07,1.32,0.04
-2024,Denmark,208,country,2010 onwards,21.67,0.51,5.31,7.47,0.00,6.95,0.07,1.32,0.04
 2010,Djibouti,262,country,2010 onwards,2.34,0.01,0.69,1.37,0.24,0.03,0.00,0.01,0.00
 2011,Djibouti,262,country,2010 onwards,2.72,0.00,0.57,1.83,0.27,0.04,0.00,0.01,0.00
 2012,Djibouti,262,country,2010 onwards,3.28,0.02,0.76,2.02,0.37,0.04,0.00,0.05,0.00
@@ -633,9 +507,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Djibouti,262,country,2010 onwards,3.69,0.02,0.36,3.13,0.10,0.06,0.01,0.01,0.00
 2020,Djibouti,262,country,2010 onwards,4.43,0.01,0.33,4.00,0.06,0.04,0.00,0.00,0.00
 2021,Djibouti,262,country,2010 onwards,5.46,0.06,0.43,4.85,0.10,0.01,0.01,0.00,0.00
-2022,Djibouti,262,country,2010 onwards,5.38,0.06,0.43,4.78,0.10,0.01,0.01,0.00,0.00
-2023,Djibouti,262,country,2010 onwards,5.31,0.05,0.42,4.72,0.10,0.01,0.01,0.00,0.00
-2024,Djibouti,262,country,2010 onwards,5.24,0.05,0.42,4.65,0.10,0.01,0.01,0.00,0.00
 2010,Dominica,212,country,2010 onwards,24.33,0.17,2.51,16.72,4.27,0.60,0.01,0.05,0.00
 2011,Dominica,212,country,2010 onwards,23.36,0.07,1.97,16.15,4.41,0.75,0.00,0.00,0.00
 2012,Dominica,212,country,2010 onwards,21.80,0.07,3.51,13.45,4.07,0.60,0.00,0.10,
@@ -648,9 +519,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Dominica,212,country,2010 onwards,28.88,0.17,4.35,17.66,5.48,0.93,0.06,0.23,
 2020,Dominica,212,country,2010 onwards,23.99,0.06,3.44,16.82,3.41,0.11,0.03,0.12,
 2021,Dominica,212,country,2010 onwards,20.11,0.12,3.96,14.25,1.26,0.26,0.04,0.22,
-2022,Dominica,212,country,2010 onwards,20.22,0.12,3.98,14.33,1.26,0.26,0.04,0.23,
-2023,Dominica,212,country,2010 onwards,20.32,0.12,4.00,14.40,1.27,0.26,0.04,0.23,
-2024,Dominica,212,country,2010 onwards,20.41,0.12,4.02,14.46,1.27,0.26,0.04,0.23,
 2010,Dominican Republic,214,country,2010 onwards,7.70,0.21,3.11,2.87,0.77,0.56,0.08,0.10,0.00
 2011,Dominican Republic,214,country,2010 onwards,8.14,0.36,3.04,3.25,0.46,0.62,0.10,0.31,0.00
 2012,Dominican Republic,214,country,2010 onwards,7.55,0.90,2.49,3.26,0.18,0.46,0.06,0.18,0.01
@@ -663,9 +531,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Dominican Republic,214,country,2010 onwards,14.05,2.36,4.84,5.26,0.39,0.70,0.20,0.30,0.02
 2020,Dominican Republic,214,country,2010 onwards,15.55,1.72,5.18,7.51,0.28,0.55,0.11,0.18,0.01
 2021,Dominican Republic,214,country,2010 onwards,17.46,1.86,6.31,7.37,0.48,0.96,0.22,0.23,0.02
-2022,Dominican Republic,214,country,2010 onwards,17.29,1.84,6.25,7.30,0.48,0.95,0.22,0.23,0.02
-2023,Dominican Republic,214,country,2010 onwards,17.14,1.83,6.19,7.23,0.48,0.94,0.21,0.23,0.02
-2024,Dominican Republic,214,country,2010 onwards,16.99,1.81,6.14,7.17,0.47,0.94,0.21,0.22,0.02
 2010,Ecuador,218,country,2010 onwards,8.30,1.56,0.70,3.16,0.12,2.68,0.04,0.03,0.01
 2011,Ecuador,218,country,2010 onwards,8.66,1.57,0.52,3.38,0.11,2.99,0.02,0.06,0.01
 2012,Ecuador,218,country,2010 onwards,8.68,1.01,0.75,3.23,0.06,3.58,0.01,0.02,0.01
@@ -678,9 +543,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Ecuador,218,country,2010 onwards,6.22,0.72,2.37,1.44,0.17,1.47,0.03,0.02,0.01
 2020,Ecuador,218,country,2010 onwards,6.04,0.76,2.06,1.33,0.07,1.79,0.03,0.01,0.01
 2021,Ecuador,218,country,2010 onwards,6.27,0.34,2.78,1.39,0.01,1.67,0.08,0.01,0.01
-2022,Ecuador,218,country,2010 onwards,6.22,0.33,2.76,1.37,0.01,1.66,0.08,0.01,0.01
-2023,Ecuador,218,country,2010 onwards,6.17,0.33,2.73,1.36,0.01,1.64,0.08,0.01,0.01
-2024,Ecuador,218,country,2010 onwards,6.12,0.33,2.71,1.35,0.01,1.63,0.07,0.01,0.01
 2010,Egypt,818,country,2010 onwards,19.64,11.01,3.06,3.87,0.74,0.80,0.11,0.06,0.00
 2011,Egypt,818,country,2010 onwards,19.30,11.52,3.68,2.66,0.78,0.55,0.06,0.06,0.00
 2012,Egypt,818,country,2010 onwards,19.43,11.26,2.92,3.76,0.80,0.46,0.17,0.07,0.00
@@ -693,9 +555,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Egypt,818,country,2010 onwards,25.72,14.25,5.46,5.13,0.31,0.42,0.09,0.06,0.00
 2020,Egypt,818,country,2010 onwards,24.10,12.87,5.50,4.65,0.58,0.36,0.09,0.05,0.00
 2021,Egypt,818,country,2010 onwards,21.16,12.32,5.25,2.79,0.18,0.49,0.08,0.05,0.00
-2022,Egypt,818,country,2010 onwards,20.85,12.14,5.18,2.75,0.18,0.48,0.08,0.04,0.00
-2023,Egypt,818,country,2010 onwards,20.50,11.94,5.09,2.70,0.17,0.47,0.08,0.04,0.00
-2024,Egypt,818,country,2010 onwards,20.15,11.73,5.00,2.65,0.17,0.47,0.08,0.04,0.00
 2010,El Salvador,222,country,2010 onwards,7.21,1.06,0.03,2.76,2.45,0.78,0.01,0.12,
 2011,El Salvador,222,country,2010 onwards,8.04,1.07,0.03,4.02,2.27,0.60,0.02,0.02,0.02
 2012,El Salvador,222,country,2010 onwards,7.00,0.96,0.02,3.33,2.20,0.43,0.03,0.03,0.00
@@ -708,9 +567,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,El Salvador,222,country,2010 onwards,7.82,1.56,0.06,4.90,0.55,0.66,0.06,0.04,0.00
 2020,El Salvador,222,country,2010 onwards,8.15,1.28,0.06,5.35,0.81,0.55,0.05,0.06,0.00
 2021,El Salvador,222,country,2010 onwards,7.81,2.12,0.06,4.22,0.64,0.62,0.08,0.06,0.00
-2022,El Salvador,222,country,2010 onwards,7.78,2.11,0.06,4.20,0.64,0.62,0.08,0.06,0.00
-2023,El Salvador,222,country,2010 onwards,7.74,2.10,0.06,4.18,0.64,0.62,0.08,0.06,0.00
-2024,El Salvador,222,country,2010 onwards,7.70,2.09,0.06,4.16,0.64,0.62,0.08,0.06,0.00
 2010,Estonia,233,country,2010 onwards,12.06,2.54,5.24,2.68,0.00,1.01,0.31,0.28,0.00
 2011,Estonia,233,country,2010 onwards,12.72,1.20,6.25,2.38,0.00,1.20,0.37,0.45,0.87
 2012,Estonia,233,country,2010 onwards,11.08,1.47,6.77,1.49,0.00,0.67,0.19,0.48,0.00
@@ -723,9 +579,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Estonia,233,country,2010 onwards,13.10,2.02,6.29,2.28,0.00,1.94,0.05,0.52,0.00
 2020,Estonia,233,country,2010 onwards,13.30,3.94,3.98,3.59,,0.99,0.31,0.49,0.01
 2021,Estonia,233,country,2010 onwards,13.22,3.54,4.52,3.50,,0.61,0.27,0.78,0.01
-2022,Estonia,233,country,2010 onwards,13.04,3.50,4.45,3.45,,0.60,0.26,0.77,0.01
-2023,Estonia,233,country,2010 onwards,12.88,3.45,4.40,3.41,,0.59,0.26,0.76,0.01
-2024,Estonia,233,country,2010 onwards,12.94,3.47,4.42,3.42,,0.59,0.26,0.76,0.01
 2010,Eswatini,748,country,2010 onwards,1.60,0.67,0.00,0.56,0.37,0.00,0.00,0.00,
 2011,Eswatini,748,country,2010 onwards,1.52,0.57,0.00,0.54,0.37,0.05,0.00,0.00,
 2012,Eswatini,748,country,2010 onwards,1.98,0.35,0.72,0.52,0.32,0.02,0.03,0.00,0.02
@@ -738,9 +591,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Eswatini,748,country,2010 onwards,4.19,0.24,0.94,2.28,0.65,0.05,0.01,0.02,
 2020,Eswatini,748,country,2010 onwards,4.15,0.22,1.04,2.08,0.67,0.07,0.06,0.02,
 2021,Eswatini,748,country,2010 onwards,3.86,0.21,1.09,1.44,0.87,0.19,0.03,0.02,
-2022,Eswatini,748,country,2010 onwards,3.82,0.21,1.08,1.42,0.86,0.19,0.03,0.02,
-2023,Eswatini,748,country,2010 onwards,3.79,0.21,1.07,1.41,0.85,0.19,0.03,0.02,
-2024,Eswatini,748,country,2010 onwards,3.75,0.21,1.06,1.40,0.84,0.19,0.03,0.02,
 2010,Ethiopia,231,country,2010 onwards,0.19,0.18,0.00,0.01,0.00,0.00,0.00,0.00,
 2011,Ethiopia,231,country,2010 onwards,0.25,0.24,0.00,0.01,0.00,0.00,0.00,0.00,
 2012,Ethiopia,231,country,2010 onwards,0.29,0.28,0.00,0.01,0.00,0.00,0.00,0.00,
@@ -753,9 +603,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Ethiopia,231,country,2010 onwards,0.54,0.51,0.00,0.03,0.00,0.00,0.00,0.00,0.00
 2020,Ethiopia,231,country,2010 onwards,0.51,0.50,0.00,0.01,0.00,0.00,0.00,0.00,0.00
 2021,Ethiopia,231,country,2010 onwards,0.53,0.50,0.00,0.02,0.00,0.00,0.00,0.00,0.00
-2022,Ethiopia,231,country,2010 onwards,0.51,0.49,0.00,0.02,0.00,0.00,0.00,0.00,0.00
-2023,Ethiopia,231,country,2010 onwards,0.50,0.48,0.00,0.02,0.00,0.00,0.00,0.00,0.00
-2024,Ethiopia,231,country,2010 onwards,0.49,0.47,0.00,0.02,0.00,0.00,0.00,0.00,0.00
 2010,Fiji,242,country,2010 onwards,31.41,0.36,2.81,25.56,0.97,0.87,0.06,0.44,0.34
 2011,Fiji,242,country,2010 onwards,35.83,1.09,4.00,22.97,6.49,0.72,0.12,0.21,0.24
 2012,Fiji,242,country,2010 onwards,36.07,0.14,6.97,13.34,11.91,0.97,0.20,2.45,0.09
@@ -768,9 +615,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Fiji,242,country,2010 onwards,31.04,0.76,3.90,21.21,0.10,1.21,0.22,3.43,0.23
 2020,Fiji,242,country,2010 onwards,30.05,0.68,3.98,20.74,0.16,0.88,0.15,3.30,0.16
 2021,Fiji,242,country,2010 onwards,28.18,0.39,6.09,17.31,0.03,0.91,0.12,3.21,0.12
-2022,Fiji,242,country,2010 onwards,28.10,0.39,6.07,17.26,0.03,0.91,0.12,3.20,0.12
-2023,Fiji,242,country,2010 onwards,27.95,0.39,6.04,17.17,0.03,0.90,0.12,3.18,0.12
-2024,Fiji,242,country,2010 onwards,27.81,0.39,6.01,17.08,0.03,0.90,0.12,3.16,0.12
 2010,Finland,246,country,2010 onwards,35.01,13.25,2.83,14.54,1.60,2.43,0.02,0.33,0.01
 2011,Finland,246,country,2010 onwards,36.17,14.87,3.10,13.73,1.78,2.29,0.02,0.37,0.02
 2012,Finland,246,country,2010 onwards,35.72,15.46,3.05,13.58,0.95,2.46,0.02,0.20,0.01
@@ -783,9 +627,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Finland,246,country,2010 onwards,31.23,16.56,2.57,8.90,1.09,1.86,0.04,0.20,0.00
 2020,Finland,246,country,2010 onwards,30.14,16.12,2.22,8.84,1.22,1.54,0.03,0.18,0.00
 2021,Finland,246,country,2010 onwards,29.61,14.58,2.15,9.77,1.15,1.71,0.03,0.22,0.00
-2022,Finland,246,country,2010 onwards,29.46,14.51,2.14,9.72,1.15,1.70,0.03,0.21,0.00
-2023,Finland,246,country,2010 onwards,29.29,14.43,2.13,9.66,1.14,1.69,0.03,0.21,0.00
-2024,Finland,246,country,2010 onwards,29.21,14.38,2.12,9.64,1.14,1.68,0.03,0.21,0.00
 2010,France,250,country,2010 onwards,34.79,4.42,10.61,7.03,0.29,4.10,0.44,7.79,0.12
 2011,France,250,country,2010 onwards,35.21,4.32,11.00,7.19,0.29,3.98,0.45,7.89,0.10
 2012,France,250,country,2010 onwards,33.09,4.49,10.72,6.69,0.17,3.84,0.48,6.63,0.07
@@ -798,9 +639,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,France,250,country,2010 onwards,32.95,4.26,11.78,7.01,0.12,3.46,0.86,5.44,0.02
 2020,France,250,country,2010 onwards,31.57,4.29,10.74,7.11,0.14,3.50,0.76,5.01,0.02
 2021,France,250,country,2010 onwards,33.58,5.01,10.72,7.53,0.08,3.94,0.83,5.44,0.02
-2022,France,250,country,2010 onwards,33.48,4.99,10.69,7.51,0.08,3.93,0.82,5.42,0.02
-2023,France,250,country,2010 onwards,33.40,4.98,10.67,7.49,0.08,3.92,0.82,5.41,0.02
-2024,France,250,country,2010 onwards,33.35,4.97,10.65,7.48,0.08,3.91,0.82,5.40,0.02
 2010,French Polynesia,258,country,2010 onwards,50.43,1.00,0.56,24.93,14.34,5.98,0.11,3.06,0.44
 2011,French Polynesia,258,country,2010 onwards,49.97,1.00,0.50,25.53,14.25,5.44,0.12,1.53,1.60
 2012,French Polynesia,258,country,2010 onwards,51.37,2.03,0.63,25.68,13.36,4.52,0.12,3.36,1.66
@@ -813,9 +651,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,French Polynesia,258,country,2010 onwards,50.34,1.94,1.35,27.36,12.02,3.87,0.26,3.47,0.09
 2020,French Polynesia,258,country,2010 onwards,49.98,1.67,1.34,28.03,12.38,2.43,0.17,3.89,0.06
 2021,French Polynesia,258,country,2010 onwards,50.75,2.27,1.88,27.89,10.50,3.22,0.16,4.77,0.05
-2022,French Polynesia,258,country,2010 onwards,50.65,2.27,1.88,27.84,10.48,3.21,0.16,4.76,0.05
-2023,French Polynesia,258,country,2010 onwards,50.51,2.26,1.87,27.76,10.46,3.20,0.16,4.75,0.05
-2024,French Polynesia,258,country,2010 onwards,50.39,2.26,1.87,27.70,10.43,3.20,0.16,4.73,0.05
 2010,Gabon,266,country,2010 onwards,28.00,6.41,6.94,10.36,3.87,0.14,0.26,0.02,0.00
 2011,Gabon,266,country,2010 onwards,32.49,6.77,7.23,11.24,6.80,0.17,0.26,0.01,0.00
 2012,Gabon,266,country,2010 onwards,31.95,6.75,6.85,12.32,5.57,0.17,0.26,0.02,0.00
@@ -828,9 +663,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Gabon,266,country,2010 onwards,32.12,7.30,8.93,14.68,0.93,0.11,0.17,0.00,0.00
 2020,Gabon,266,country,2010 onwards,31.54,5.94,7.67,17.09,0.56,0.11,0.15,0.01,0.00
 2021,Gabon,266,country,2010 onwards,28.26,6.50,6.12,14.68,0.61,0.16,0.18,0.01,0.01
-2022,Gabon,266,country,2010 onwards,27.63,6.36,5.98,14.35,0.59,0.15,0.17,0.01,0.01
-2023,Gabon,266,country,2010 onwards,27.03,6.22,5.85,14.04,0.58,0.15,0.17,0.01,0.01
-2024,Gabon,266,country,2010 onwards,26.45,6.09,5.73,13.74,0.57,0.15,0.16,0.01,0.01
 2010,Gambia,270,country,2010 onwards,25.28,2.22,4.82,15.58,1.33,0.94,0.24,0.15,
 2011,Gambia,270,country,2010 onwards,22.05,2.40,5.31,12.40,0.81,0.75,0.18,0.21,
 2012,Gambia,270,country,2010 onwards,18.04,2.41,4.29,10.06,0.72,0.51,0.04,0.01,
@@ -843,9 +675,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Gambia,270,country,2010 onwards,24.77,1.08,6.84,15.35,0.58,0.63,0.21,0.06,
 2020,Gambia,270,country,2010 onwards,20.68,0.71,6.05,12.53,0.52,0.56,0.27,0.04,
 2021,Gambia,270,country,2010 onwards,21.13,0.62,7.29,12.14,0.41,0.46,0.09,0.13,0.00
-2022,Gambia,270,country,2010 onwards,20.64,0.61,7.12,11.86,0.40,0.45,0.09,0.12,0.00
-2023,Gambia,270,country,2010 onwards,20.17,0.60,6.96,11.59,0.39,0.44,0.08,0.12,0.00
-2024,Gambia,270,country,2010 onwards,19.72,0.58,6.80,11.33,0.38,0.43,0.08,0.12,0.00
 2010,Georgia,268,country,2010 onwards,9.74,0.57,0.28,5.67,3.05,0.01,0.00,0.15,0.00
 2011,Georgia,268,country,2010 onwards,9.68,0.62,0.47,5.23,3.14,0.04,0.00,0.19,0.00
 2012,Georgia,268,country,2010 onwards,9.07,1.51,0.51,5.15,1.73,0.02,0.01,0.14,0.00
@@ -858,9 +687,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Georgia,268,country,2010 onwards,10.48,1.70,1.31,6.06,1.19,0.13,0.02,0.06,0.00
 2020,Georgia,268,country,2010 onwards,10.11,1.52,1.38,6.30,0.79,0.07,0.01,0.03,0.00
 2021,Georgia,268,country,2010 onwards,10.39,1.39,1.31,6.61,0.92,0.09,0.02,0.05,0.00
-2022,Georgia,268,country,2010 onwards,10.37,1.38,1.31,6.59,0.92,0.09,0.02,0.05,0.00
-2023,Georgia,268,country,2010 onwards,10.33,1.38,1.31,6.57,0.92,0.09,0.02,0.05,0.00
-2024,Georgia,268,country,2010 onwards,10.33,1.38,1.31,6.57,0.92,0.09,0.02,0.05,0.00
 2010,Germany,276,country,2010 onwards,14.60,4.33,5.36,2.62,0.45,1.20,0.13,0.46,0.04
 2011,Germany,276,country,2010 onwards,14.82,4.22,5.11,2.92,0.59,1.14,0.15,0.64,0.05
 2012,Germany,276,country,2010 onwards,14.10,4.07,4.78,3.09,0.50,0.99,0.21,0.45,0.01
@@ -873,9 +699,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Germany,276,country,2010 onwards,13.35,4.71,4.05,2.47,0.37,1.16,0.26,0.32,0.01
 2020,Germany,276,country,2010 onwards,13.35,4.78,3.80,2.43,0.31,1.40,0.25,0.36,0.01
 2021,Germany,276,country,2010 onwards,13.19,4.32,3.66,2.81,0.29,1.33,0.26,0.52,0.01
-2022,Germany,276,country,2010 onwards,13.13,4.30,3.65,2.80,0.29,1.32,0.26,0.51,0.01
-2023,Germany,276,country,2010 onwards,13.06,4.27,3.63,2.78,0.28,1.31,0.26,0.51,0.01
-2024,Germany,276,country,2010 onwards,13.06,4.27,3.63,2.78,0.28,1.31,0.26,0.51,0.01
 2010,Ghana,288,country,2010 onwards,22.12,4.33,1.61,15.50,0.48,0.09,0.12,0.00,
 2011,Ghana,288,country,2010 onwards,25.69,4.60,1.46,19.11,0.39,0.06,0.07,0.00,
 2012,Ghana,288,country,2010 onwards,22.48,4.79,1.41,15.90,0.26,0.06,0.06,0.00,
@@ -888,9 +711,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Ghana,288,country,2010 onwards,22.39,4.36,1.32,16.40,0.28,0.01,0.01,0.00,0.00
 2020,Ghana,288,country,2010 onwards,21.55,4.69,1.53,15.02,0.24,0.06,0.01,0.00,0.00
 2021,Ghana,288,country,2010 onwards,24.54,5.48,1.54,17.12,0.36,0.04,0.01,0.00,0.00
-2022,Ghana,288,country,2010 onwards,24.08,5.37,1.51,16.79,0.35,0.04,0.01,0.00,0.00
-2023,Ghana,288,country,2010 onwards,23.62,5.27,1.48,16.47,0.34,0.04,0.01,0.00,0.00
-2024,Ghana,288,country,2010 onwards,23.18,5.18,1.45,16.17,0.34,0.04,0.01,0.00,0.00
 2010,Greece,300,country,2010 onwards,18.77,2.55,4.93,3.87,1.91,1.66,2.81,1.03,0.00
 2011,Greece,300,country,2010 onwards,17.67,1.98,5.57,3.65,1.16,1.40,2.92,0.98,0.00
 2012,Greece,300,country,2010 onwards,15.68,1.96,5.16,3.50,0.59,1.30,2.17,0.99,0.00
@@ -903,9 +723,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Greece,300,country,2010 onwards,21.07,2.51,6.74,4.97,0.88,1.66,3.35,0.96,0.01
 2020,Greece,300,country,2010 onwards,16.87,1.07,6.32,4.07,0.78,1.61,2.58,0.45,0.00
 2021,Greece,300,country,2010 onwards,19.00,1.12,7.03,3.78,1.27,2.25,3.15,0.40,0.01
-2022,Greece,300,country,2010 onwards,19.31,1.13,7.15,3.84,1.29,2.29,3.20,0.41,0.01
-2023,Greece,300,country,2010 onwards,19.63,1.15,7.27,3.91,1.31,2.32,3.26,0.41,0.01
-2024,Greece,300,country,2010 onwards,20.01,1.17,7.41,3.98,1.33,2.37,3.32,0.42,0.01
 2010,Grenada,308,country,2010 onwards,27.67,0.02,9.55,14.85,2.86,0.37,0.01,0.01,0.00
 2011,Grenada,308,country,2010 onwards,29.63,0.00,6.99,19.31,2.58,0.39,0.00,0.36,0.01
 2012,Grenada,308,country,2010 onwards,26.88,0.04,6.33,16.59,3.33,0.32,0.00,0.25,0.03
@@ -918,9 +735,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Grenada,308,country,2010 onwards,27.88,0.65,2.94,15.88,6.82,1.05,0.18,0.28,0.06
 2020,Grenada,308,country,2010 onwards,26.92,0.49,2.79,16.53,5.84,0.75,0.08,0.41,0.03
 2021,Grenada,308,country,2010 onwards,20.40,0.33,2.78,8.10,7.83,0.83,0.05,0.43,0.03
-2022,Grenada,308,country,2010 onwards,20.36,0.33,2.77,8.09,7.82,0.83,0.05,0.43,0.03
-2023,Grenada,308,country,2010 onwards,20.33,0.33,2.77,8.07,7.81,0.83,0.05,0.43,0.03
-2024,Grenada,308,country,2010 onwards,20.31,0.33,2.77,8.06,7.80,0.83,0.05,0.43,0.03
 2010,Guatemala,320,country,2010 onwards,1.66,0.29,0.04,0.89,0.06,0.29,0.03,0.06,
 2011,Guatemala,320,country,2010 onwards,1.63,0.56,0.04,0.53,0.08,0.35,0.03,0.04,
 2012,Guatemala,320,country,2010 onwards,2.65,0.61,0.01,0.90,0.78,0.32,0.01,0.02,0.00
@@ -933,9 +747,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Guatemala,320,country,2010 onwards,3.48,1.03,0.03,1.28,0.06,1.03,0.02,0.03,0.00
 2020,Guatemala,320,country,2010 onwards,3.58,1.10,0.03,1.32,0.10,0.98,0.02,0.04,0.00
 2021,Guatemala,320,country,2010 onwards,3.88,1.29,0.02,1.54,0.11,0.85,0.05,0.04,0.00
-2022,Guatemala,320,country,2010 onwards,3.83,1.27,0.02,1.52,0.10,0.84,0.05,0.04,0.00
-2023,Guatemala,320,country,2010 onwards,3.77,1.25,0.02,1.49,0.10,0.82,0.04,0.04,0.00
-2024,Guatemala,320,country,2010 onwards,3.71,1.23,0.02,1.47,0.10,0.81,0.04,0.03,0.00
 2010,Guinea,324,country,2010 onwards,10.34,1.52,2.81,4.86,1.16,0.00,0.00,0.00,
 2011,Guinea,324,country,2010 onwards,10.97,1.68,2.41,5.68,0.94,0.04,0.22,0.00,
 2012,Guinea,324,country,2010 onwards,11.49,1.91,1.89,6.92,0.52,0.00,0.25,0.00,
@@ -948,9 +759,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Guinea,324,country,2010 onwards,11.51,3.78,2.48,5.02,0.01,0.04,0.18,0.00,0.00
 2020,Guinea,324,country,2010 onwards,11.02,2.88,2.73,5.21,0.02,0.04,0.15,0.00,0.00
 2021,Guinea,324,country,2010 onwards,11.19,2.97,2.62,5.44,0.01,0.03,0.12,0.00,0.00
-2022,Guinea,324,country,2010 onwards,10.92,2.90,2.56,5.30,0.01,0.03,0.12,0.00,0.00
-2023,Guinea,324,country,2010 onwards,10.65,2.83,2.49,5.17,0.01,0.03,0.12,0.00,0.00
-2024,Guinea,324,country,2010 onwards,10.40,2.76,2.44,5.05,0.01,0.03,0.12,0.00,0.00
 2010,Guinea-Bissau,624,country,2010 onwards,0.99,0.10,0.36,0.24,0.20,0.04,0.05,0.00,0.00
 2011,Guinea-Bissau,624,country,2010 onwards,1.23,0.09,0.29,0.31,0.42,0.04,0.08,0.00,0.00
 2012,Guinea-Bissau,624,country,2010 onwards,1.64,0.10,0.13,0.59,0.54,0.01,0.26,0.00,0.00
@@ -963,9 +771,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Guinea-Bissau,624,country,2010 onwards,2.10,0.05,0.52,1.10,0.35,0.01,0.07,0.01,
 2020,Guinea-Bissau,624,country,2010 onwards,2.02,0.05,0.58,0.98,0.38,0.00,0.01,0.01,
 2021,Guinea-Bissau,624,country,2010 onwards,2.46,0.03,0.77,1.37,0.24,0.01,0.02,0.01,0.00
-2022,Guinea-Bissau,624,country,2010 onwards,2.40,0.03,0.75,1.34,0.24,0.01,0.02,0.01,0.00
-2023,Guinea-Bissau,624,country,2010 onwards,2.35,0.03,0.73,1.31,0.23,0.01,0.02,0.01,0.00
-2024,Guinea-Bissau,624,country,2010 onwards,2.30,0.03,0.72,1.28,0.23,0.01,0.02,0.01,0.00
 2010,Guyana,328,country,2010 onwards,31.76,1.18,1.93,2.17,16.91,9.56,0.00,0.00,
 2011,Guyana,328,country,2010 onwards,31.25,0.81,2.45,3.02,11.10,13.87,0.00,0.00,
 2012,Guyana,328,country,2010 onwards,32.48,0.70,2.65,3.76,14.71,10.64,0.00,0.02,
@@ -978,9 +783,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Guyana,328,country,2010 onwards,25.28,0.49,1.61,4.67,6.17,12.31,0.01,0.01,0.01
 2020,Guyana,328,country,2010 onwards,37.68,0.12,1.68,5.25,16.05,14.56,0.00,0.00,0.00
 2021,Guyana,328,country,2010 onwards,34.45,0.11,2.48,4.74,15.86,11.23,0.01,0.02,0.01
-2022,Guyana,328,country,2010 onwards,34.19,0.10,2.46,4.70,15.74,11.14,0.01,0.02,0.01
-2023,Guyana,328,country,2010 onwards,34.00,0.10,2.45,4.67,15.65,11.08,0.01,0.02,0.01
-2024,Guyana,328,country,2010 onwards,33.81,0.10,2.43,4.65,15.57,11.02,0.01,0.02,0.01
 2010,Haiti,332,country,2010 onwards,3.93,0.78,0.15,1.69,1.26,0.04,0.00,0.01,0.00
 2011,Haiti,332,country,2010 onwards,5.07,0.50,0.31,2.58,1.63,0.04,0.00,0.01,0.00
 2012,Haiti,332,country,2010 onwards,3.59,0.40,0.14,1.53,1.46,0.04,0.00,0.02,0.00
@@ -993,9 +795,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Haiti,332,country,2010 onwards,5.12,0.20,0.55,2.97,1.35,0.04,0.00,0.00,0.01
 2020,Haiti,332,country,2010 onwards,4.88,0.20,0.54,2.70,1.40,0.04,0.00,0.00,0.00
 2021,Haiti,332,country,2010 onwards,5.55,0.21,0.59,3.34,1.36,0.03,0.00,0.00,0.00
-2022,Haiti,332,country,2010 onwards,5.48,0.20,0.59,3.31,1.35,0.03,0.00,0.00,0.00
-2023,Haiti,332,country,2010 onwards,5.42,0.20,0.58,3.27,1.33,0.03,0.00,0.00,0.00
-2024,Haiti,332,country,2010 onwards,5.36,0.20,0.57,3.23,1.32,0.03,0.00,0.00,0.00
 2010,Honduras,340,country,2010 onwards,3.10,1.28,0.00,0.83,0.34,0.44,0.01,0.20,0.00
 2011,Honduras,340,country,2010 onwards,4.87,1.18,0.00,0.91,0.46,2.01,0.01,0.18,0.11
 2012,Honduras,340,country,2010 onwards,3.27,0.48,0.00,0.86,0.43,1.24,0.01,0.06,0.18
@@ -1008,9 +807,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Honduras,340,country,2010 onwards,4.70,3.35,0.00,0.91,0.27,0.11,0.02,0.04,0.00
 2020,Honduras,340,country,2010 onwards,4.57,2.28,0.00,0.94,1.16,0.10,0.02,0.02,0.05
 2021,Honduras,340,country,2010 onwards,2.80,0.73,0.00,0.75,1.14,0.10,0.03,0.01,0.06
-2022,Honduras,340,country,2010 onwards,2.76,0.71,0.00,0.73,1.12,0.10,0.03,0.01,0.06
-2023,Honduras,340,country,2010 onwards,2.71,0.70,0.00,0.72,1.10,0.10,0.03,0.01,0.06
-2024,Honduras,340,country,2010 onwards,2.67,0.69,0.00,0.71,1.08,0.09,0.03,0.01,0.06
 2010,Hong Kong,344,country,2010 onwards,70.75,9.44,7.42,2.43,15.26,11.77,3.78,20.49,0.16
 2011,Hong Kong,344,country,2010 onwards,70.85,8.83,7.05,2.70,13.84,13.60,3.49,21.11,0.22
 2012,Hong Kong,344,country,2010 onwards,67.07,13.58,4.72,2.93,14.80,12.16,3.06,14.89,0.94
@@ -1023,9 +819,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Hong Kong,344,country,2010 onwards,65.99,12.90,5.65,2.95,13.67,12.94,3.21,14.03,0.63
 2020,Hong Kong,344,country,2010 onwards,65.87,13.56,5.63,3.29,14.17,11.47,2.74,14.21,0.80
 2021,Hong Kong,344,country,2010 onwards,68.72,12.68,5.38,2.31,13.83,13.49,3.44,16.55,1.05
-2022,Hong Kong,344,country,2010 onwards,68.89,12.71,5.39,2.31,13.86,13.53,3.45,16.60,1.05
-2023,Hong Kong,344,country,2010 onwards,69.11,12.75,5.41,2.32,13.91,13.57,3.46,16.65,1.05
-2024,Hong Kong,344,country,2010 onwards,69.37,12.79,5.43,2.33,13.96,13.62,3.47,16.71,1.06
 2010,Hungary,348,country,2010 onwards,5.31,2.94,0.86,0.97,0.32,0.09,0.01,0.08,0.04
 2011,Hungary,348,country,2010 onwards,5.38,3.16,0.68,1.02,0.30,0.11,0.01,0.08,0.02
 2012,Hungary,348,country,2010 onwards,5.01,2.73,0.87,1.03,0.20,0.11,0.02,0.04,0.01
@@ -1038,9 +831,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Hungary,348,country,2010 onwards,6.29,2.99,1.39,1.38,0.19,0.16,0.04,0.13,0.00
 2020,Hungary,348,country,2010 onwards,6.43,3.14,1.30,1.50,0.15,0.20,0.04,0.10,0.01
 2021,Hungary,348,country,2010 onwards,6.45,3.13,1.31,1.45,0.15,0.22,0.04,0.16,0.00
-2022,Hungary,348,country,2010 onwards,6.46,3.13,1.31,1.45,0.15,0.22,0.04,0.16,0.00
-2023,Hungary,348,country,2010 onwards,6.46,3.13,1.31,1.45,0.15,0.22,0.04,0.16,0.00
-2024,Hungary,348,country,2010 onwards,6.47,3.14,1.31,1.45,0.15,0.22,0.04,0.16,0.00
 2010,Iceland,352,country,2010 onwards,90.27,0.99,22.66,39.52,0.00,26.24,0.00,0.85,0.00
 2011,Iceland,352,country,2010 onwards,91.34,2.17,16.74,41.68,0.00,30.11,0.00,0.65,0.00
 2012,Iceland,352,country,2010 onwards,92.11,5.98,18.12,46.58,0.00,21.29,0.02,0.11,0.01
@@ -1053,9 +843,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Iceland,352,country,2010 onwards,90.45,7.58,15.99,51.00,0.00,13.45,0.01,2.33,0.09
 2020,Iceland,352,country,2010 onwards,90.44,10.27,19.00,48.58,0.00,12.41,0.01,0.12,0.06
 2021,Iceland,352,country,2010 onwards,91.23,15.60,17.32,43.14,,14.68,0.01,0.40,0.07
-2022,Iceland,352,country,2010 onwards,89.38,15.28,16.97,42.27,,14.39,0.01,0.39,0.07
-2023,Iceland,352,country,2010 onwards,87.71,15.00,16.65,41.48,,14.12,0.01,0.38,0.07
-2024,Iceland,352,country,2010 onwards,86.41,14.77,16.41,40.87,,13.91,0.01,0.38,0.07
 2010,India,356,country,2010 onwards,5.55,4.07,0.32,0.50,0.42,0.19,0.00,0.04,0.00
 2011,India,356,country,2010 onwards,5.00,3.45,0.30,0.54,0.33,0.32,0.00,0.06,0.00
 2012,India,356,country,2010 onwards,5.81,4.07,0.40,0.55,0.34,0.36,0.00,0.08,0.00
@@ -1068,9 +855,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,India,356,country,2010 onwards,8.24,6.31,0.61,0.63,0.19,0.40,0.02,0.09,0.00
 2020,India,356,country,2010 onwards,8.32,6.62,0.31,0.58,0.23,0.48,0.02,0.09,0.00
 2021,India,356,country,2010 onwards,8.88,7.06,0.35,0.56,0.34,0.49,0.00,0.08,0.00
-2022,India,356,country,2010 onwards,8.81,7.00,0.34,0.56,0.34,0.49,0.00,0.08,0.00
-2023,India,356,country,2010 onwards,8.73,6.94,0.34,0.56,0.33,0.48,0.00,0.08,0.00
-2024,India,356,country,2010 onwards,8.65,6.88,0.34,0.55,0.33,0.48,0.00,0.07,0.00
 2010,Indonesia,360,country,2010 onwards,27.44,9.00,3.63,11.33,1.05,1.92,0.37,0.10,0.03
 2011,Indonesia,360,country,2010 onwards,30.21,10.69,3.86,11.67,1.09,2.04,0.47,0.10,0.29
 2012,Indonesia,360,country,2010 onwards,30.64,11.47,4.21,10.92,1.47,1.88,0.38,0.18,0.14
@@ -1083,9 +867,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Indonesia,360,country,2010 onwards,42.37,19.44,3.90,10.06,4.52,3.53,0.29,0.53,0.09
 2020,Indonesia,360,country,2010 onwards,39.28,17.11,3.68,9.92,4.53,3.08,0.33,0.48,0.14
 2021,Indonesia,360,country,2010 onwards,41.07,17.81,6.77,11.27,0.87,3.44,0.30,0.49,0.10
-2022,Indonesia,360,country,2010 onwards,40.76,17.68,6.72,11.19,0.87,3.42,0.30,0.49,0.10
-2023,Indonesia,360,country,2010 onwards,40.42,17.53,6.67,11.09,0.86,3.39,0.30,0.48,0.10
-2024,Indonesia,360,country,2010 onwards,40.09,17.39,6.61,11.00,0.85,3.36,0.29,0.48,0.10
 2010,Iran,364,country,2010 onwards,8.27,3.75,0.90,3.04,0.36,0.11,0.00,0.00,0.10
 2011,Iran,364,country,2010 onwards,8.75,4.01,0.96,3.16,0.46,0.15,0.00,0.00,0.01
 2012,Iran,364,country,2010 onwards,9.28,4.71,0.89,3.14,0.36,0.14,0.02,0.00,0.02
@@ -1098,9 +879,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Iran,364,country,2010 onwards,12.51,5.73,2.09,4.05,0.40,0.22,0.03,,0.01
 2020,Iran,364,country,2010 onwards,12.24,5.77,1.56,4.05,0.34,0.50,0.02,0.00,0.00
 2021,Iran,364,country,2010 onwards,11.58,5.64,1.34,4.19,0.01,0.39,0.01,,0.00
-2022,Iran,364,country,2010 onwards,11.44,5.57,1.33,4.14,0.01,0.38,0.01,,0.00
-2023,Iran,364,country,2010 onwards,11.30,5.50,1.31,4.09,0.01,0.38,0.01,,0.00
-2024,Iran,364,country,2010 onwards,11.18,5.45,1.30,4.05,0.01,0.37,0.01,,0.00
 2010,Iraq,368,country,2010 onwards,3.10,1.29,1.10,0.32,0.40,0.00,0.00,0.00,0.00
 2011,Iraq,368,country,2010 onwards,3.09,1.71,0.87,0.26,0.25,0.00,0.00,0.00,0.00
 2012,Iraq,368,country,2010 onwards,3.85,2.64,0.52,0.36,0.30,0.04,0.00,0.00,0.00
@@ -1113,9 +891,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Iraq,368,country,2010 onwards,3.16,2.26,0.27,0.39,0.17,0.07,0.00,0.00,0.00
 2020,Iraq,368,country,2010 onwards,2.99,2.06,0.34,0.44,0.08,0.07,0.00,0.01,0.00
 2021,Iraq,368,country,2010 onwards,2.77,1.83,0.42,0.40,0.06,0.07,0.00,0.00,0.00
-2022,Iraq,368,country,2010 onwards,2.71,1.78,0.41,0.39,0.06,0.07,0.00,0.00,0.00
-2023,Iraq,368,country,2010 onwards,2.65,1.74,0.40,0.38,0.06,0.07,0.00,0.00,0.00
-2024,Iraq,368,country,2010 onwards,2.59,1.71,0.39,0.37,0.06,0.06,0.00,0.00,0.00
 2010,Ireland,372,country,2010 onwards,22.48,1.16,9.19,7.70,0.04,3.08,0.05,1.25,0.02
 2011,Ireland,372,country,2010 onwards,20.81,1.62,7.85,7.87,0.04,2.75,0.05,0.62,0.01
 2012,Ireland,372,country,2010 onwards,20.72,1.38,8.15,6.62,0.02,2.27,0.11,2.17,0.00
@@ -1128,9 +903,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Ireland,372,country,2010 onwards,21.11,2.65,10.11,5.55,0.02,1.54,0.30,0.94,0.01
 2020,Ireland,372,country,2010 onwards,21.43,2.81,8.49,5.57,0.00,1.92,0.12,2.51,0.01
 2021,Ireland,372,country,2010 onwards,18.55,1.44,9.03,4.17,0.00,2.04,0.12,1.75,0.00
-2022,Ireland,372,country,2010 onwards,18.26,1.41,8.89,4.10,0.00,2.01,0.12,1.72,0.00
-2023,Ireland,372,country,2010 onwards,17.95,1.39,8.74,4.03,0.00,1.98,0.12,1.69,0.00
-2024,Ireland,372,country,2010 onwards,17.75,1.38,8.64,3.99,0.00,1.95,0.12,1.67,0.00
 2010,Israel,376,country,2010 onwards,22.32,5.89,10.62,4.53,0.20,0.61,0.13,0.34,
 2011,Israel,376,country,2010 onwards,24.36,6.02,12.19,4.62,0.21,0.73,0.13,0.44,
 2012,Israel,376,country,2010 onwards,21.11,9.49,4.42,6.05,0.27,0.61,0.09,0.15,0.03
@@ -1143,9 +915,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Israel,376,country,2010 onwards,23.27,12.56,3.45,6.03,0.21,0.51,0.17,0.33,0.00
 2020,Israel,376,country,2010 onwards,22.61,12.50,3.17,5.69,0.11,0.59,0.21,0.32,0.01
 2021,Israel,376,country,2010 onwards,25.61,14.13,3.66,6.21,0.20,0.87,0.16,0.37,0.01
-2022,Israel,376,country,2010 onwards,25.16,13.88,3.60,6.10,0.20,0.86,0.16,0.37,0.01
-2023,Israel,376,country,2010 onwards,24.75,13.65,3.54,6.00,0.19,0.85,0.16,0.36,0.01
-2024,Israel,376,country,2010 onwards,24.40,13.46,3.49,5.92,0.19,0.83,0.16,0.36,0.01
 2010,Italy,380,country,2010 onwards,27.13,2.76,6.72,4.54,1.78,2.47,3.38,5.43,0.04
 2011,Italy,380,country,2010 onwards,27.93,2.87,6.75,4.71,1.59,2.42,3.21,6.33,0.04
 2012,Italy,380,country,2010 onwards,26.11,3.06,6.84,4.57,1.21,1.99,2.99,5.43,0.01
@@ -1158,9 +927,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Italy,380,country,2010 onwards,28.92,3.97,7.78,5.10,1.49,2.19,3.73,4.65,0.01
 2020,Italy,380,country,2010 onwards,26.68,3.56,7.14,4.80,1.32,1.96,3.08,4.82,0.01
 2021,Italy,380,country,2010 onwards,29.75,3.93,7.63,5.05,1.48,2.43,3.72,5.50,0.00
-2022,Italy,380,country,2010 onwards,29.80,3.94,7.65,5.06,1.48,2.43,3.73,5.51,0.00
-2023,Italy,380,country,2010 onwards,29.86,3.95,7.66,5.07,1.49,2.43,3.74,5.52,0.00
-2024,Italy,380,country,2010 onwards,29.94,3.96,7.68,5.08,1.49,2.44,3.75,5.53,0.00
 2010,Jamaica,388,country,2010 onwards,24.06,1.69,0.07,7.70,12.49,0.54,0.08,1.48,0.00
 2011,Jamaica,388,country,2010 onwards,25.29,0.75,0.05,8.67,13.75,0.57,0.01,1.48,0.00
 2012,Jamaica,388,country,2010 onwards,23.82,0.57,0.01,8.51,12.12,0.58,0.01,2.02,0.00
@@ -1173,9 +939,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Jamaica,388,country,2010 onwards,27.66,1.73,0.01,8.90,13.80,1.51,0.19,1.46,0.05
 2020,Jamaica,388,country,2010 onwards,26.92,1.36,0.82,9.95,12.74,1.01,0.06,0.96,0.01
 2021,Jamaica,388,country,2010 onwards,27.87,1.27,1.29,11.45,10.94,1.56,0.10,1.23,0.03
-2022,Jamaica,388,country,2010 onwards,27.86,1.27,1.29,11.44,10.94,1.55,0.10,1.23,0.03
-2023,Jamaica,388,country,2010 onwards,27.85,1.27,1.29,11.44,10.94,1.55,0.10,1.23,0.03
-2024,Jamaica,388,country,2010 onwards,27.86,1.27,1.29,11.44,10.94,1.55,0.10,1.23,0.03
 2010,Japan,392,country,2010 onwards,52.85,4.77,7.18,14.29,6.84,7.56,4.11,7.60,0.50
 2011,Japan,392,country,2010 onwards,51.21,4.88,6.72,14.17,7.28,7.64,3.87,6.25,0.40
 2012,Japan,392,country,2010 onwards,51.57,6.26,7.44,13.66,5.69,7.99,3.73,6.53,0.26
@@ -1188,9 +951,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Japan,392,country,2010 onwards,44.34,5.35,6.52,12.70,5.21,6.25,2.71,5.45,0.15
 2020,Japan,392,country,2010 onwards,41.81,5.43,6.29,11.88,4.60,5.41,2.72,5.35,0.12
 2021,Japan,392,country,2010 onwards,41.26,5.52,6.38,11.21,4.66,6.30,2.46,4.61,0.13
-2022,Japan,392,country,2010 onwards,41.49,5.55,6.42,11.28,4.68,6.33,2.47,4.64,0.13
-2023,Japan,392,country,2010 onwards,41.70,5.57,6.45,11.33,4.71,6.36,2.48,4.66,0.13
-2024,Japan,392,country,2010 onwards,41.90,5.60,6.48,11.39,4.73,6.39,2.49,4.68,0.13
 2010,Jordan,400,country,2010 onwards,5.94,0.16,0.41,2.86,2.37,0.13,0.01,0.01,
 2011,Jordan,400,country,2010 onwards,5.14,0.15,0.28,1.93,2.63,0.14,0.01,0.01,
 2012,Jordan,400,country,2010 onwards,6.68,0.77,0.37,3.75,1.61,0.16,0.01,0.01,0.00
@@ -1203,9 +963,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Jordan,400,country,2010 onwards,4.98,0.80,0.76,2.43,0.83,0.13,0.02,0.01,0.00
 2020,Jordan,400,country,2010 onwards,5.74,0.82,0.69,3.28,0.78,0.15,0.01,0.01,0.00
 2021,Jordan,400,country,2010 onwards,4.93,0.82,0.99,2.02,0.87,0.18,0.02,0.02,0.00
-2022,Jordan,400,country,2010 onwards,4.84,0.80,0.97,1.99,0.86,0.18,0.02,0.02,0.00
-2023,Jordan,400,country,2010 onwards,4.77,0.79,0.96,1.96,0.84,0.17,0.02,0.02,0.00
-2024,Jordan,400,country,2010 onwards,4.72,0.78,0.95,1.94,0.84,0.17,0.02,0.02,0.00
 2010,Kazakhstan,398,country,2010 onwards,5.01,1.70,0.31,2.45,0.47,0.05,0.01,0.02,0.01
 2011,Kazakhstan,398,country,2010 onwards,4.68,1.24,0.48,2.36,0.49,0.05,0.01,0.03,0.01
 2012,Kazakhstan,398,country,2010 onwards,4.59,1.48,0.25,2.15,0.60,0.06,0.03,0.02,0.00
@@ -1218,9 +975,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Kazakhstan,398,country,2010 onwards,3.67,1.37,0.27,1.50,0.39,0.10,0.02,0.03,0.00
 2020,Kazakhstan,398,country,2010 onwards,3.82,1.20,0.39,1.79,0.22,0.12,0.04,0.04,0.02
 2021,Kazakhstan,398,country,2010 onwards,4.04,1.38,0.49,1.56,0.31,0.18,0.05,0.06,0.01
-2022,Kazakhstan,398,country,2010 onwards,3.99,1.36,0.49,1.54,0.31,0.18,0.05,0.06,0.01
-2023,Kazakhstan,398,country,2010 onwards,3.93,1.34,0.48,1.52,0.30,0.18,0.05,0.06,0.01
-2024,Kazakhstan,398,country,2010 onwards,3.88,1.33,0.47,1.50,0.30,0.18,0.04,0.06,0.01
 2010,Kenya,404,country,2010 onwards,3.33,3.02,0.10,0.15,0.06,0.01,0.00,0.00,0.00
 2011,Kenya,404,country,2010 onwards,4.39,4.11,0.08,0.16,0.03,0.01,0.00,0.00,0.00
 2012,Kenya,404,country,2010 onwards,3.73,3.43,0.10,0.17,0.02,0.01,0.00,0.00,0.00
@@ -1233,9 +987,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Kenya,404,country,2010 onwards,3.02,2.24,0.28,0.28,0.21,0.00,0.01,0.00,0.00
 2020,Kenya,404,country,2010 onwards,2.88,2.39,0.28,0.15,0.01,0.02,0.01,0.00,0.00
 2021,Kenya,404,country,2010 onwards,2.98,2.49,0.29,0.16,0.01,0.02,0.01,0.00,0.00
-2022,Kenya,404,country,2010 onwards,2.92,2.44,0.29,0.15,0.01,0.02,0.01,0.00,0.00
-2023,Kenya,404,country,2010 onwards,2.86,2.39,0.28,0.15,0.01,0.02,0.01,0.00,0.00
-2024,Kenya,404,country,2010 onwards,2.81,2.35,0.28,0.15,0.01,0.02,0.01,0.00,0.00
 2010,Kiribati,296,country,2010 onwards,72.73,0.11,20.91,48.75,0.60,1.87,0.02,0.04,0.44
 2011,Kiribati,296,country,2010 onwards,72.97,0.07,17.32,53.02,0.89,1.25,0.01,0.07,0.34
 2012,Kiribati,296,country,2010 onwards,73.55,0.28,15.92,55.42,0.54,0.96,0.02,0.09,0.32
@@ -1248,9 +999,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Kiribati,296,country,2010 onwards,76.88,0.03,13.17,54.29,8.90,0.23,0.05,0.20,0.00
 2020,Kiribati,296,country,2010 onwards,76.55,0.18,12.89,59.39,3.66,0.21,0.01,0.18,0.02
 2021,Kiribati,296,country,2010 onwards,76.25,0.03,13.36,58.68,3.64,0.26,0.01,0.26,0.00
-2022,Kiribati,296,country,2010 onwards,75.03,0.03,13.15,57.74,3.58,0.25,0.01,0.26,0.00
-2023,Kiribati,296,country,2010 onwards,73.86,0.03,12.95,56.85,3.52,0.25,0.01,0.25,0.00
-2024,Kiribati,296,country,2010 onwards,72.77,0.03,12.75,56.01,3.47,0.25,0.01,0.25,0.00
 2010,Kuwait,414,country,2010 onwards,14.92,1.52,1.99,3.52,5.72,2.01,0.02,0.13,0.00
 2011,Kuwait,414,country,2010 onwards,14.09,1.47,0.95,3.36,6.33,1.85,0.02,0.11,0.00
 2012,Kuwait,414,country,2010 onwards,16.02,4.24,2.07,3.87,3.83,1.62,0.03,0.36,0.00
@@ -1263,9 +1011,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Kuwait,414,country,2010 onwards,14.18,2.49,2.38,4.80,1.97,2.30,0.05,0.18,0.02
 2020,Kuwait,414,country,2010 onwards,15.38,2.65,3.04,5.13,1.68,2.59,0.03,0.23,0.04
 2021,Kuwait,414,country,2010 onwards,14.33,2.93,2.37,3.74,1.91,3.10,0.04,0.24,0.01
-2022,Kuwait,414,country,2010 onwards,13.62,2.78,2.25,3.56,1.81,2.94,0.03,0.22,0.01
-2023,Kuwait,414,country,2010 onwards,12.92,2.64,2.14,3.37,1.72,2.79,0.03,0.21,0.01
-2024,Kuwait,414,country,2010 onwards,12.67,2.59,2.10,3.31,1.69,2.74,0.03,0.21,0.01
 2010,Kyrgyzstan,417,country,2010 onwards,2.05,0.10,0.03,1.55,0.35,0.00,0.00,0.01,
 2011,Kyrgyzstan,417,country,2010 onwards,2.29,0.14,0.06,1.58,0.50,0.01,0.00,0.01,
 2012,Kyrgyzstan,417,country,2010 onwards,2.56,0.23,0.06,1.50,0.74,0.01,0.01,0.01,
@@ -1278,9 +1023,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Kyrgyzstan,417,country,2010 onwards,0.91,0.13,0.19,0.54,0.05,0.00,0.00,0.00,
 2020,Kyrgyzstan,417,country,2010 onwards,0.73,0.19,0.13,0.36,0.05,0.00,0.01,,0.00
 2021,Kyrgyzstan,417,country,2010 onwards,1.51,0.68,0.08,0.67,0.07,0.00,0.00,0.00,0.00
-2022,Kyrgyzstan,417,country,2010 onwards,1.48,0.67,0.08,0.66,0.07,0.00,0.00,0.00,0.00
-2023,Kyrgyzstan,417,country,2010 onwards,1.46,0.65,0.08,0.65,0.07,0.00,0.00,0.00,0.00
-2024,Kyrgyzstan,417,country,2010 onwards,1.43,0.64,0.08,0.64,0.07,0.00,0.00,0.00,0.00
 2010,Laos,418,country,2010 onwards,17.94,17.84,0.00,0.04,0.06,0.00,0.00,0.00,0.00
 2011,Laos,418,country,2010 onwards,20.30,20.17,0.00,0.07,0.06,0.00,0.00,0.00,0.00
 2012,Laos,418,country,2010 onwards,20.94,20.88,0.00,0.01,0.03,0.00,0.00,0.00,0.00
@@ -1293,9 +1035,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Laos,418,country,2010 onwards,27.35,25.93,0.00,0.19,0.57,0.62,0.01,0.01,0.01
 2020,Laos,418,country,2010 onwards,28.68,27.25,0.00,0.10,0.77,0.51,0.01,0.02,0.02
 2021,Laos,418,country,2010 onwards,29.33,27.68,0.00,0.09,1.02,0.42,0.02,0.06,0.02
-2022,Laos,418,country,2010 onwards,28.91,27.29,0.00,0.09,1.01,0.41,0.02,0.06,0.02
-2023,Laos,418,country,2010 onwards,28.52,26.92,0.00,0.09,1.00,0.41,0.02,0.06,0.02
-2024,Laos,418,country,2010 onwards,28.13,26.55,0.00,0.09,0.98,0.40,0.02,0.06,0.02
 2010,Latvia,428,country,2010 onwards,26.91,4.71,3.52,12.54,4.17,0.96,0.05,0.95,0.00
 2011,Latvia,428,country,2010 onwards,25.51,3.75,3.89,12.06,4.34,0.96,0.06,0.45,0.00
 2012,Latvia,428,country,2010 onwards,21.14,2.96,3.05,11.13,2.57,1.03,0.12,0.28,0.00
@@ -1308,9 +1047,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Latvia,428,country,2010 onwards,24.72,4.25,1.65,12.68,3.88,1.75,0.23,0.27,0.01
 2020,Latvia,428,country,2010 onwards,22.93,6.41,2.48,11.10,1.46,1.00,0.14,0.33,0.01
 2021,Latvia,428,country,2010 onwards,24.01,5.74,1.09,14.22,1.22,1.05,0.15,0.52,0.02
-2022,Latvia,428,country,2010 onwards,24.07,5.75,1.10,14.26,1.22,1.06,0.15,0.52,0.02
-2023,Latvia,428,country,2010 onwards,24.05,5.75,1.09,14.25,1.22,1.06,0.15,0.52,0.02
-2024,Latvia,428,country,2010 onwards,24.19,5.78,1.10,14.33,1.23,1.06,0.15,0.52,0.02
 2010,Lebanon,422,country,2010 onwards,10.42,0.48,0.65,3.23,4.51,1.12,0.09,0.34,
 2011,Lebanon,422,country,2010 onwards,9.94,0.59,0.50,2.60,4.61,1.21,0.10,0.33,
 2012,Lebanon,422,country,2010 onwards,9.93,2.35,1.01,3.44,1.73,1.09,0.15,0.14,0.00
@@ -1323,9 +1059,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Lebanon,422,country,2010 onwards,8.75,1.60,0.93,3.01,1.71,1.17,0.18,0.15,0.00
 2020,Lebanon,422,country,2010 onwards,5.03,0.94,0.54,2.34,0.80,0.35,0.02,0.03,0.00
 2021,Lebanon,422,country,2010 onwards,4.79,0.65,0.41,2.22,0.85,0.60,0.03,0.03,0.00
-2022,Lebanon,422,country,2010 onwards,4.77,0.64,0.41,2.21,0.84,0.60,0.03,0.03,0.00
-2023,Lebanon,422,country,2010 onwards,4.74,0.64,0.41,2.20,0.84,0.59,0.03,0.03,0.00
-2024,Lebanon,422,country,2010 onwards,4.71,0.64,0.41,2.18,0.84,0.59,0.03,0.03,0.00
 2010,Lesotho,426,country,2010 onwards,0.88,0.06,0.11,0.49,0.18,0.03,0.00,0.01,
 2011,Lesotho,426,country,2010 onwards,1.81,0.03,0.39,1.13,0.22,0.03,0.00,0.02,
 2012,Lesotho,426,country,2010 onwards,1.45,0.24,0.05,0.94,0.20,0.01,,0.01,
@@ -1338,9 +1071,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Lesotho,426,country,2010 onwards,1.92,0.84,0.11,0.70,0.26,0.01,0.00,0.00,0.00
 2020,Lesotho,426,country,2010 onwards,2.34,0.81,0.29,1.08,0.11,0.00,0.00,0.00,0.03
 2021,Lesotho,426,country,2010 onwards,1.97,0.38,0.33,1.08,0.06,0.02,0.00,0.01,0.08
-2022,Lesotho,426,country,2010 onwards,1.94,0.38,0.33,1.07,0.06,0.02,0.00,0.01,0.08
-2023,Lesotho,426,country,2010 onwards,1.92,0.38,0.33,1.05,0.06,0.02,0.00,0.01,0.08
-2024,Lesotho,426,country,2010 onwards,1.90,0.37,0.32,1.04,0.06,0.02,0.00,0.01,0.08
 2010,Liberia,430,country,2010 onwards,4.79,0.58,0.95,1.68,1.53,0.04,0.01,0.00,0.00
 2011,Liberia,430,country,2010 onwards,5.18,0.57,0.98,2.06,1.52,0.04,0.01,0.00,0.00
 2012,Liberia,430,country,2010 onwards,5.25,0.60,1.05,2.33,1.22,0.04,0.01,0.00,0.00
@@ -1353,9 +1083,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Liberia,430,country,2010 onwards,4.22,0.22,1.85,1.55,0.51,0.02,0.04,0.03,0.00
 2020,Liberia,430,country,2010 onwards,4.68,0.30,1.63,2.02,0.68,0.03,0.03,0.00,0.00
 2021,Liberia,430,country,2010 onwards,4.96,0.41,1.53,2.08,0.87,0.06,0.02,0.00,0.00
-2022,Liberia,430,country,2010 onwards,4.85,0.40,1.49,2.04,0.85,0.06,0.02,0.00,0.00
-2023,Liberia,430,country,2010 onwards,4.75,0.39,1.46,1.99,0.83,0.05,0.02,0.00,0.00
-2024,Liberia,430,country,2010 onwards,4.65,0.38,1.43,1.95,0.81,0.05,0.02,0.00,0.00
 2010,Libya,434,country,2010 onwards,20.59,0.05,4.98,14.93,0.02,0.19,0.39,0.03,0.00
 2011,Libya,434,country,2010 onwards,16.75,0.07,3.06,13.12,0.11,0.12,0.25,0.03,0.00
 2012,Libya,434,country,2010 onwards,22.74,0.26,3.98,17.70,0.29,0.12,0.35,0.05,0.00
@@ -1368,9 +1095,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Libya,434,country,2010 onwards,19.70,0.65,2.77,15.49,0.15,0.12,0.26,0.27,0.00
 2020,Libya,434,country,2010 onwards,16.46,0.02,3.10,12.45,0.48,0.09,0.30,0.01,0.00
 2021,Libya,434,country,2010 onwards,13.18,0.03,3.22,9.30,0.19,0.10,0.32,0.01,0.00
-2022,Libya,434,country,2010 onwards,13.02,0.03,3.18,9.19,0.19,0.09,0.32,0.01,0.00
-2023,Libya,434,country,2010 onwards,12.88,0.03,3.15,9.09,0.19,0.09,0.31,0.01,0.00
-2024,Libya,434,country,2010 onwards,12.74,0.03,3.12,8.99,0.19,0.09,0.31,0.01,0.00
 2010,Lithuania,440,country,2010 onwards,34.09,4.43,2.60,25.48,0.01,0.73,0.09,0.62,0.13
 2011,Lithuania,440,country,2010 onwards,33.69,1.96,3.76,26.33,0.33,0.73,0.09,0.40,0.09
 2012,Lithuania,440,country,2010 onwards,27.19,2.25,2.40,21.33,0.27,0.61,0.10,0.22,0.01
@@ -1383,9 +1107,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Lithuania,440,country,2010 onwards,29.57,1.15,0.93,23.92,,2.59,0.26,0.70,0.02
 2020,Lithuania,440,country,2010 onwards,29.07,1.93,1.03,22.26,0.00,2.68,0.43,0.70,0.02
 2021,Lithuania,440,country,2010 onwards,29.69,1.20,1.22,22.16,0.00,3.47,0.51,1.09,0.03
-2022,Lithuania,440,country,2010 onwards,29.45,1.19,1.21,21.98,0.00,3.44,0.51,1.08,0.03
-2023,Lithuania,440,country,2010 onwards,29.07,1.17,1.20,21.70,0.00,3.40,0.50,1.07,0.03
-2024,Lithuania,440,country,2010 onwards,29.01,1.17,1.20,21.66,0.00,3.39,0.50,1.07,0.03
 2010,Luxembourg,442,country,2010 onwards,29.42,2.99,6.30,5.45,3.38,5.79,0.70,4.57,0.25
 2011,Luxembourg,442,country,2010 onwards,30.62,5.31,6.44,4.73,3.30,5.84,0.67,4.17,0.17
 2012,Luxembourg,442,country,2010 onwards,35.40,9.08,7.44,4.98,2.26,6.30,0.83,4.35,0.16
@@ -1398,9 +1119,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Luxembourg,442,country,2010 onwards,32.63,7.39,8.42,4.55,1.49,4.97,1.10,4.64,0.07
 2020,Luxembourg,442,country,2010 onwards,31.88,7.13,8.05,4.82,1.53,4.79,1.16,4.35,0.06
 2021,Luxembourg,442,country,2010 onwards,31.46,7.30,7.86,4.37,1.54,4.96,1.11,4.26,0.06
-2022,Luxembourg,442,country,2010 onwards,30.83,7.16,7.71,4.28,1.51,4.86,1.09,4.17,0.05
-2023,Luxembourg,442,country,2010 onwards,30.29,7.03,7.57,4.21,1.49,4.78,1.07,4.10,0.05
-2024,Luxembourg,442,country,2010 onwards,29.93,6.95,7.48,4.16,1.47,4.72,1.05,4.05,0.05
 2010,Macao,446,country,2010 onwards,56.43,6.95,1.40,1.58,21.83,9.12,2.11,13.35,0.10
 2011,Macao,446,country,2010 onwards,57.88,7.38,1.51,1.10,22.14,9.33,1.93,14.37,0.13
 2012,Macao,446,country,2010 onwards,53.32,12.48,0.87,1.97,16.24,9.71,2.34,9.11,0.60
@@ -1413,9 +1131,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Macao,446,country,2010 onwards,68.86,14.97,1.75,2.27,12.00,15.15,2.75,19.28,0.68
 2020,Macao,446,country,2010 onwards,60.39,15.05,1.42,2.33,10.88,10.69,2.25,17.31,0.46
 2021,Macao,446,country,2010 onwards,62.84,14.19,1.85,1.92,12.29,11.27,2.45,18.05,0.82
-2022,Macao,446,country,2010 onwards,61.95,13.99,1.83,1.89,12.11,11.11,2.42,17.79,0.81
-2023,Macao,446,country,2010 onwards,61.12,13.81,1.80,1.86,11.95,10.96,2.39,17.55,0.80
-2024,Macao,446,country,2010 onwards,60.58,13.68,1.79,1.85,11.85,10.86,2.37,17.40,0.79
 2010,Madagascar,450,country,2010 onwards,5.42,1.73,0.24,0.99,2.17,0.23,0.02,0.00,0.04
 2011,Madagascar,450,country,2010 onwards,5.06,1.50,0.24,0.97,2.15,0.14,0.01,0.00,0.04
 2012,Madagascar,450,country,2010 onwards,4.70,1.30,0.22,0.68,1.79,0.45,0.23,0.00,0.03
@@ -1428,9 +1143,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Madagascar,450,country,2010 onwards,3.85,0.51,0.00,1.11,0.95,0.52,0.29,0.45,0.02
 2020,Madagascar,450,country,2010 onwards,3.47,0.60,0.03,0.70,1.33,0.41,0.26,0.11,0.04
 2021,Madagascar,450,country,2010 onwards,3.85,0.34,0.06,1.12,1.60,0.33,0.30,0.07,0.04
-2022,Madagascar,450,country,2010 onwards,3.76,0.33,0.06,1.09,1.56,0.32,0.29,0.06,0.04
-2023,Madagascar,450,country,2010 onwards,3.67,0.32,0.06,1.06,1.53,0.31,0.28,0.06,0.04
-2024,Madagascar,450,country,2010 onwards,3.58,0.31,0.06,1.04,1.49,0.31,0.27,0.06,0.04
 2010,Malawi,454,country,2010 onwards,7.10,6.81,0.00,0.03,0.26,0.00,0.00,0.00,
 2011,Malawi,454,country,2010 onwards,5.77,5.57,0.00,0.03,0.16,0.00,0.00,0.00,
 2012,Malawi,454,country,2010 onwards,8.36,8.18,0.00,0.03,0.15,0.00,0.00,0.00,
@@ -1443,9 +1155,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Malawi,454,country,2010 onwards,9.69,9.42,0.00,0.06,0.21,0.00,0.00,0.00,0.00
 2020,Malawi,454,country,2010 onwards,9.57,9.38,0.00,0.05,0.13,0.00,0.00,0.00,0.00
 2021,Malawi,454,country,2010 onwards,9.24,9.04,0.00,0.06,0.13,0.00,0.00,0.00,
-2022,Malawi,454,country,2010 onwards,9.00,8.81,0.00,0.06,0.13,0.00,0.00,0.00,
-2023,Malawi,454,country,2010 onwards,8.77,8.59,0.00,0.06,0.12,0.00,0.00,0.00,
-2024,Malawi,454,country,2010 onwards,8.55,8.37,0.00,0.06,0.12,0.00,0.00,0.00,
 2010,Malaysia,458,country,2010 onwards,60.01,6.77,9.74,19.67,13.02,5.52,1.67,3.49,0.12
 2011,Malaysia,458,country,2010 onwards,55.27,5.55,9.84,20.38,10.01,4.97,2.11,2.26,0.15
 2012,Malaysia,458,country,2010 onwards,59.60,7.07,10.46,18.74,12.49,6.11,2.71,1.77,0.24
@@ -1458,9 +1167,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Malaysia,458,country,2010 onwards,52.46,6.16,11.51,17.59,8.88,3.79,2.27,1.74,0.52
 2020,Malaysia,458,country,2010 onwards,49.90,5.71,10.04,17.40,7.90,4.49,2.24,1.94,0.18
 2021,Malaysia,458,country,2010 onwards,52.29,6.34,10.00,17.49,8.31,4.88,2.50,2.33,0.43
-2022,Malaysia,458,country,2010 onwards,51.66,6.26,9.88,17.28,8.21,4.83,2.47,2.30,0.43
-2023,Malaysia,458,country,2010 onwards,51.03,6.19,9.76,17.07,8.11,4.77,2.44,2.27,0.42
-2024,Malaysia,458,country,2010 onwards,50.41,6.11,9.64,16.87,8.02,4.71,2.41,2.24,0.42
 2010,Maldives,462,country,2010 onwards,174.16,0.35,0.24,119.33,51.23,2.07,0.37,0.56,0.00
 2011,Maldives,462,country,2010 onwards,169.76,0.36,0.25,110.70,54.61,2.39,0.44,0.93,0.07
 2012,Maldives,462,country,2010 onwards,164.60,0.49,0.21,115.11,44.82,2.51,0.44,0.98,0.06
@@ -1473,9 +1179,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Maldives,462,country,2010 onwards,85.98,1.68,0.64,74.77,1.42,4.39,0.94,1.98,0.15
 2020,Maldives,462,country,2010 onwards,86.35,0.70,0.48,80.31,1.87,1.70,0.33,0.79,0.18
 2021,Maldives,462,country,2010 onwards,58.17,1.53,0.79,48.43,1.31,3.35,0.83,1.66,0.27
-2022,Maldives,462,country,2010 onwards,57.29,1.50,0.77,47.70,1.29,3.30,0.82,1.64,0.26
-2023,Maldives,462,country,2010 onwards,57.09,1.50,0.77,47.53,1.29,3.29,0.82,1.63,0.26
-2024,Maldives,462,country,2010 onwards,56.89,1.49,0.77,47.36,1.28,3.28,0.81,1.63,0.26
 2010,Mali,466,country,2010 onwards,7.40,5.79,0.06,0.33,1.21,0.01,0.00,0.00,
 2011,Mali,466,country,2010 onwards,7.68,6.28,0.10,0.19,1.10,0.00,0.00,0.01,
 2012,Mali,466,country,2010 onwards,5.31,3.87,0.18,0.19,1.05,0.02,0.00,0.00,
@@ -1488,9 +1191,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Mali,466,country,2010 onwards,8.76,6.26,0.95,0.32,1.18,0.03,0.00,0.02,0.00
 2020,Mali,466,country,2010 onwards,9.04,5.77,0.01,1.11,2.11,0.02,0.00,0.02,0.00
 2021,Mali,466,country,2010 onwards,8.90,5.37,0.01,1.73,1.73,0.02,0.03,0.01,0.00
-2022,Mali,466,country,2010 onwards,8.64,5.21,0.01,1.68,1.68,0.02,0.03,0.01,0.00
-2023,Mali,466,country,2010 onwards,8.38,5.05,0.00,1.63,1.63,0.02,0.03,0.01,0.00
-2024,Mali,466,country,2010 onwards,8.14,4.91,0.00,1.59,1.58,0.02,0.03,0.01,0.00
 2010,Malta,470,country,2010 onwards,31.58,2.75,4.97,14.26,1.88,1.97,0.92,4.73,0.10
 2011,Malta,470,country,2010 onwards,31.17,3.88,3.39,13.90,2.00,2.03,1.44,4.45,0.08
 2012,Malta,470,country,2010 onwards,32.60,3.77,4.06,14.78,2.19,2.24,1.26,4.13,0.18
@@ -1503,15 +1203,9 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Malta,470,country,2010 onwards,31.83,3.64,3.03,17.20,1.38,1.65,1.14,3.79,0.00
 2020,Malta,470,country,2010 onwards,28.37,2.90,3.57,15.03,1.11,1.45,0.77,3.54,0.00
 2021,Malta,470,country,2010 onwards,31.61,2.99,4.26,15.18,3.46,1.25,0.84,3.62,0.00
-2022,Malta,470,country,2010 onwards,31.38,2.97,4.23,15.07,3.43,1.25,0.84,3.59,0.00
-2023,Malta,470,country,2010 onwards,31.10,2.94,4.20,14.93,3.40,1.23,0.83,3.56,0.00
-2024,Malta,470,country,2010 onwards,30.72,2.91,4.14,14.75,3.36,1.22,0.82,3.51,0.00
 2019,Marshall Islands,584,country,2010 onwards,41.39,0.92,2.12,18.06,18.58,1.23,0.30,0.10,0.08
 2020,Marshall Islands,584,country,2010 onwards,41.13,1.35,2.96,21.11,13.53,0.96,0.67,0.55,0.00
 2021,Marshall Islands,584,country,2010 onwards,41.83,1.80,3.30,18.96,14.64,1.47,1.37,0.28,0.00
-2022,Marshall Islands,584,country,2010 onwards,43.18,1.85,3.41,19.57,15.11,1.52,1.42,0.29,0.00
-2023,Marshall Islands,584,country,2010 onwards,44.57,1.91,3.52,20.20,15.60,1.57,1.46,0.30,0.00
-2024,Marshall Islands,584,country,2010 onwards,46.09,1.98,3.64,20.89,16.13,1.62,1.51,0.31,0.00
 2010,Mauritania,478,country,2010 onwards,8.77,4.31,0.26,2.85,1.18,0.03,0.02,0.11,0.00
 2011,Mauritania,478,country,2010 onwards,8.81,4.27,0.26,2.91,1.27,0.06,0.02,0.00,0.03
 2012,Mauritania,478,country,2010 onwards,9.42,4.15,0.18,3.41,0.82,0.70,0.04,0.12,0.00
@@ -1524,9 +1218,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Mauritania,478,country,2010 onwards,8.54,3.36,0.20,1.91,1.31,0.08,0.13,1.55,
 2020,Mauritania,478,country,2010 onwards,9.97,3.27,0.18,3.53,1.48,0.07,0.09,1.36,
 2021,Mauritania,478,country,2010 onwards,9.95,3.17,0.23,4.65,1.13,0.05,0.09,0.62,0.00
-2022,Mauritania,478,country,2010 onwards,9.66,3.08,0.23,4.52,1.10,0.04,0.09,0.61,0.00
-2023,Mauritania,478,country,2010 onwards,9.38,2.99,0.22,4.38,1.07,0.04,0.09,0.59,0.00
-2024,Mauritania,478,country,2010 onwards,9.11,2.90,0.21,4.26,1.04,0.04,0.08,0.57,0.00
 2010,Mauritius,480,country,2010 onwards,21.00,0.27,5.66,9.66,2.18,1.90,0.74,0.52,0.08
 2011,Mauritius,480,country,2010 onwards,21.32,0.14,4.27,8.70,4.26,2.25,1.01,0.69,0.00
 2012,Mauritius,480,country,2010 onwards,22.67,0.44,4.81,9.29,3.83,2.14,1.58,0.54,0.04
@@ -1539,9 +1230,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Mauritius,480,country,2010 onwards,27.69,1.48,2.91,14.45,3.47,3.09,1.69,0.53,0.08
 2020,Mauritius,480,country,2010 onwards,27.71,1.04,2.27,15.70,4.36,2.37,1.57,0.39,0.02
 2021,Mauritius,480,country,2010 onwards,27.06,0.89,2.02,16.73,3.69,2.40,1.09,0.22,0.01
-2022,Mauritius,480,country,2010 onwards,27.13,0.89,2.03,16.77,3.70,2.41,1.09,0.22,0.01
-2023,Mauritius,480,country,2010 onwards,27.19,0.90,2.03,16.81,3.71,2.41,1.09,0.22,0.01
-2024,Mauritius,480,country,2010 onwards,27.24,0.90,2.03,16.84,3.72,2.42,1.10,0.22,0.01
 2010,Mexico,484,country,2010 onwards,12.59,1.18,1.20,5.45,1.88,1.83,0.38,0.64,0.04
 2011,Mexico,484,country,2010 onwards,11.28,1.31,0.97,3.87,1.87,1.77,0.34,0.99,0.17
 2012,Mexico,484,country,2010 onwards,11.90,2.14,1.02,4.46,1.48,1.59,0.43,0.58,0.21
@@ -1554,15 +1242,9 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Mexico,484,country,2010 onwards,14.13,4.43,1.47,4.46,0.17,2.31,0.44,0.75,0.10
 2020,Mexico,484,country,2010 onwards,13.93,4.11,1.39,4.37,0.25,2.42,0.43,0.76,0.21
 2021,Mexico,484,country,2010 onwards,14.14,4.72,1.52,3.78,0.19,2.69,0.48,0.74,0.03
-2022,Mexico,484,country,2010 onwards,14.03,4.68,1.51,3.75,0.19,2.67,0.47,0.73,0.03
-2023,Mexico,484,country,2010 onwards,13.91,4.64,1.49,3.72,0.19,2.64,0.47,0.72,0.03
-2024,Mexico,484,country,2010 onwards,13.79,4.60,1.48,3.69,0.19,2.62,0.47,0.72,0.02
 2019,Micronesia (country),583,country,2010 onwards,49.74,0.05,1.01,32.08,15.97,0.26,0.20,0.01,0.15
 2020,Micronesia (country),583,country,2010 onwards,49.51,0.05,0.80,29.43,18.75,0.23,0.18,0.03,0.04
 2021,Micronesia (country),583,country,2010 onwards,49.43,0.06,1.29,28.06,19.58,0.24,0.19,0.02,0.00
-2022,Micronesia (country),583,country,2010 onwards,49.22,0.06,1.29,27.94,19.49,0.24,0.19,0.02,0.00
-2023,Micronesia (country),583,country,2010 onwards,48.99,0.06,1.28,27.81,19.40,0.24,0.19,0.02,0.00
-2024,Micronesia (country),583,country,2010 onwards,48.76,0.06,1.27,27.68,19.31,0.23,0.18,0.02,0.00
 2010,Moldova,498,country,2010 onwards,14.19,3.80,2.28,5.97,1.90,0.17,0.03,0.03,0.00
 2011,Moldova,498,country,2010 onwards,13.79,3.73,2.31,5.61,1.85,0.21,0.03,0.04,0.00
 2012,Moldova,498,country,2010 onwards,14.25,3.69,2.46,5.90,1.87,0.23,0.04,0.05,0.01
@@ -1575,9 +1257,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Moldova,498,country,2010 onwards,17.26,5.57,3.63,6.58,0.92,0.27,0.08,0.21,0.01
 2020,Moldova,498,country,2010 onwards,17.79,5.67,3.74,6.81,0.81,0.32,0.17,0.26,0.01
 2021,Moldova,498,country,2010 onwards,19.81,5.89,4.19,7.40,1.41,0.43,0.20,0.30,0.01
-2022,Moldova,498,country,2010 onwards,19.69,5.86,4.16,7.35,1.40,0.43,0.20,0.29,0.01
-2023,Moldova,498,country,2010 onwards,19.48,5.79,4.12,7.27,1.38,0.42,0.19,0.29,0.01
-2024,Moldova,498,country,2010 onwards,19.73,5.87,4.17,7.36,1.40,0.43,0.20,0.29,0.01
 2010,Mongolia,496,country,2010 onwards,0.62,0.00,0.04,0.53,0.04,0.00,0.00,0.02,0.00
 2011,Mongolia,496,country,2010 onwards,0.89,0.00,0.01,0.80,0.05,0.00,0.00,0.03,0.00
 2012,Mongolia,496,country,2010 onwards,1.14,0.01,0.14,0.91,0.09,0.01,0.00,0.00,0.00
@@ -1590,9 +1269,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Mongolia,496,country,2010 onwards,1.10,0.05,0.01,0.79,0.22,0.02,0.00,0.01,0.00
 2020,Mongolia,496,country,2010 onwards,1.03,0.03,0.00,0.89,0.10,0.01,0.00,0.00,0.00
 2021,Mongolia,496,country,2010 onwards,1.63,0.02,0.01,1.41,0.14,0.03,0.00,0.01,
-2022,Mongolia,496,country,2010 onwards,1.60,0.02,0.00,1.39,0.14,0.03,0.00,0.01,
-2023,Mongolia,496,country,2010 onwards,1.58,0.02,0.00,1.37,0.14,0.03,0.00,0.01,
-2024,Mongolia,496,country,2010 onwards,1.56,0.02,0.00,1.35,0.14,0.03,0.00,0.01,
 2010,Montenegro,499,country,2010 onwards,10.47,1.87,1.42,2.85,2.17,0.32,0.78,1.05,
 2011,Montenegro,499,country,2010 onwards,11.22,2.36,1.34,3.08,2.06,0.39,0.82,1.18,
 2012,Montenegro,499,country,2010 onwards,10.92,2.62,2.24,2.86,0.86,0.47,0.88,0.94,0.05
@@ -1605,9 +1281,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Montenegro,499,country,2010 onwards,15.99,2.43,3.27,5.76,1.09,0.90,1.49,0.97,0.07
 2020,Montenegro,499,country,2010 onwards,9.77,1.61,2.36,3.41,0.90,0.31,0.55,0.60,0.03
 2021,Montenegro,499,country,2010 onwards,12.50,1.87,2.73,3.67,1.13,0.83,1.30,0.92,0.06
-2022,Montenegro,499,country,2010 onwards,12.28,1.84,2.68,3.60,1.11,0.81,1.27,0.90,0.06
-2023,Montenegro,499,country,2010 onwards,11.92,1.78,2.60,3.50,1.08,0.79,1.24,0.88,0.06
-2024,Montenegro,499,country,2010 onwards,11.82,1.77,2.58,3.47,1.07,0.78,1.23,0.87,0.06
 2010,Morocco,504,country,2010 onwards,14.31,0.19,1.72,10.33,1.47,0.52,0.07,0.02,0.00
 2011,Morocco,504,country,2010 onwards,13.86,0.28,1.68,9.73,1.39,0.69,0.08,0.02,0.00
 2012,Morocco,504,country,2010 onwards,16.81,0.37,1.87,12.51,1.46,0.53,0.05,0.01,0.00
@@ -1620,9 +1293,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Morocco,504,country,2010 onwards,18.78,0.57,1.73,15.08,0.89,0.08,0.39,0.04,0.00
 2020,Morocco,504,country,2010 onwards,16.04,0.48,1.94,12.42,0.76,0.11,0.32,0.02,0.00
 2021,Morocco,504,country,2010 onwards,17.05,0.45,2.55,13.16,0.30,0.07,0.50,0.02,0.00
-2022,Morocco,504,country,2010 onwards,16.88,0.45,2.52,13.03,0.30,0.07,0.49,0.02,0.00
-2023,Morocco,504,country,2010 onwards,16.71,0.44,2.49,12.90,0.29,0.07,0.49,0.02,0.00
-2024,Morocco,504,country,2010 onwards,16.55,0.44,2.47,12.77,0.29,0.07,0.48,0.02,0.00
 2010,Mozambique,508,country,2010 onwards,7.48,1.95,0.02,0.17,4.97,0.32,0.05,0.00,0.00
 2011,Mozambique,508,country,2010 onwards,9.12,3.10,0.02,0.27,5.36,0.33,0.04,0.00,0.00
 2012,Mozambique,508,country,2010 onwards,9.46,2.76,0.03,0.35,5.86,0.38,0.07,0.01,0.00
@@ -1635,9 +1305,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Mozambique,508,country,2010 onwards,14.35,4.00,0.41,1.65,7.50,0.66,0.11,0.01,0.00
 2020,Mozambique,508,country,2010 onwards,14.63,3.07,0.32,2.27,8.22,0.67,0.08,0.00,0.00
 2021,Mozambique,508,country,2010 onwards,13.66,3.25,0.21,2.32,7.21,0.59,0.07,0.01,0.00
-2022,Mozambique,508,country,2010 onwards,13.26,3.15,0.21,2.25,7.00,0.57,0.07,0.01,0.00
-2023,Mozambique,508,country,2010 onwards,12.87,3.06,0.20,2.19,6.80,0.55,0.07,0.01,0.00
-2024,Mozambique,508,country,2010 onwards,12.50,2.97,0.20,2.12,6.60,0.54,0.07,0.01,0.00
 2010,Myanmar,104,country,2010 onwards,45.65,31.61,0.02,0.30,13.10,0.14,0.01,0.00,0.48
 2011,Myanmar,104,country,2010 onwards,45.44,31.33,0.02,0.29,13.60,0.17,0.01,0.00,0.02
 2012,Myanmar,104,country,2010 onwards,46.20,33.00,0.01,0.25,12.78,0.09,0.00,0.00,0.07
@@ -1650,9 +1317,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Myanmar,104,country,2010 onwards,45.49,30.65,0.00,0.09,14.63,0.08,0.00,0.00,0.03
 2020,Myanmar,104,country,2010 onwards,45.91,31.32,0.01,0.09,14.26,0.21,0.00,0.00,0.02
 2021,Myanmar,104,country,2010 onwards,40.34,26.29,0.00,0.05,13.88,0.10,0.00,0.00,0.01
-2022,Myanmar,104,country,2010 onwards,40.07,26.11,0.00,0.05,13.78,0.10,0.00,0.00,0.01
-2023,Myanmar,104,country,2010 onwards,39.79,25.92,0.00,0.05,13.69,0.10,0.00,0.00,0.01
-2024,Myanmar,104,country,2010 onwards,39.52,25.75,0.00,0.05,13.60,0.10,0.00,0.00,0.01
 2010,Namibia,516,country,2010 onwards,12.67,1.37,4.59,5.09,0.55,0.30,0.56,0.21,0.00
 2011,Namibia,516,country,2010 onwards,12.70,1.45,6.14,3.93,0.33,0.20,0.24,0.42,0.00
 2012,Namibia,516,country,2010 onwards,13.06,0.50,4.76,6.47,0.38,0.28,0.22,0.44,0.00
@@ -1665,15 +1329,9 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Namibia,516,country,2010 onwards,11.22,1.45,3.82,4.74,0.18,0.75,0.17,0.11,0.00
 2020,Namibia,516,country,2010 onwards,11.18,1.51,4.13,4.96,0.26,0.05,0.12,0.15,0.00
 2021,Namibia,516,country,2010 onwards,11.19,1.20,3.89,4.95,0.28,0.22,0.54,0.10,0.00
-2022,Namibia,516,country,2010 onwards,10.89,1.17,3.79,4.82,0.27,0.21,0.53,0.10,0.00
-2023,Namibia,516,country,2010 onwards,10.62,1.14,3.69,4.70,0.27,0.21,0.51,0.10,0.00
-2024,Namibia,516,country,2010 onwards,10.38,1.11,3.61,4.59,0.26,0.20,0.50,0.09,0.00
 2019,Nauru,520,country,2010 onwards,24.62,1.92,6.66,9.47,2.51,2.22,0.69,1.15,0.00
 2020,Nauru,520,country,2010 onwards,25.64,1.33,7.03,12.98,2.63,0.57,0.09,1.00,0.00
 2021,Nauru,520,country,2010 onwards,26.43,1.63,3.66,10.19,5.30,2.60,0.00,3.05,
-2022,Nauru,520,country,2010 onwards,26.23,1.62,3.63,10.11,5.26,2.58,0.00,3.02,
-2023,Nauru,520,country,2010 onwards,26.06,1.61,3.61,10.05,5.23,2.56,0.00,3.00,
-2024,Nauru,520,country,2010 onwards,25.91,1.60,3.59,9.99,5.20,2.55,0.00,2.99,
 2010,Nepal,524,country,2010 onwards,1.98,1.85,0.02,0.01,0.08,0.00,0.01,0.01,0.00
 2011,Nepal,524,country,2010 onwards,2.16,1.91,0.02,0.01,0.22,0.00,0.00,0.00,0.00
 2012,Nepal,524,country,2010 onwards,2.29,2.05,0.02,0.02,0.21,0.00,0.00,0.00,0.00
@@ -1686,9 +1344,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Nepal,524,country,2010 onwards,3.66,3.44,0.01,0.02,0.18,0.01,0.00,0.00,0.00
 2020,Nepal,524,country,2010 onwards,3.62,3.53,0.00,0.01,0.08,0.00,0.00,0.00,0.00
 2021,Nepal,524,country,2010 onwards,4.31,4.20,0.02,0.02,0.08,0.01,0.00,0.00,
-2022,Nepal,524,country,2010 onwards,4.28,4.17,0.02,0.02,0.08,0.01,0.00,0.00,
-2023,Nepal,524,country,2010 onwards,4.28,4.17,0.02,0.02,0.08,0.01,0.00,0.00,
-2024,Nepal,524,country,2010 onwards,4.29,4.18,0.02,0.02,0.08,0.01,0.00,0.00,
 2010,Netherlands,528,country,2010 onwards,24.21,3.61,7.64,9.63,0.02,1.73,0.18,1.41,0.00
 2011,Netherlands,528,country,2010 onwards,22.93,1.93,7.54,10.58,0.02,1.15,0.23,1.47,0.00
 2012,Netherlands,528,country,2010 onwards,23.89,3.35,8.48,9.65,0.01,1.60,0.22,0.58,0.00
@@ -1701,9 +1356,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Netherlands,528,country,2010 onwards,19.68,1.89,10.14,4.54,0.00,1.53,0.20,1.37,0.01
 2020,Netherlands,528,country,2010 onwards,20.19,2.07,9.35,6.01,,1.15,0.13,1.47,0.00
 2021,Netherlands,528,country,2010 onwards,19.95,1.93,10.14,4.98,,1.10,0.11,1.68,0.01
-2022,Netherlands,528,country,2010 onwards,19.76,1.92,10.04,4.93,,1.09,0.11,1.66,0.01
-2023,Netherlands,528,country,2010 onwards,19.55,1.90,9.93,4.88,,1.07,0.11,1.65,0.01
-2024,Netherlands,528,country,2010 onwards,19.41,1.88,9.86,4.85,,1.07,0.11,1.63,0.01
 2010,New Caledonia,540,country,2010 onwards,25.70,0.59,0.65,13.32,4.68,0.66,0.25,4.63,0.93
 2011,New Caledonia,540,country,2010 onwards,27.23,0.55,1.05,12.93,4.51,2.23,0.36,4.85,0.73
 2012,New Caledonia,540,country,2010 onwards,27.09,0.80,0.95,13.29,4.30,1.84,0.24,4.84,0.82
@@ -1716,9 +1368,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,New Caledonia,540,country,2010 onwards,24.08,1.12,2.33,15.39,1.30,0.59,0.34,2.28,0.72
 2020,New Caledonia,540,country,2010 onwards,25.26,1.31,1.87,15.57,2.04,0.80,0.33,3.00,0.35
 2021,New Caledonia,540,country,2010 onwards,22.87,1.19,1.44,14.44,1.98,0.47,0.33,2.67,0.36
-2022,New Caledonia,540,country,2010 onwards,22.72,1.18,1.43,14.34,1.96,0.47,0.33,2.65,0.36
-2023,New Caledonia,540,country,2010 onwards,22.50,1.17,1.42,14.20,1.95,0.47,0.32,2.62,0.35
-2024,New Caledonia,540,country,2010 onwards,22.29,1.16,1.40,14.07,1.93,0.46,0.32,2.60,0.35
 2010,New Zealand,554,country,2010 onwards,26.72,1.47,10.99,9.66,0.06,2.43,1.21,0.78,0.12
 2011,New Zealand,554,country,2010 onwards,25.93,2.33,9.25,9.95,0.00,2.15,1.50,0.61,0.13
 2012,New Zealand,554,country,2010 onwards,25.22,2.61,11.29,6.78,0.01,2.73,1.09,0.48,0.23
@@ -1731,9 +1380,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,New Zealand,554,country,2010 onwards,25.70,2.61,11.14,5.95,0.03,3.12,1.81,0.82,0.23
 2020,New Zealand,554,country,2010 onwards,25.41,2.90,12.11,4.28,0.00,3.58,1.55,0.76,0.22
 2021,New Zealand,554,country,2010 onwards,23.78,2.43,11.91,3.87,0.00,3.31,1.11,0.92,0.23
-2022,New Zealand,554,country,2010 onwards,23.67,2.42,11.86,3.85,0.00,3.29,1.10,0.91,0.23
-2023,New Zealand,554,country,2010 onwards,23.48,2.40,11.76,3.82,0.00,3.27,1.09,0.91,0.23
-2024,New Zealand,554,country,2010 onwards,23.30,2.38,11.67,3.79,0.00,3.24,1.08,0.90,0.23
 2010,Nicaragua,558,country,2010 onwards,6.53,0.23,0.27,3.43,0.07,1.63,0.00,0.80,0.10
 2011,Nicaragua,558,country,2010 onwards,5.75,0.17,0.11,3.30,0.17,1.21,0.00,0.76,0.02
 2012,Nicaragua,558,country,2010 onwards,5.48,0.15,0.08,3.57,0.17,0.42,0.01,1.08,0.01
@@ -1746,7 +1392,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Nicaragua,558,country,2010 onwards,6.58,0.27,0.37,3.35,0.09,0.45,0.01,1.29,0.75
 2020,Nicaragua,558,country,2010 onwards,5.93,0.37,0.14,3.48,0.03,0.31,0.01,1.23,0.36
 2021,Nicaragua,558,country,2010 onwards,7.53,0.39,0.40,3.45,0.07,0.42,0.01,2.16,0.63
-2022,Nicaragua,558,country,2010 onwards,7.44,0.38,0.40,3.41,0.07,0.42,0.01,2.14,0.62
 2010,Niger,562,country,2010 onwards,2.61,2.45,0.00,0.08,0.07,0.00,0.00,0.00,
 2011,Niger,562,country,2010 onwards,3.18,3.09,0.00,0.02,0.06,0.00,0.00,0.00,
 2012,Niger,562,country,2010 onwards,2.75,2.64,0.00,0.06,0.05,0.00,0.00,0.00,
@@ -1759,9 +1404,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Niger,562,country,2010 onwards,1.93,1.83,0.06,0.00,0.03,0.00,,0.00,0.00
 2020,Niger,562,country,2010 onwards,2.18,2.00,0.07,0.08,0.03,0.00,0.00,0.00,0.00
 2021,Niger,562,country,2010 onwards,1.99,1.86,0.04,0.05,0.03,0.00,0.00,0.00,
-2022,Niger,562,country,2010 onwards,1.93,1.80,0.04,0.05,0.03,0.00,0.00,0.00,
-2023,Niger,562,country,2010 onwards,1.87,1.74,0.04,0.05,0.03,0.00,0.00,0.00,
-2024,Niger,562,country,2010 onwards,1.81,1.69,0.04,0.05,0.03,0.00,0.00,0.00,
 2010,Nigeria,566,country,2010 onwards,13.40,2.97,5.63,4.45,0.30,0.03,0.00,0.02,0.00
 2011,Nigeria,566,country,2010 onwards,14.55,3.05,5.83,5.19,0.32,0.12,0.00,0.02,0.00
 2012,Nigeria,566,country,2010 onwards,12.80,3.22,4.17,4.91,0.34,0.13,0.00,0.03,0.00
@@ -1774,9 +1416,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Nigeria,566,country,2010 onwards,8.55,3.17,1.90,2.83,0.35,0.26,0.00,0.02,
 2020,Nigeria,566,country,2010 onwards,8.77,2.89,2.19,3.02,0.40,0.25,0.00,0.02,0.00
 2021,Nigeria,566,country,2010 onwards,7.20,2.93,1.42,2.20,0.39,0.24,0.00,0.02,0.00
-2022,Nigeria,566,country,2010 onwards,7.05,2.86,1.39,2.16,0.38,0.23,0.00,0.02,0.00
-2023,Nigeria,566,country,2010 onwards,6.90,2.81,1.36,2.11,0.37,0.23,0.00,0.02,0.00
-2024,Nigeria,566,country,2010 onwards,6.76,2.75,1.33,2.07,0.37,0.22,0.00,0.02,0.00
 2010,North Korea,408,country,2010 onwards,9.67,0.39,3.37,0.03,4.19,0.81,0.42,0.46,0.01
 2011,North Korea,408,country,2010 onwards,9.84,0.35,3.66,0.05,4.37,0.70,0.47,0.23,0.01
 2012,North Korea,408,country,2010 onwards,10.18,0.43,4.03,0.03,4.03,0.73,0.52,0.41,0.00
@@ -1798,9 +1437,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,North Macedonia,807,country,2010 onwards,7.54,1.76,2.43,2.97,0.19,0.07,0.02,0.09,
 2020,North Macedonia,807,country,2010 onwards,7.07,1.48,2.58,2.74,0.10,0.05,0.03,0.09,0.00
 2021,North Macedonia,807,country,2010 onwards,7.93,2.49,2.21,2.82,0.19,0.08,0.04,0.10,
-2022,North Macedonia,807,country,2010 onwards,7.97,2.51,2.22,2.84,0.19,0.08,0.04,0.10,
-2023,North Macedonia,807,country,2010 onwards,8.01,2.52,2.23,2.85,0.19,0.08,0.04,0.10,
-2024,North Macedonia,807,country,2010 onwards,8.05,2.53,2.24,2.86,0.19,0.08,0.04,0.10,
 2010,Norway,578,country,2010 onwards,54.19,7.81,31.86,8.23,0.07,5.31,0.03,0.89,0.00
 2011,Norway,578,country,2010 onwards,52.55,9.56,27.15,7.50,0.06,7.37,0.02,0.88,0.00
 2012,Norway,578,country,2010 onwards,52.65,9.15,26.35,7.47,0.06,8.85,0.05,0.71,0.00
@@ -1813,9 +1449,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Norway,578,country,2010 onwards,51.75,14.05,22.25,4.24,0.08,10.28,0.09,0.74,0.00
 2020,Norway,578,country,2010 onwards,50.86,13.54,22.63,3.46,0.06,10.40,0.07,0.70,0.00
 2021,Norway,578,country,2010 onwards,51.51,13.41,21.75,8.00,0.01,7.53,0.07,0.74,0.00
-2022,Norway,578,country,2010 onwards,51.05,13.29,21.56,7.93,0.01,7.46,0.07,0.74,0.00
-2023,Norway,578,country,2010 onwards,50.47,13.14,21.31,7.84,0.01,7.37,0.07,0.73,0.00
-2024,Norway,578,country,2010 onwards,49.95,13.00,21.09,7.76,0.01,7.30,0.07,0.72,0.00
 2010,Oman,512,country,2010 onwards,30.25,0.12,19.63,8.34,0.84,1.21,0.10,0.01,
 2011,Oman,512,country,2010 onwards,29.78,0.22,19.17,7.00,2.24,1.08,0.06,0.01,
 2012,Oman,512,country,2010 onwards,27.12,0.83,12.01,11.30,1.39,1.35,0.05,0.17,0.02
@@ -1828,9 +1461,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Oman,512,country,2010 onwards,29.32,1.61,16.55,5.88,3.45,1.66,0.16,0.01,0.00
 2020,Oman,512,country,2010 onwards,29.00,0.80,16.08,6.70,3.66,1.61,0.13,0.02,0.00
 2021,Oman,512,country,2010 onwards,29.52,0.86,16.46,6.20,4.29,1.49,0.16,0.06,0.00
-2022,Oman,512,country,2010 onwards,28.09,0.82,15.66,5.90,4.08,1.42,0.15,0.05,0.00
-2023,Oman,512,country,2010 onwards,26.31,0.77,14.67,5.53,3.82,1.33,0.14,0.05,0.00
-2024,Oman,512,country,2010 onwards,25.15,0.74,14.03,5.28,3.65,1.27,0.13,0.05,0.00
 2010,Pakistan,586,country,2010 onwards,1.69,1.26,0.05,0.31,0.00,0.02,0.03,0.01,0.01
 2011,Pakistan,586,country,2010 onwards,1.72,1.22,0.08,0.36,0.00,0.01,0.04,0.01,0.01
 2012,Pakistan,586,country,2010 onwards,1.68,1.23,0.08,0.30,0.00,0.04,0.02,0.01,0.00
@@ -1843,9 +1473,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Pakistan,586,country,2010 onwards,1.48,0.94,0.03,0.42,0.00,0.03,0.04,0.01,0.01
 2020,Pakistan,586,country,2010 onwards,1.81,1.29,0.08,0.39,0.00,0.02,0.01,0.01,0.01
 2021,Pakistan,586,country,2010 onwards,1.83,1.33,0.09,0.37,0.00,0.02,0.01,0.00,0.00
-2022,Pakistan,586,country,2010 onwards,1.80,1.31,0.09,0.37,0.00,0.02,0.01,0.00,0.00
-2023,Pakistan,586,country,2010 onwards,1.77,1.29,0.08,0.36,0.00,0.02,0.01,0.00,0.00
-2024,Pakistan,586,country,2010 onwards,1.75,1.27,0.08,0.36,0.00,0.02,0.01,0.00,0.00
 2010,Panama,591,country,2010 onwards,14.24,0.84,2.95,7.75,0.87,0.83,0.64,0.34,0.01
 2011,Panama,591,country,2010 onwards,14.38,0.58,2.01,8.55,1.18,1.06,0.51,0.49,0.01
 2012,Panama,591,country,2010 onwards,14.89,1.00,1.11,8.47,1.23,0.54,2.19,0.31,0.05
@@ -1858,9 +1485,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Panama,591,country,2010 onwards,15.98,2.22,0.59,8.54,1.07,1.02,1.66,0.84,0.03
 2020,Panama,591,country,2010 onwards,15.75,1.30,0.55,10.75,1.27,0.46,0.94,0.46,0.02
 2021,Panama,591,country,2010 onwards,15.57,2.23,0.60,8.40,1.40,1.01,0.93,0.98,0.03
-2022,Panama,591,country,2010 onwards,15.38,2.20,0.60,8.29,1.38,0.99,0.91,0.97,0.03
-2023,Panama,591,country,2010 onwards,15.18,2.17,0.59,8.18,1.36,0.98,0.90,0.96,0.03
-2024,Panama,591,country,2010 onwards,14.98,2.15,0.58,8.08,1.34,0.97,0.89,0.95,0.03
 2010,Papua New Guinea,598,country,2010 onwards,15.52,1.73,0.31,13.12,0.28,0.08,0.00,0.01,0.00
 2011,Papua New Guinea,598,country,2010 onwards,14.94,1.69,0.27,12.09,0.85,0.03,0.00,0.01,0.00
 2012,Papua New Guinea,598,country,2010 onwards,15.15,1.68,0.26,12.83,0.30,0.07,0.00,0.01,0.00
@@ -1873,9 +1497,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Papua New Guinea,598,country,2010 onwards,13.62,1.42,0.22,11.24,0.67,0.04,0.01,0.00,0.00
 2020,Papua New Guinea,598,country,2010 onwards,11.18,1.40,0.22,9.05,0.41,0.08,0.01,0.02,0.00
 2021,Papua New Guinea,598,country,2010 onwards,7.37,1.38,0.19,5.46,0.26,0.05,0.01,0.01,0.01
-2022,Papua New Guinea,598,country,2010 onwards,7.23,1.35,0.19,5.36,0.26,0.05,0.01,0.01,0.01
-2023,Papua New Guinea,598,country,2010 onwards,7.10,1.33,0.18,5.26,0.25,0.04,0.01,0.01,0.01
-2024,Papua New Guinea,598,country,2010 onwards,6.98,1.30,0.18,5.17,0.25,0.04,0.01,0.01,0.01
 2010,Paraguay,600,country,2010 onwards,4.19,3.62,0.00,0.34,0.14,0.01,0.00,0.06,
 2011,Paraguay,600,country,2010 onwards,4.31,3.78,0.00,0.28,0.15,0.03,0.00,0.07,
 2012,Paraguay,600,country,2010 onwards,4.37,3.83,0.02,0.42,0.03,0.01,0.01,0.05,
@@ -1888,9 +1509,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Paraguay,600,country,2010 onwards,5.28,4.64,0.01,0.50,0.03,0.04,0.01,0.05,0.00
 2020,Paraguay,600,country,2010 onwards,5.47,4.77,0.01,0.58,0.01,0.03,0.01,0.04,0.00
 2021,Paraguay,600,country,2010 onwards,5.46,4.84,0.02,0.48,0.01,0.06,0.01,0.05,
-2022,Paraguay,600,country,2010 onwards,5.40,4.78,0.02,0.48,0.01,0.05,0.01,0.05,
-2023,Paraguay,600,country,2010 onwards,5.33,4.72,0.02,0.47,0.01,0.05,0.01,0.05,
-2024,Paraguay,600,country,2010 onwards,5.27,4.67,0.02,0.47,0.01,0.05,0.01,0.05,
 2010,Peru,604,country,2010 onwards,22.40,2.12,1.77,11.93,0.24,0.81,1.16,4.34,0.03
 2011,Peru,604,country,2010 onwards,22.75,2.03,1.81,12.21,0.06,1.07,0.28,5.26,0.02
 2012,Peru,604,country,2010 onwards,23.45,2.22,1.34,14.72,1.67,0.49,1.08,1.89,0.03
@@ -1903,9 +1521,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Peru,604,country,2010 onwards,26.86,2.46,2.67,15.13,2.59,1.00,1.14,1.74,0.13
 2020,Peru,604,country,2010 onwards,27.43,2.44,1.56,16.13,2.35,0.96,2.35,1.64,0.01
 2021,Peru,604,country,2010 onwards,26.48,2.50,1.68,14.53,3.43,1.21,1.23,1.87,0.03
-2022,Peru,604,country,2010 onwards,26.22,2.48,1.67,14.39,3.40,1.20,1.22,1.85,0.03
-2023,Peru,604,country,2010 onwards,25.94,2.45,1.65,14.23,3.36,1.19,1.20,1.83,0.03
-2024,Peru,604,country,2010 onwards,25.65,2.42,1.63,14.08,3.32,1.17,1.19,1.81,0.03
 2010,Philippines,608,country,2010 onwards,32.71,7.74,4.32,17.32,0.25,1.33,0.73,1.02,0.00
 2011,Philippines,608,country,2010 onwards,29.57,7.82,4.35,14.17,0.27,1.25,0.66,1.04,0.00
 2012,Philippines,608,country,2010 onwards,29.29,7.81,4.13,14.11,0.25,1.24,0.70,1.05,0.00
@@ -1918,9 +1533,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Philippines,608,country,2010 onwards,26.61,7.36,3.69,11.63,0.98,1.33,0.68,0.92,0.01
 2020,Philippines,608,country,2010 onwards,25.52,7.09,3.08,11.84,0.57,1.29,0.64,1.01,0.00
 2021,Philippines,608,country,2010 onwards,26.76,7.89,3.15,12.13,0.74,1.31,0.75,0.79,0.01
-2022,Philippines,608,country,2010 onwards,26.56,7.83,3.12,12.03,0.73,1.30,0.75,0.79,0.01
-2023,Philippines,608,country,2010 onwards,26.34,7.76,3.10,11.94,0.73,1.29,0.74,0.78,0.01
-2024,Philippines,608,country,2010 onwards,26.13,7.70,3.07,11.84,0.72,1.28,0.74,0.77,0.01
 2010,Poland,616,country,2010 onwards,11.84,2.74,3.86,4.98,0.00,0.15,0.02,0.07,0.01
 2011,Poland,616,country,2010 onwards,10.27,2.21,4.17,3.75,0.00,0.10,0.01,0.02,0.00
 2012,Poland,616,country,2010 onwards,10.47,1.88,3.90,4.55,0.00,0.08,0.00,0.06,0.00
@@ -1933,9 +1545,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Poland,616,country,2010 onwards,11.32,0.93,4.63,5.14,0.00,0.28,0.04,0.28,0.01
 2020,Poland,616,country,2010 onwards,11.15,0.95,5.05,4.62,0.00,0.21,0.03,0.29,0.00
 2021,Poland,616,country,2010 onwards,11.34,0.31,5.14,5.08,0.00,0.41,0.04,0.36,0.00
-2022,Poland,616,country,2010 onwards,11.24,0.31,5.09,5.04,0.00,0.40,0.04,0.36,0.00
-2023,Poland,616,country,2010 onwards,11.13,0.31,5.04,4.99,0.00,0.40,0.04,0.35,0.00
-2024,Poland,616,country,2010 onwards,11.19,0.31,5.07,5.02,0.00,0.40,0.04,0.36,0.00
 2010,Portugal,620,country,2010 onwards,57.21,2.94,31.03,9.01,2.53,2.87,3.40,5.39,0.05
 2011,Portugal,620,country,2010 onwards,56.83,2.92,32.37,8.35,2.79,2.40,3.00,4.99,0.00
 2012,Portugal,620,country,2010 onwards,53.08,3.33,31.07,7.96,1.49,2.31,2.65,4.24,0.02
@@ -1948,15 +1557,9 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Portugal,620,country,2010 onwards,57.50,3.96,31.10,6.01,2.18,3.82,4.17,6.26,0.00
 2020,Portugal,620,country,2010 onwards,53.26,3.82,27.78,5.73,2.37,3.32,3.89,6.34,0.01
 2021,Portugal,620,country,2010 onwards,53.70,3.91,26.14,5.72,1.84,4.12,4.28,7.68,0.01
-2022,Portugal,620,country,2010 onwards,53.57,3.90,26.07,5.71,1.83,4.11,4.27,7.66,0.01
-2023,Portugal,620,country,2010 onwards,53.49,3.89,26.04,5.70,1.83,4.11,4.27,7.65,0.01
-2024,Portugal,620,country,2010 onwards,53.52,3.90,26.05,5.70,1.83,4.11,4.27,7.66,0.01
 2019,Qatar,634,country,2010 onwards,23.48,5.53,6.15,6.57,1.12,3.52,0.07,0.52,0.00
 2020,Qatar,634,country,2010 onwards,21.85,4.83,4.67,5.99,1.69,3.54,0.16,0.97,
 2021,Qatar,634,country,2010 onwards,22.47,5.21,6.17,6.06,0.58,3.49,0.17,0.78,0.01
-2022,Qatar,634,country,2010 onwards,21.87,5.07,6.00,5.90,0.56,3.40,0.17,0.76,0.01
-2023,Qatar,634,country,2010 onwards,21.23,4.92,5.83,5.73,0.55,3.30,0.16,0.74,0.01
-2024,Qatar,634,country,2010 onwards,20.75,4.81,5.70,5.60,0.53,3.22,0.16,0.72,0.01
 2010,Romania,642,country,2010 onwards,6.79,2.53,0.69,2.86,0.54,0.07,0.02,0.08,0.01
 2011,Romania,642,country,2010 onwards,5.20,1.82,0.53,2.10,0.56,0.08,0.02,0.11,0.01
 2012,Romania,642,country,2010 onwards,5.67,1.74,0.61,2.60,0.42,0.10,0.04,0.17,0.00
@@ -1969,9 +1572,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Romania,642,country,2010 onwards,8.01,2.18,0.97,3.82,0.24,0.24,0.10,0.46,0.00
 2020,Romania,642,country,2010 onwards,8.17,2.04,1.04,4.10,0.19,0.29,0.09,0.42,0.01
 2021,Romania,642,country,2010 onwards,8.64,2.28,1.17,3.85,0.21,0.48,0.13,0.51,0.01
-2022,Romania,642,country,2010 onwards,8.67,2.29,1.18,3.87,0.21,0.48,0.13,0.51,0.01
-2023,Romania,642,country,2010 onwards,8.70,2.29,1.18,3.88,0.21,0.48,0.13,0.52,0.01
-2024,Romania,642,country,2010 onwards,8.74,2.31,1.19,3.90,0.21,0.48,0.13,0.52,0.01
 2010,Russia,643,country,2010 onwards,22.51,5.59,7.60,7.56,0.00,0.70,0.51,0.41,0.14
 2011,Russia,643,country,2010 onwards,22.41,6.43,6.98,7.19,0.01,0.65,0.58,0.41,0.17
 2012,Russia,643,country,2010 onwards,23.94,6.86,8.30,6.70,0.00,0.66,0.56,0.83,0.03
@@ -1984,9 +1584,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Russia,643,country,2010 onwards,21.79,6.25,8.01,5.37,0.00,0.79,0.64,0.65,0.08
 2020,Russia,643,country,2010 onwards,21.13,5.74,8.05,4.68,0.01,0.90,0.85,0.81,0.08
 2021,Russia,643,country,2010 onwards,22.74,6.51,8.59,4.60,0.04,1.06,0.76,1.10,0.09
-2022,Russia,643,country,2010 onwards,22.78,6.52,8.60,4.61,0.04,1.06,0.76,1.11,0.09
-2023,Russia,643,country,2010 onwards,22.80,6.52,8.61,4.61,0.04,1.06,0.76,1.11,0.09
-2024,Russia,643,country,2010 onwards,22.90,6.55,8.65,4.63,0.04,1.07,0.76,1.11,0.09
 2010,Rwanda,646,country,2010 onwards,2.75,1.27,0.02,0.20,1.26,0.00,0.00,0.00,
 2011,Rwanda,646,country,2010 onwards,4.31,1.63,0.02,0.21,2.44,0.00,0.00,0.00,
 2012,Rwanda,646,country,2010 onwards,4.63,1.81,0.01,0.23,2.59,0.00,0.00,0.00,
@@ -1999,9 +1596,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Rwanda,646,country,2010 onwards,4.63,2.16,0.00,0.35,2.12,0.00,0.00,0.00,0.00
 2020,Rwanda,646,country,2010 onwards,4.87,2.70,,0.14,2.04,0.00,0.00,0.00,0.00
 2021,Rwanda,646,country,2010 onwards,5.19,3.17,0.01,0.20,1.82,0.00,0.00,0.00,0.00
-2022,Rwanda,646,country,2010 onwards,5.08,3.10,0.01,0.19,1.78,0.00,0.00,0.00,0.00
-2023,Rwanda,646,country,2010 onwards,4.97,3.03,0.01,0.19,1.74,0.00,0.00,0.00,0.00
-2024,Rwanda,646,country,2010 onwards,4.87,2.97,0.01,0.19,1.70,0.00,0.00,0.00,0.00
 2010,Saint Kitts and Nevis,659,country,2010 onwards,40.26,0.87,3.68,10.34,17.32,4.17,0.04,3.84,
 2011,Saint Kitts and Nevis,659,country,2010 onwards,38.25,0.76,3.50,7.70,19.64,2.79,0.02,3.84,
 2012,Saint Kitts and Nevis,659,country,2010 onwards,35.55,1.44,4.62,4.52,19.64,2.79,0.02,2.52,
@@ -2014,9 +1608,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Saint Kitts and Nevis,659,country,2010 onwards,35.15,2.01,7.07,9.96,10.61,1.35,0.18,3.97,
 2020,Saint Kitts and Nevis,659,country,2010 onwards,36.33,3.19,8.24,14.29,6.07,1.20,0.01,3.32,
 2021,Saint Kitts and Nevis,659,country,2010 onwards,33.31,2.72,7.90,12.77,8.22,0.96,0.02,0.72,
-2022,Saint Kitts and Nevis,659,country,2010 onwards,33.35,2.72,7.91,12.79,8.23,0.96,0.02,0.72,
-2023,Saint Kitts and Nevis,659,country,2010 onwards,33.31,2.72,7.90,12.77,8.23,0.96,0.02,0.72,
-2024,Saint Kitts and Nevis,659,country,2010 onwards,33.25,2.71,7.89,12.75,8.21,0.96,0.02,0.72,
 2010,Saint Lucia,662,country,2010 onwards,27.13,0.09,1.17,15.82,7.55,1.11,0.26,1.12,
 2011,Saint Lucia,662,country,2010 onwards,24.99,0.11,1.72,12.98,7.24,1.25,0.16,1.53,
 2012,Saint Lucia,662,country,2010 onwards,27.17,0.30,1.76,13.29,8.21,1.20,0.10,2.31,
@@ -2029,9 +1620,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Saint Lucia,662,country,2010 onwards,33.85,2.73,0.36,15.70,9.03,1.92,0.28,3.76,0.06
 2020,Saint Lucia,662,country,2010 onwards,31.08,0.91,0.38,15.37,10.98,0.89,0.08,2.46,0.01
 2021,Saint Lucia,662,country,2010 onwards,25.06,0.61,3.38,12.35,7.51,0.67,0.03,0.49,0.00
-2022,Saint Lucia,662,country,2010 onwards,25.02,0.61,3.38,12.33,7.50,0.67,0.03,0.49,0.00
-2023,Saint Lucia,662,country,2010 onwards,24.95,0.61,3.37,12.30,7.48,0.67,0.03,0.49,0.00
-2024,Saint Lucia,662,country,2010 onwards,24.88,0.61,3.36,12.27,7.46,0.67,0.03,0.48,0.00
 2010,Saint Vincent and the Grenadines,670,country,2010 onwards,18.19,0.07,1.56,4.99,9.46,0.26,0.77,1.07,
 2011,Saint Vincent and the Grenadines,670,country,2010 onwards,18.47,0.04,2.85,3.93,9.00,0.11,0.01,2.54,
 2012,Saint Vincent and the Grenadines,670,country,2010 onwards,18.64,0.10,1.68,5.39,9.86,0.50,0.04,1.07,0.01
@@ -2044,9 +1632,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Saint Vincent and the Grenadines,670,country,2010 onwards,19.85,0.12,3.42,10.38,5.17,0.20,0.01,0.55,0.00
 2020,Saint Vincent and the Grenadines,670,country,2010 onwards,19.15,0.13,2.66,10.38,4.57,0.29,0.01,1.10,0.00
 2021,Saint Vincent and the Grenadines,670,country,2010 onwards,19.76,0.09,1.65,11.79,4.52,0.29,0.03,1.39,0.00
-2022,Saint Vincent and the Grenadines,670,country,2010 onwards,19.91,0.09,1.66,11.88,4.55,0.29,0.03,1.40,0.00
-2023,Saint Vincent and the Grenadines,670,country,2010 onwards,20.05,0.09,1.68,11.96,4.59,0.29,0.03,1.41,0.00
-2024,Saint Vincent and the Grenadines,670,country,2010 onwards,20.19,0.09,1.69,12.05,4.62,0.29,0.03,1.42,0.00
 2010,Samoa,882,country,2010 onwards,46.81,0.10,0.34,35.55,2.76,3.38,0.24,2.84,1.60
 2011,Samoa,882,country,2010 onwards,46.34,0.17,0.22,34.02,4.12,2.37,0.26,3.01,2.17
 2012,Samoa,882,country,2010 onwards,46.96,0.59,2.35,31.84,3.95,2.50,0.47,3.19,2.07
@@ -2059,9 +1644,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Samoa,882,country,2010 onwards,46.12,0.52,0.49,36.20,3.44,1.76,0.13,1.71,1.88
 2020,Samoa,882,country,2010 onwards,46.19,0.22,0.88,36.35,2.73,1.53,0.04,2.55,1.88
 2021,Samoa,882,country,2010 onwards,47.25,0.29,0.29,40.29,1.66,2.31,0.09,1.42,0.91
-2022,Samoa,882,country,2010 onwards,46.93,0.29,0.29,40.01,1.65,2.29,0.09,1.41,0.90
-2023,Samoa,882,country,2010 onwards,46.62,0.29,0.29,39.75,1.64,2.28,0.09,1.40,0.89
-2024,Samoa,882,country,2010 onwards,46.33,0.29,0.28,39.50,1.63,2.26,0.09,1.39,0.89
 2010,Sao Tome and Principe,678,country,2010 onwards,26.89,0.00,6.07,17.00,3.55,0.08,0.00,0.18,
 2011,Sao Tome and Principe,678,country,2010 onwards,26.35,0.20,5.44,16.60,3.79,0.07,0.00,0.25,
 2012,Sao Tome and Principe,678,country,2010 onwards,27.92,0.00,5.04,16.93,5.73,0.10,0.00,0.13,
@@ -2074,9 +1656,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Sao Tome and Principe,678,country,2010 onwards,24.64,0.01,9.78,10.02,4.26,0.07,0.16,0.34,
 2020,Sao Tome and Principe,678,country,2010 onwards,26.53,0.00,8.21,17.68,0.16,0.03,0.31,0.12,
 2021,Sao Tome and Principe,678,country,2010 onwards,27.59,0.01,8.76,18.17,0.18,0.03,0.32,0.12,
-2022,Sao Tome and Principe,678,country,2010 onwards,27.06,0.01,8.60,17.82,0.18,0.03,0.31,0.12,
-2023,Sao Tome and Principe,678,country,2010 onwards,26.52,0.01,8.43,17.46,0.17,0.03,0.30,0.12,
-2024,Sao Tome and Principe,678,country,2010 onwards,26.00,0.01,8.26,17.12,0.17,0.03,0.30,0.11,
 2010,Saudi Arabia,682,country,2010 onwards,12.27,3.82,2.03,3.61,1.80,0.93,0.07,0.02,0.00
 2011,Saudi Arabia,682,country,2010 onwards,11.75,3.45,2.12,3.56,1.78,0.71,0.10,0.03,0.00
 2012,Saudi Arabia,682,country,2010 onwards,13.47,5.54,1.81,4.52,0.65,0.85,0.08,0.03,0.00
@@ -2089,9 +1668,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Saudi Arabia,682,country,2010 onwards,13.48,3.04,1.96,4.43,1.24,2.43,0.14,0.12,0.13
 2020,Saudi Arabia,682,country,2010 onwards,14.66,3.77,2.16,5.15,0.83,1.72,0.04,0.07,0.93
 2021,Saudi Arabia,682,country,2010 onwards,13.71,3.19,2.28,4.38,1.29,1.78,0.08,0.06,0.66
-2022,Saudi Arabia,682,country,2010 onwards,13.35,3.11,2.22,4.26,1.25,1.73,0.07,0.06,0.64
-2023,Saudi Arabia,682,country,2010 onwards,12.92,3.01,2.15,4.12,1.21,1.67,0.07,0.06,0.62
-2024,Saudi Arabia,682,country,2010 onwards,12.65,2.95,2.11,4.04,1.19,1.64,0.07,0.06,0.61
 2010,Senegal,686,country,2010 onwards,24.57,2.75,4.53,15.66,0.80,0.03,0.01,0.78,
 2011,Senegal,686,country,2010 onwards,24.15,2.65,3.58,15.75,1.61,0.03,0.01,0.52,
 2012,Senegal,686,country,2010 onwards,24.85,2.69,5.32,16.15,0.15,0.03,0.06,0.45,
@@ -2104,9 +1680,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Senegal,686,country,2010 onwards,16.37,1.84,2.61,11.16,0.21,0.14,0.08,0.31,0.00
 2020,Senegal,686,country,2010 onwards,11.07,1.68,2.08,7.09,0.08,0.07,0.01,0.08,0.00
 2021,Senegal,686,country,2010 onwards,14.44,1.46,5.20,6.44,0.93,0.23,0.05,0.12,0.00
-2022,Senegal,686,country,2010 onwards,14.08,1.43,5.07,6.29,0.90,0.23,0.05,0.12,0.00
-2023,Senegal,686,country,2010 onwards,13.75,1.39,4.95,6.14,0.88,0.22,0.05,0.12,0.00
-2024,Senegal,686,country,2010 onwards,13.44,1.36,4.84,6.00,0.86,0.22,0.05,0.11,0.00
 2010,Serbia,688,country,2010 onwards,7.46,3.88,1.05,2.07,0.14,0.03,0.13,0.11,0.07
 2011,Serbia,688,country,2010 onwards,9.86,4.44,1.82,3.05,0.09,0.03,0.17,0.24,0.03
 2012,Serbia,688,country,2010 onwards,9.50,4.45,1.48,2.99,0.13,0.03,0.39,0.02,0.01
@@ -2119,9 +1692,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Serbia,688,country,2010 onwards,8.41,2.58,1.74,3.62,0.14,0.10,0.17,0.04,0.00
 2020,Serbia,688,country,2010 onwards,7.87,2.16,1.71,3.56,0.15,0.07,0.16,0.06,
 2021,Serbia,688,country,2010 onwards,8.37,2.37,1.73,3.71,0.17,0.10,0.23,0.05,0.00
-2022,Serbia,688,country,2010 onwards,8.43,2.39,1.74,3.73,0.17,0.10,0.23,0.06,0.00
-2023,Serbia,688,country,2010 onwards,8.45,2.40,1.75,3.74,0.17,0.10,0.23,0.06,0.00
-2024,Serbia,688,country,2010 onwards,8.50,2.41,1.76,3.76,0.18,0.10,0.23,0.06,0.00
 2010,Sierra Leone,694,country,2010 onwards,31.64,2.24,8.23,19.25,1.59,0.17,0.05,0.11,
 2011,Sierra Leone,694,country,2010 onwards,31.18,2.02,7.98,19.06,1.84,0.16,0.02,0.10,
 2012,Sierra Leone,694,country,2010 onwards,30.53,1.81,7.77,18.72,1.92,0.15,0.07,0.09,
@@ -2134,9 +1704,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Sierra Leone,694,country,2010 onwards,26.34,1.26,6.83,16.60,1.46,0.12,0.01,0.06,0.00
 2020,Sierra Leone,694,country,2010 onwards,25.59,1.19,6.66,16.23,1.33,0.11,0.00,0.06,0.00
 2021,Sierra Leone,694,country,2010 onwards,25.55,1.23,6.68,16.15,1.32,0.11,0.00,0.06,0.00
-2022,Sierra Leone,694,country,2010 onwards,24.99,1.21,6.53,15.79,1.29,0.11,0.00,0.06,0.00
-2023,Sierra Leone,694,country,2010 onwards,24.45,1.18,6.39,15.45,1.27,0.11,0.00,0.06,0.00
-2024,Sierra Leone,694,country,2010 onwards,23.94,1.16,6.26,15.12,1.24,0.11,0.00,0.06,0.00
 2010,Slovakia,703,country,2010 onwards,8.00,1.88,2.04,2.97,0.91,0.18,0.00,0.02,0.01
 2011,Slovakia,703,country,2010 onwards,7.89,1.82,2.13,2.84,0.77,0.16,0.06,0.10,0.01
 2012,Slovakia,703,country,2010 onwards,7.82,1.61,3.22,2.48,0.33,0.11,0.01,0.02,0.04
@@ -2149,9 +1716,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Slovakia,703,country,2010 onwards,10.20,2.81,3.97,2.88,0.32,0.13,0.02,0.07,0.00
 2020,Slovakia,703,country,2010 onwards,10.92,3.65,3.46,3.20,0.32,0.20,0.02,0.06,0.00
 2021,Slovakia,703,country,2010 onwards,10.75,3.15,4.15,2.94,0.30,0.14,0.02,0.05,0.00
-2022,Slovakia,703,country,2010 onwards,10.70,3.13,4.13,2.93,0.30,0.14,0.02,0.05,0.00
-2023,Slovakia,703,country,2010 onwards,10.61,3.11,4.10,2.90,0.30,0.14,0.02,0.05,0.00
-2024,Slovakia,703,country,2010 onwards,10.63,3.11,4.11,2.91,0.30,0.14,0.02,0.05,0.00
 2010,Slovenia,705,country,2010 onwards,11.21,1.92,2.37,3.43,0.54,0.48,1.54,0.91,0.03
 2011,Slovenia,705,country,2010 onwards,11.27,1.79,2.35,3.57,0.49,0.42,1.68,0.94,0.03
 2012,Slovenia,705,country,2010 onwards,10.14,2.15,2.35,2.94,0.28,0.43,1.32,0.60,0.07
@@ -2164,9 +1728,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Slovenia,705,country,2010 onwards,13.18,2.46,2.93,3.58,0.50,0.67,2.00,1.03,0.01
 2020,Slovenia,705,country,2010 onwards,11.39,2.21,2.56,3.45,0.42,0.52,1.22,0.99,0.03
 2021,Slovenia,705,country,2010 onwards,11.23,2.32,2.49,2.45,0.51,0.88,1.67,0.89,0.02
-2022,Slovenia,705,country,2010 onwards,11.22,2.32,2.49,2.44,0.51,0.88,1.67,0.89,0.02
-2023,Slovenia,705,country,2010 onwards,11.21,2.32,2.48,2.44,0.51,0.88,1.67,0.89,0.02
-2024,Slovenia,705,country,2010 onwards,11.21,2.32,2.48,2.44,0.51,0.88,1.67,0.89,0.02
 2010,Solomon Islands,090,country,2010 onwards,37.42,0.00,0.02,17.20,18.99,0.02,0.00,1.00,0.19
 2011,Solomon Islands,090,country,2010 onwards,36.27,0.01,0.01,16.12,19.90,0.04,0.00,0.02,0.18
 2012,Solomon Islands,090,country,2010 onwards,35.79,0.00,0.01,16.44,19.10,0.05,0.00,0.01,0.17
@@ -2179,9 +1740,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Solomon Islands,090,country,2010 onwards,29.83,0.04,0.23,27.97,1.36,0.04,0.01,0.06,0.12
 2020,Solomon Islands,090,country,2010 onwards,29.20,0.01,0.21,26.85,1.92,0.04,0.01,0.05,0.11
 2021,Solomon Islands,090,country,2010 onwards,28.87,0.01,0.10,26.95,1.70,0.01,0.00,0.08,0.02
-2022,Solomon Islands,090,country,2010 onwards,28.19,0.01,0.10,26.31,1.66,0.01,0.00,0.07,0.02
-2023,Solomon Islands,090,country,2010 onwards,27.52,0.01,0.09,25.69,1.62,0.01,0.00,0.07,0.02
-2024,Solomon Islands,090,country,2010 onwards,26.87,0.01,0.09,25.09,1.58,0.01,0.00,0.07,0.02
 2010,South Africa,710,country,2010 onwards,5.75,0.10,1.45,3.46,0.10,0.30,0.04,0.30,0.00
 2011,South Africa,710,country,2010 onwards,5.54,0.12,1.69,2.73,0.08,0.40,0.13,0.39,0.00
 2012,South Africa,710,country,2010 onwards,7.26,0.15,2.03,4.16,0.07,0.36,0.19,0.30,0.00
@@ -2194,9 +1752,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,South Africa,710,country,2010 onwards,6.31,0.30,2.43,2.92,0.15,0.30,0.14,0.06,0.00
 2020,South Africa,710,country,2010 onwards,5.24,0.22,2.38,2.17,0.07,0.22,0.16,0.02,0.00
 2021,South Africa,710,country,2010 onwards,5.75,0.27,2.58,2.47,0.06,0.29,0.06,0.02,0.00
-2022,South Africa,710,country,2010 onwards,5.66,0.26,2.54,2.44,0.05,0.29,0.06,0.02,0.00
-2023,South Africa,710,country,2010 onwards,5.59,0.26,2.51,2.41,0.05,0.28,0.06,0.02,0.00
-2024,South Africa,710,country,2010 onwards,5.52,0.26,2.48,2.38,0.05,0.28,0.05,0.02,0.00
 2010,South Korea,410,country,2010 onwards,57.59,1.24,19.63,14.72,0.54,2.92,6.66,10.26,1.61
 2011,South Korea,410,country,2010 onwards,59.53,1.25,19.50,15.76,1.39,3.05,6.03,10.79,1.76
 2012,South Korea,410,country,2010 onwards,56.35,1.32,17.55,14.52,0.25,3.12,7.07,11.78,0.74
@@ -2209,9 +1764,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,South Korea,410,country,2010 onwards,54.64,1.91,17.25,15.27,0.78,3.26,6.67,8.49,1.00
 2020,South Korea,410,country,2010 onwards,54.50,1.88,18.09,14.38,0.65,3.24,6.67,8.61,0.98
 2021,South Korea,410,country,2010 onwards,52.72,2.14,16.31,14.48,0.17,3.31,7.27,8.31,0.74
-2022,South Korea,410,country,2010 onwards,52.79,2.15,16.33,14.49,0.17,3.31,7.28,8.32,0.74
-2023,South Korea,410,country,2010 onwards,52.82,2.15,16.34,14.50,0.17,3.31,7.28,8.33,0.74
-2024,South Korea,410,country,2010 onwards,52.86,2.15,16.35,14.51,0.17,3.32,7.28,8.33,0.74
 2010,Spain,724,country,2010 onwards,42.54,5.15,13.81,7.75,1.07,4.09,3.67,6.89,0.10
 2011,Spain,724,country,2010 onwards,42.63,4.78,13.56,7.84,1.15,3.85,3.01,8.37,0.06
 2012,Spain,724,country,2010 onwards,40.43,4.02,12.77,7.40,1.41,3.88,3.40,7.51,0.03
@@ -2224,9 +1776,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Spain,724,country,2010 onwards,39.90,2.96,12.71,11.54,1.31,3.44,2.90,5.01,0.02
 2020,Spain,724,country,2010 onwards,37.62,2.82,13.19,9.00,1.13,3.17,3.20,5.05,0.06
 2021,Spain,724,country,2010 onwards,36.93,2.67,12.48,9.38,1.22,3.56,3.16,4.45,0.02
-2022,Spain,724,country,2010 onwards,36.86,2.66,12.46,9.36,1.21,3.55,3.15,4.45,0.02
-2023,Spain,724,country,2010 onwards,36.80,2.66,12.44,9.34,1.21,3.54,3.15,4.44,0.02
-2024,Spain,724,country,2010 onwards,36.80,2.66,12.44,9.34,1.21,3.54,3.15,4.44,0.02
 2010,Sri Lanka,144,country,2010 onwards,25.19,2.77,1.96,18.48,0.87,0.79,0.04,0.09,0.19
 2011,Sri Lanka,144,country,2010 onwards,28.54,2.93,2.14,21.52,1.05,0.62,0.02,0.10,0.14
 2012,Sri Lanka,144,country,2010 onwards,28.30,2.39,2.17,21.64,1.11,0.72,0.04,0.10,0.13
@@ -2239,9 +1788,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Sri Lanka,144,country,2010 onwards,28.33,3.79,2.09,18.85,1.60,1.49,0.41,0.06,0.04
 2020,Sri Lanka,144,country,2010 onwards,24.13,4.19,1.71,16.02,0.66,1.13,0.24,0.08,0.10
 2021,Sri Lanka,144,country,2010 onwards,23.01,4.34,1.48,14.94,0.53,1.28,0.21,0.11,0.11
-2022,Sri Lanka,144,country,2010 onwards,22.87,4.32,1.47,14.86,0.52,1.27,0.21,0.11,0.11
-2023,Sri Lanka,144,country,2010 onwards,22.73,4.29,1.46,14.77,0.52,1.26,0.21,0.11,0.11
-2024,Sri Lanka,144,country,2010 onwards,22.60,4.27,1.45,14.68,0.52,1.26,0.20,0.11,0.11
 2012,Sudan,729,country,2010 onwards,1.25,1.00,0.01,0.11,0.14,0.00,0.00,0.00,
 2013,Sudan,729,country,2010 onwards,1.14,0.94,0.00,0.09,0.09,0.01,0.00,0.00,0.00
 2014,Sudan,729,country,2010 onwards,1.05,0.90,0.00,0.07,0.07,0.01,0.00,0.00,0.00
@@ -2252,9 +1798,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Sudan,729,country,2010 onwards,1.11,1.01,0.00,0.04,0.06,0.00,0.00,0.00,0.00
 2020,Sudan,729,country,2010 onwards,1.03,0.92,0.00,0.04,0.07,0.00,,0.00,0.00
 2021,Sudan,729,country,2010 onwards,0.91,0.84,0.00,0.01,0.06,0.00,0.00,0.00,0.00
-2022,Sudan,729,country,2010 onwards,0.89,0.82,0.00,0.01,0.06,0.00,0.00,0.00,0.00
-2023,Sudan,729,country,2010 onwards,0.88,0.81,0.00,0.01,0.06,0.00,0.00,0.00,0.00
-2024,Sudan,729,country,2010 onwards,0.87,0.80,0.00,0.01,0.06,0.00,0.00,0.00,0.00
 2010,Suriname,740,country,2010 onwards,16.69,0.68,0.04,7.45,4.52,3.98,,0.02,
 2011,Suriname,740,country,2010 onwards,16.30,0.96,0.03,3.23,7.74,4.29,0.00,0.04,
 2012,Suriname,740,country,2010 onwards,16.34,0.81,0.70,5.46,5.27,3.99,0.01,0.10,
@@ -2267,9 +1810,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Suriname,740,country,2010 onwards,15.76,1.44,0.45,6.68,4.36,2.84,,,
 2020,Suriname,740,country,2010 onwards,15.63,1.43,1.30,5.84,4.33,2.71,0.01,,
 2021,Suriname,740,country,2010 onwards,15.21,1.42,1.41,3.25,6.48,2.59,0.04,0.00,
-2022,Suriname,740,country,2010 onwards,15.08,1.41,1.40,3.23,6.43,2.57,0.04,0.00,
-2023,Suriname,740,country,2010 onwards,14.95,1.40,1.39,3.20,6.37,2.55,0.04,0.00,
-2024,Suriname,740,country,2010 onwards,14.82,1.39,1.38,3.17,6.31,2.53,0.04,0.00,
 2010,Sweden,752,country,2010 onwards,31.17,7.59,8.77,4.95,0.82,8.29,0.05,0.70,0.01
 2011,Sweden,752,country,2010 onwards,32.80,8.91,8.53,5.88,0.73,7.93,0.06,0.74,0.01
 2012,Sweden,752,country,2010 onwards,31.81,9.21,7.93,5.46,0.58,7.90,0.05,0.69,0.00
@@ -2282,9 +1822,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Sweden,752,country,2010 onwards,31.47,8.37,7.99,6.40,0.64,7.22,0.07,0.78,0.00
 2020,Sweden,752,country,2010 onwards,31.23,8.31,8.29,6.89,0.64,6.28,0.06,0.77,0.01
 2021,Sweden,752,country,2010 onwards,30.97,8.66,7.12,6.36,0.54,7.38,0.06,0.83,0.00
-2022,Sweden,752,country,2010 onwards,30.76,8.60,7.08,6.32,0.54,7.33,0.06,0.82,0.00
-2023,Sweden,752,country,2010 onwards,30.57,8.55,7.03,6.28,0.54,7.29,0.06,0.81,0.00
-2024,Sweden,752,country,2010 onwards,30.41,8.51,7.00,6.25,0.53,7.25,0.06,0.81,0.00
 2010,Switzerland,756,country,2010 onwards,18.12,5.79,3.27,2.52,1.40,3.01,0.25,1.87,
 2011,Switzerland,756,country,2010 onwards,18.04,5.79,3.12,2.41,1.37,3.18,0.26,1.91,
 2012,Switzerland,756,country,2010 onwards,17.00,5.76,2.71,2.62,1.70,2.53,0.35,1.28,0.05
@@ -2297,9 +1834,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Switzerland,756,country,2010 onwards,16.18,5.82,2.52,2.53,1.54,2.20,0.41,1.08,0.07
 2020,Switzerland,756,country,2010 onwards,17.01,5.91,2.57,3.01,1.48,2.37,0.46,1.15,0.06
 2021,Switzerland,756,country,2010 onwards,16.77,5.94,2.48,2.67,1.50,2.47,0.45,1.19,0.08
-2022,Switzerland,756,country,2010 onwards,16.61,5.88,2.45,2.64,1.49,2.44,0.44,1.18,0.08
-2023,Switzerland,756,country,2010 onwards,16.46,5.83,2.43,2.62,1.48,2.42,0.44,1.16,0.08
-2024,Switzerland,756,country,2010 onwards,16.37,5.80,2.42,2.60,1.47,2.41,0.44,1.16,0.08
 2010,Syria,760,country,2010 onwards,3.03,0.56,0.05,1.62,0.79,0.02,0.00,0.00,0.00
 2011,Syria,760,country,2010 onwards,3.21,0.47,0.08,1.76,0.87,0.01,0.00,0.01,0.00
 2012,Syria,760,country,2010 onwards,2.38,0.51,0.07,1.39,0.40,0.01,0.00,0.00,0.00
@@ -2312,9 +1846,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Syria,760,country,2010 onwards,1.88,0.32,0.09,1.44,0.02,0.00,,0.00,
 2020,Syria,760,country,2010 onwards,0.98,0.32,0.06,0.53,0.07,0.00,0.00,0.00,
 2021,Syria,760,country,2010 onwards,0.87,0.35,0.07,0.39,0.05,0.00,0.00,0.00,
-2022,Syria,760,country,2010 onwards,0.84,0.33,0.07,0.38,0.05,0.00,0.00,0.00,
-2023,Syria,760,country,2010 onwards,0.80,0.32,0.07,0.36,0.05,0.00,0.00,0.00,
-2024,Syria,760,country,2010 onwards,0.76,0.30,0.06,0.35,0.04,0.00,0.00,0.00,
 2010,Taiwan,158,country,2010 onwards,30.41,5.29,2.42,3.49,4.48,4.68,2.40,7.23,0.43
 2011,Taiwan,158,country,2010 onwards,33.62,5.92,3.12,4.60,2.83,4.44,5.23,7.01,0.47
 2012,Taiwan,158,country,2010 onwards,35.17,7.30,3.59,4.01,2.76,4.57,5.18,7.36,0.40
@@ -2327,9 +1858,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Taiwan,158,country,2010 onwards,30.10,6.84,5.73,3.02,1.48,3.87,2.07,6.71,0.39
 2020,Taiwan,158,country,2010 onwards,30.60,6.68,5.54,2.60,1.69,4.04,3.56,6.18,0.30
 2021,Taiwan,158,country,2010 onwards,29.41,6.37,4.16,2.42,1.91,3.66,4.04,6.53,0.32
-2022,Taiwan,158,country,2010 onwards,29.58,6.40,4.19,2.43,1.92,3.68,4.07,6.57,0.32
-2023,Taiwan,158,country,2010 onwards,29.71,6.43,4.20,2.44,1.93,3.70,4.08,6.60,0.33
-2024,Taiwan,158,country,2010 onwards,29.85,6.46,4.22,2.45,1.94,3.71,4.10,6.63,0.33
 2010,Tajikistan,762,country,2010 onwards,0.37,0.16,0.01,0.14,0.05,0.01,0.00,0.00,0.00
 2011,Tajikistan,762,country,2010 onwards,0.52,0.18,0.01,0.20,0.12,0.01,0.00,0.00,0.00
 2012,Tajikistan,762,country,2010 onwards,0.51,0.13,0.10,0.23,0.06,0.00,0.00,0.00,0.00
@@ -2342,9 +1870,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Tajikistan,762,country,2010 onwards,0.65,0.29,0.27,0.08,0.01,0.00,0.00,0.00,
 2020,Tajikistan,762,country,2010 onwards,0.72,0.40,0.19,0.13,0.00,0.00,0.00,0.00,
 2021,Tajikistan,762,country,2010 onwards,0.95,0.45,0.41,0.07,0.01,0.00,0.00,0.00,
-2022,Tajikistan,762,country,2010 onwards,0.93,0.44,0.41,0.07,0.01,0.00,0.00,0.00,
-2023,Tajikistan,762,country,2010 onwards,0.91,0.44,0.40,0.07,0.00,0.00,0.00,0.00,
-2024,Tajikistan,762,country,2010 onwards,0.89,0.43,0.39,0.07,0.00,0.00,0.00,0.00,
 2010,Tanzania,834,country,2010 onwards,6.40,5.30,0.76,0.07,0.19,0.04,0.01,0.02,0.00
 2011,Tanzania,834,country,2010 onwards,6.17,5.04,0.79,0.07,0.17,0.06,0.01,0.03,0.00
 2012,Tanzania,834,country,2010 onwards,6.70,5.59,0.89,0.04,0.13,0.03,0.01,0.01,0.00
@@ -2357,9 +1882,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Tanzania,834,country,2010 onwards,7.18,5.87,0.78,0.25,0.07,0.11,0.09,0.02,0.00
 2020,Tanzania,834,country,2010 onwards,7.59,6.30,0.63,0.45,0.04,0.08,0.07,0.02,0.00
 2021,Tanzania,834,country,2010 onwards,7.60,6.43,0.55,0.42,0.09,0.06,0.05,0.01,0.00
-2022,Tanzania,834,country,2010 onwards,7.38,6.24,0.53,0.40,0.09,0.06,0.04,0.01,0.00
-2023,Tanzania,834,country,2010 onwards,7.17,6.06,0.52,0.39,0.09,0.05,0.04,0.01,0.00
-2024,Tanzania,834,country,2010 onwards,6.97,5.89,0.50,0.38,0.08,0.05,0.04,0.01,0.00
 2010,Thailand,764,country,2010 onwards,24.19,8.21,1.54,8.42,0.20,0.76,1.88,2.90,0.28
 2011,Thailand,764,country,2010 onwards,26.22,8.07,1.38,9.42,0.88,1.40,2.06,1.77,1.24
 2012,Thailand,764,country,2010 onwards,25.74,9.15,1.48,7.86,0.65,2.41,2.05,1.75,0.40
@@ -2372,9 +1894,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Thailand,764,country,2010 onwards,28.40,8.79,1.25,11.45,0.13,2.04,3.43,1.22,0.09
 2020,Thailand,764,country,2010 onwards,29.48,9.24,0.93,11.53,0.13,2.02,3.88,1.27,0.49
 2021,Thailand,764,country,2010 onwards,29.78,9.16,0.44,12.74,0.08,2.23,3.94,1.00,0.18
-2022,Thailand,764,country,2010 onwards,29.78,9.16,0.44,12.73,0.08,2.23,3.94,1.00,0.18
-2023,Thailand,764,country,2010 onwards,29.79,9.16,0.44,12.74,0.08,2.23,3.95,1.00,0.18
-2024,Thailand,764,country,2010 onwards,29.81,9.17,0.44,12.75,0.08,2.23,3.95,1.00,0.18
 2010,Timor-Leste,626,country,2010 onwards,5.18,0.09,0.09,1.68,3.10,0.17,0.04,0.01,0.00
 2011,Timor-Leste,626,country,2010 onwards,5.94,0.10,0.13,2.12,3.34,0.15,0.03,0.05,0.00
 2012,Timor-Leste,626,country,2010 onwards,6.93,0.40,0.11,2.70,3.30,0.12,0.07,0.02,0.22
@@ -2387,9 +1906,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Timor-Leste,626,country,2010 onwards,7.63,0.30,0.28,6.14,0.51,0.05,0.07,0.26,0.00
 2020,Timor-Leste,626,country,2010 onwards,7.45,0.87,0.43,5.41,0.58,0.07,0.07,0.02,0.00
 2021,Timor-Leste,626,country,2010 onwards,7.14,0.60,0.49,5.03,0.80,0.10,0.05,0.07,0.00
-2022,Timor-Leste,626,country,2010 onwards,7.04,0.59,0.48,4.96,0.79,0.10,0.05,0.07,0.00
-2023,Timor-Leste,626,country,2010 onwards,6.97,0.58,0.48,4.91,0.78,0.10,0.05,0.07,0.00
-2024,Timor-Leste,626,country,2010 onwards,6.88,0.58,0.47,4.85,0.77,0.10,0.05,0.07,0.00
 2010,Togo,768,country,2010 onwards,11.58,1.32,0.27,3.53,6.43,0.00,0.00,0.02,0.00
 2011,Togo,768,country,2010 onwards,13.02,1.37,0.48,2.61,8.54,0.00,0.00,0.01,0.00
 2012,Togo,768,country,2010 onwards,12.20,1.63,0.08,2.67,7.81,0.00,0.00,0.01,0.00
@@ -2402,15 +1918,9 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Togo,768,country,2010 onwards,10.15,2.66,2.07,3.44,1.97,0.00,0.00,0.00,
 2020,Togo,768,country,2010 onwards,12.59,5.70,1.64,3.98,1.28,0.00,0.00,0.01,
 2021,Togo,768,country,2010 onwards,13.85,2.43,0.38,10.18,0.86,0.00,0.00,0.00,
-2022,Togo,768,country,2010 onwards,13.63,2.39,0.37,10.01,0.85,0.00,0.00,0.00,
-2023,Togo,768,country,2010 onwards,13.37,2.34,0.37,9.82,0.83,0.00,0.00,0.00,
-2024,Togo,768,country,2010 onwards,13.08,2.29,0.36,9.61,0.82,0.00,0.00,0.00,
 2019,Tonga,776,country,2010 onwards,28.32,0.11,1.67,17.68,7.73,0.36,0.44,0.29,0.03
 2020,Tonga,776,country,2010 onwards,26.49,0.09,1.60,17.93,5.73,0.23,0.05,0.86,0.02
 2021,Tonga,776,country,2010 onwards,31.87,0.15,1.59,20.91,6.28,1.00,0.56,1.35,0.04
-2022,Tonga,776,country,2010 onwards,32.01,0.15,1.60,21.00,6.31,1.00,0.57,1.35,0.04
-2023,Tonga,776,country,2010 onwards,32.15,0.15,1.60,21.09,6.33,1.01,0.57,1.36,0.04
-2024,Tonga,776,country,2010 onwards,32.28,0.15,1.61,21.17,6.36,1.01,0.57,1.36,0.04
 2010,Trinidad and Tobago,780,country,2010 onwards,19.16,0.40,2.45,6.50,7.73,1.83,0.05,0.19,
 2011,Trinidad and Tobago,780,country,2010 onwards,21.88,0.42,2.07,7.65,8.58,1.86,0.52,0.78,
 2012,Trinidad and Tobago,780,country,2010 onwards,22.33,0.79,3.29,8.77,5.79,2.12,0.22,1.35,0.00
@@ -2423,9 +1933,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Trinidad and Tobago,780,country,2010 onwards,18.87,1.15,5.49,6.95,2.94,2.07,0.09,0.17,0.02
 2020,Trinidad and Tobago,780,country,2010 onwards,19.72,0.82,4.52,7.69,4.21,2.25,0.09,0.13,0.00
 2021,Trinidad and Tobago,780,country,2010 onwards,18.14,0.71,3.54,6.72,4.76,2.22,0.01,0.17,0.01
-2022,Trinidad and Tobago,780,country,2010 onwards,18.04,0.71,3.52,6.69,4.73,2.21,0.01,0.17,0.01
-2023,Trinidad and Tobago,780,country,2010 onwards,17.96,0.70,3.50,6.66,4.71,2.20,0.01,0.17,0.01
-2024,Trinidad and Tobago,780,country,2010 onwards,17.90,0.70,3.49,6.63,4.69,2.19,0.01,0.17,0.01
 2010,Tunisia,788,country,2010 onwards,12.23,0.20,3.03,8.40,0.24,0.20,0.07,0.08,
 2011,Tunisia,788,country,2010 onwards,12.28,0.11,3.10,8.26,0.43,0.22,0.08,0.09,
 2012,Tunisia,788,country,2010 onwards,13.84,0.14,3.61,8.78,0.48,0.36,0.37,0.10,
@@ -2438,9 +1945,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Tunisia,788,country,2010 onwards,16.76,0.28,5.16,9.84,0.55,0.18,0.45,0.30,0.00
 2020,Tunisia,788,country,2010 onwards,15.26,0.16,5.02,9.02,0.34,0.19,0.33,0.20,0.00
 2021,Tunisia,788,country,2010 onwards,16.08,0.16,5.06,9.85,0.35,0.13,0.33,0.20,0.00
-2022,Tunisia,788,country,2010 onwards,15.99,0.16,5.03,9.79,0.35,0.13,0.33,0.20,0.00
-2023,Tunisia,788,country,2010 onwards,15.88,0.16,4.99,9.73,0.35,0.13,0.33,0.20,0.00
-2024,Tunisia,788,country,2010 onwards,15.78,0.16,4.96,9.67,0.35,0.13,0.33,0.19,0.00
 2010,Turkey,792,country,2010 onwards,6.76,1.41,1.41,3.31,0.04,0.05,0.07,0.46,0.00
 2011,Turkey,792,country,2010 onwards,5.95,1.48,1.07,2.88,0.03,0.05,0.06,0.38,0.00
 2012,Turkey,792,country,2010 onwards,6.72,1.60,1.21,2.93,0.00,0.06,0.08,0.83,0.01
@@ -2453,9 +1957,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Turkey,792,country,2010 onwards,5.46,1.29,1.21,2.34,0.00,0.06,0.06,0.49,0.00
 2020,Turkey,792,country,2010 onwards,5.86,1.43,1.44,2.61,0.00,0.06,0.02,0.30,0.00
 2021,Turkey,792,country,2010 onwards,5.35,1.47,1.36,2.19,0.00,0.06,0.03,0.23,0.00
-2022,Turkey,792,country,2010 onwards,5.33,1.47,1.35,2.18,0.00,0.06,0.03,0.23,0.00
-2023,Turkey,792,country,2010 onwards,5.32,1.47,1.35,2.18,0.00,0.06,0.03,0.23,0.00
-2024,Turkey,792,country,2010 onwards,5.30,1.46,1.35,2.17,0.00,0.06,0.03,0.23,0.00
 2010,Turkmenistan,795,country,2010 onwards,3.52,2.70,0.00,0.69,0.09,0.00,0.00,0.03,0.00
 2011,Turkmenistan,795,country,2010 onwards,3.20,2.65,0.01,0.51,0.03,0.00,0.00,0.00,0.00
 2012,Turkmenistan,795,country,2010 onwards,3.41,2.60,0.02,0.74,0.05,0.00,0.00,0.00,0.00
@@ -2468,15 +1969,9 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Turkmenistan,795,country,2010 onwards,2.34,2.23,0.01,0.09,0.01,0.00,0.00,0.00,
 2020,Turkmenistan,795,country,2010 onwards,2.25,2.13,0.01,0.11,0.01,0.00,0.00,0.00,0.00
 2021,Turkmenistan,795,country,2010 onwards,2.46,2.15,0.01,0.28,0.01,0.00,0.00,0.00,0.00
-2022,Turkmenistan,795,country,2010 onwards,2.41,2.11,0.01,0.27,0.01,0.00,0.00,0.00,0.00
-2023,Turkmenistan,795,country,2010 onwards,2.36,2.07,0.01,0.27,0.01,0.00,0.00,0.00,0.00
-2024,Turkmenistan,795,country,2010 onwards,2.32,2.03,0.01,0.26,0.01,0.00,0.00,0.00,0.00
 2019,Tuvalu,798,country,2010 onwards,50.09,0.24,0.76,15.38,32.58,1.04,,0.10,
 2020,Tuvalu,798,country,2010 onwards,51.84,0.10,0.02,22.06,28.80,0.46,0.01,0.39,
 2021,Tuvalu,798,country,2010 onwards,53.85,0.11,0.89,23.28,29.23,0.17,0.00,0.11,0.06
-2022,Tuvalu,798,country,2010 onwards,54.93,0.11,0.90,23.75,29.82,0.18,0.00,0.11,0.06
-2023,Tuvalu,798,country,2010 onwards,55.92,0.11,0.92,24.17,30.35,0.18,0.00,0.11,0.06
-2024,Tuvalu,798,country,2010 onwards,56.90,0.12,0.94,24.60,30.89,0.18,0.00,0.12,0.06
 2010,Uganda,800,country,2010 onwards,14.16,14.11,0.00,0.00,0.05,0.00,0.00,0.00,
 2011,Uganda,800,country,2010 onwards,14.47,14.42,0.00,0.00,0.06,0.00,0.00,0.00,
 2012,Uganda,800,country,2010 onwards,13.24,13.20,0.00,0.01,0.02,0.00,0.00,0.00,
@@ -2489,9 +1984,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Uganda,800,country,2010 onwards,15.17,14.80,0.00,0.00,0.36,0.00,0.00,0.00,0.00
 2020,Uganda,800,country,2010 onwards,15.01,14.57,0.00,0.00,0.44,0.00,0.00,0.00,0.00
 2021,Uganda,800,country,2010 onwards,16.34,15.95,0.00,0.01,0.37,0.00,0.00,0.00,
-2022,Uganda,800,country,2010 onwards,15.85,15.48,0.00,0.01,0.36,0.00,0.00,0.00,
-2023,Uganda,800,country,2010 onwards,15.41,15.05,0.00,0.01,0.35,0.00,0.00,0.00,
-2024,Uganda,800,country,2010 onwards,14.99,14.64,0.00,0.01,0.34,0.00,0.00,0.00,
 2010,Ukraine,804,country,2010 onwards,13.41,1.13,1.19,8.78,1.41,0.32,0.03,0.54,0.01
 2011,Ukraine,804,country,2010 onwards,13.90,1.48,1.32,7.93,1.94,0.41,0.02,0.79,0.01
 2012,Ukraine,804,country,2010 onwards,13.97,1.56,1.45,7.91,1.85,0.39,0.00,0.80,0.01
@@ -2504,9 +1996,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Ukraine,804,country,2010 onwards,13.36,2.33,2.59,6.38,0.25,0.87,0.09,0.84,0.01
 2020,Ukraine,804,country,2010 onwards,13.67,2.60,2.59,6.03,0.22,1.01,0.10,1.12,0.01
 2021,Ukraine,804,country,2010 onwards,14.36,2.87,2.65,6.37,0.13,1.22,0.19,0.91,0.01
-2022,Ukraine,804,country,2010 onwards,15.50,3.10,2.86,6.88,0.14,1.32,0.21,0.98,0.01
-2023,Ukraine,804,country,2010 onwards,16.86,3.37,3.11,7.48,0.15,1.44,0.23,1.07,0.01
-2024,Ukraine,804,country,2010 onwards,16.80,3.36,3.10,7.46,0.15,1.43,0.23,1.06,0.01
 2010,United Arab Emirates,784,country,2010 onwards,28.96,0.65,17.29,7.03,2.74,0.64,0.13,0.47,0.00
 2011,United Arab Emirates,784,country,2010 onwards,29.15,1.22,17.69,6.71,1.92,0.54,0.28,0.76,0.02
 2012,United Arab Emirates,784,country,2010 onwards,31.05,1.89,16.04,8.23,2.36,0.87,0.32,1.35,0.00
@@ -2519,9 +2008,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,United Arab Emirates,784,country,2010 onwards,26.61,6.89,8.20,9.13,0.04,0.85,0.77,0.74,0.00
 2020,United Arab Emirates,784,country,2010 onwards,25.89,5.42,8.49,10.32,0.04,0.64,0.58,0.39,0.01
 2021,United Arab Emirates,784,country,2010 onwards,25.16,5.80,9.48,6.44,0.96,1.08,0.75,0.65,0.00
-2022,United Arab Emirates,784,country,2010 onwards,24.04,5.54,9.06,6.15,0.92,1.03,0.71,0.62,0.00
-2023,United Arab Emirates,784,country,2010 onwards,23.14,5.33,8.72,5.92,0.88,1.00,0.69,0.59,0.00
-2024,United Arab Emirates,784,country,2010 onwards,22.33,5.15,8.41,5.72,0.85,0.96,0.66,0.57,0.00
 2010,United Kingdom,826,country,2010 onwards,19.52,3.31,7.46,3.51,0.12,3.66,0.16,1.28,0.01
 2011,United Kingdom,826,country,2010 onwards,20.28,3.19,8.01,3.59,0.12,3.78,0.22,1.37,0.01
 2012,United Kingdom,826,country,2010 onwards,20.23,3.24,8.53,3.41,0.08,3.77,0.24,0.96,0.01
@@ -2534,9 +2020,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,United Kingdom,826,country,2010 onwards,17.88,3.33,7.47,2.93,0.07,3.11,0.22,0.75,0.01
 2020,United Kingdom,826,country,2010 onwards,17.73,3.57,7.22,3.08,0.07,2.95,0.18,0.64,0.01
 2021,United Kingdom,826,country,2010 onwards,17.68,3.59,6.54,2.93,0.06,3.52,0.22,0.81,0.00
-2022,United Kingdom,826,country,2010 onwards,17.55,3.56,6.49,2.91,0.06,3.50,0.21,0.81,0.00
-2023,United Kingdom,826,country,2010 onwards,17.42,3.54,6.45,2.89,0.06,3.47,0.21,0.80,0.00
-2024,United Kingdom,826,country,2010 onwards,17.31,3.51,6.40,2.87,0.06,3.45,0.21,0.80,0.00
 2010,United States,840,country,2010 onwards,21.82,4.55,4.08,3.21,0.21,6.18,0.32,3.24,0.03
 2011,United States,840,country,2010 onwards,21.44,4.32,4.36,3.06,0.13,6.03,0.28,3.24,0.03
 2012,United States,840,country,2010 onwards,21.32,4.86,4.35,3.08,0.14,5.67,0.29,2.87,0.06
@@ -2549,9 +2032,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,United States,840,country,2010 onwards,22.29,5.21,4.41,2.71,0.13,6.45,0.50,2.84,0.04
 2020,United States,840,country,2010 onwards,22.15,5.20,4.15,2.97,0.24,6.82,0.35,2.38,0.05
 2021,United States,840,country,2010 onwards,23.97,5.80,4.24,2.35,0.24,7.79,0.53,2.98,0.05
-2022,United States,840,country,2010 onwards,23.88,5.77,4.23,2.34,0.24,7.76,0.53,2.97,0.05
-2023,United States,840,country,2010 onwards,23.74,5.74,4.20,2.32,0.24,7.71,0.52,2.95,0.05
-2024,United States,840,country,2010 onwards,23.61,5.71,4.18,2.31,0.23,7.67,0.52,2.94,0.05
 2010,Uruguay,858,country,2010 onwards,5.48,0.66,1.86,1.90,0.11,0.14,0.31,0.50,0.00
 2011,Uruguay,858,country,2010 onwards,7.31,0.75,3.04,2.28,0.09,0.19,0.26,0.69,0.00
 2012,Uruguay,858,country,2010 onwards,6.58,1.01,2.25,2.04,0.11,0.20,0.32,0.66,0.00
@@ -2564,9 +2044,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Uruguay,858,country,2010 onwards,9.07,1.62,3.06,3.19,0.36,0.21,0.17,0.45,0.00
 2020,Uruguay,858,country,2010 onwards,7.39,1.24,2.43,2.58,0.25,0.11,0.38,0.40,0.00
 2021,Uruguay,858,country,2010 onwards,11.90,1.33,5.39,3.53,0.58,0.10,0.55,0.41,
-2022,Uruguay,858,country,2010 onwards,11.92,1.33,5.40,3.54,0.59,0.10,0.55,0.41,
-2023,Uruguay,858,country,2010 onwards,11.93,1.33,5.40,3.54,0.59,0.10,0.55,0.41,
-2024,Uruguay,858,country,2010 onwards,11.93,1.33,5.41,3.54,0.59,0.10,0.55,0.41,
 2010,Uzbekistan,860,country,2010 onwards,0.53,0.34,0.01,0.17,0.02,0.00,0.00,0.00,0.00
 2011,Uzbekistan,860,country,2010 onwards,0.88,0.58,0.01,0.25,0.04,0.00,0.00,0.00,0.00
 2012,Uzbekistan,860,country,2010 onwards,1.26,0.91,0.02,0.30,0.03,0.00,0.00,0.00,0.00
@@ -2579,9 +2056,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Uzbekistan,860,country,2010 onwards,4.09,3.76,0.02,0.28,0.02,0.00,0.00,0.00,
 2020,Uzbekistan,860,country,2010 onwards,4.65,4.35,0.02,0.26,0.01,0.00,0.00,0.00,0.00
 2021,Uzbekistan,860,country,2010 onwards,5.43,5.09,0.07,0.25,0.02,0.01,0.00,0.00,0.00
-2022,Uzbekistan,860,country,2010 onwards,5.32,4.98,0.06,0.24,0.02,0.01,0.00,0.00,0.00
-2023,Uzbekistan,860,country,2010 onwards,5.21,4.88,0.06,0.24,0.02,0.01,0.00,0.00,0.00
-2024,Uzbekistan,860,country,2010 onwards,5.11,4.79,0.06,0.23,0.02,0.01,0.00,0.00,0.00
 2010,Vanuatu,548,country,2010 onwards,33.79,0.42,0.82,20.64,7.45,3.89,0.24,0.33,0.00
 2011,Vanuatu,548,country,2010 onwards,35.14,0.40,0.68,23.78,5.53,4.14,0.11,0.51,0.00
 2012,Vanuatu,548,country,2010 onwards,33.49,0.16,0.61,16.65,12.08,3.79,0.12,0.07,0.00
@@ -2594,9 +2068,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Vanuatu,548,country,2010 onwards,33.01,0.12,5.24,20.61,3.47,2.74,0.25,0.34,0.24
 2020,Vanuatu,548,country,2010 onwards,32.04,0.04,9.66,21.45,0.61,0.08,0.04,0.10,0.05
 2021,Vanuatu,548,country,2010 onwards,33.82,0.04,12.84,19.67,0.73,0.09,0.18,0.19,0.09
-2022,Vanuatu,548,country,2010 onwards,33.04,0.03,12.54,19.22,0.71,0.08,0.17,0.18,0.09
-2023,Vanuatu,548,country,2010 onwards,32.28,0.03,12.25,18.78,0.70,0.08,0.17,0.18,0.09
-2024,Vanuatu,548,country,2010 onwards,31.56,0.03,11.98,18.36,0.68,0.08,0.17,0.17,0.08
 2010,Venezuela,862,country,2010 onwards,10.45,1.20,1.77,4.94,0.21,0.59,0.22,1.52,0.00
 2011,Venezuela,862,country,2010 onwards,10.24,1.37,1.94,4.91,0.25,0.70,0.23,0.83,0.00
 2012,Venezuela,862,country,2010 onwards,11.92,1.87,2.82,5.54,0.20,0.56,0.26,0.67,0.00
@@ -2609,9 +2080,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Venezuela,862,country,2010 onwards,6.71,0.91,0.79,4.16,0.01,0.25,0.01,0.57,0.00
 2020,Venezuela,862,country,2010 onwards,7.44,0.95,0.90,4.54,0.03,0.32,0.02,0.68,0.00
 2021,Venezuela,862,country,2010 onwards,8.77,0.97,1.02,5.28,0.07,0.64,0.03,0.77,0.00
-2022,Venezuela,862,country,2010 onwards,8.78,0.97,1.02,5.29,0.07,0.64,0.03,0.77,0.00
-2023,Venezuela,862,country,2010 onwards,8.75,0.97,1.01,5.27,0.07,0.63,0.03,0.77,0.00
-2024,Venezuela,862,country,2010 onwards,8.72,0.96,1.01,5.25,0.07,0.63,0.03,0.76,0.00
 2010,Vietnam,704,country,2010 onwards,33.83,17.29,0.04,0.63,12.99,0.95,1.39,0.49,0.04
 2011,Vietnam,704,country,2010 onwards,33.41,16.10,0.07,3.78,10.10,1.05,1.69,0.57,0.04
 2012,Vietnam,704,country,2010 onwards,34.65,15.69,0.14,4.27,9.16,2.18,1.90,1.26,0.04
@@ -2624,9 +2092,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Vietnam,704,country,2010 onwards,39.89,17.90,0.34,2.62,8.47,5.42,3.10,1.92,0.12
 2020,Vietnam,704,country,2010 onwards,40.99,17.58,0.30,2.75,8.28,5.94,3.05,2.98,0.11
 2021,Vietnam,704,country,2010 onwards,40.63,16.55,0.27,3.27,8.75,6.32,3.10,2.24,0.13
-2022,Vietnam,704,country,2010 onwards,40.33,16.42,0.27,3.24,8.69,6.27,3.08,2.23,0.13
-2023,Vietnam,704,country,2010 onwards,40.06,16.31,0.26,3.22,8.63,6.23,3.06,2.21,0.13
-2024,Vietnam,704,country,2010 onwards,39.80,16.21,0.26,3.20,8.58,6.19,3.04,2.20,0.13
 2010,Yemen,887,country,2010 onwards,2.57,0.01,1.30,1.22,,0.02,0.00,0.00,0.00
 2011,Yemen,887,country,2010 onwards,2.15,0.04,1.23,0.85,,0.03,0.00,0.00,0.00
 2012,Yemen,887,country,2010 onwards,4.55,0.03,1.57,2.92,,0.03,0.00,0.00,0.00
@@ -2639,9 +2104,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Yemen,887,country,2010 onwards,2.52,0.04,0.51,1.96,,0.00,0.00,0.00,0.01
 2020,Yemen,887,country,2010 onwards,2.33,0.04,0.49,1.79,,0.00,0.00,0.00,0.01
 2021,Yemen,887,country,2010 onwards,2.15,0.04,0.59,1.50,,0.00,0.00,0.01,0.01
-2022,Yemen,887,country,2010 onwards,2.09,0.04,0.57,1.46,,0.00,0.00,0.01,0.01
-2023,Yemen,887,country,2010 onwards,2.02,0.04,0.56,1.41,,0.00,0.00,0.01,0.01
-2024,Yemen,887,country,2010 onwards,1.96,0.04,0.54,1.37,,0.00,0.00,0.01,0.01
 2010,Zambia,894,country,2010 onwards,6.56,6.13,0.00,0.08,0.34,0.01,0.00,0.00,
 2011,Zambia,894,country,2010 onwards,6.27,5.53,0.00,0.15,0.58,0.00,0.00,0.01,
 2012,Zambia,894,country,2010 onwards,8.16,7.15,0.01,0.51,0.49,0.01,0.00,0.00,0.00
@@ -2654,9 +2116,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Zambia,894,country,2010 onwards,12.97,7.98,0.09,4.80,0.08,0.01,0.00,0.00,0.00
 2020,Zambia,894,country,2010 onwards,12.35,8.21,0.05,3.98,0.09,0.01,0.00,0.00,0.00
 2021,Zambia,894,country,2010 onwards,13.63,8.67,0.05,4.76,0.12,0.01,0.00,0.01,0.00
-2022,Zambia,894,country,2010 onwards,13.26,8.43,0.05,4.63,0.12,0.01,0.00,0.01,0.00
-2023,Zambia,894,country,2010 onwards,12.89,8.20,0.05,4.50,0.11,0.01,0.00,0.01,0.00
-2024,Zambia,894,country,2010 onwards,12.54,7.97,0.05,4.38,0.11,0.01,0.00,0.01,0.00
 2010,Zimbabwe,716,country,2010 onwards,2.69,2.04,0.00,0.51,0.08,0.00,0.00,0.06,
 2011,Zimbabwe,716,country,2010 onwards,3.99,3.20,0.01,0.65,0.12,0.00,0.00,0.01,
 2012,Zimbabwe,716,country,2010 onwards,4.22,3.20,0.00,0.90,0.11,0.00,0.00,0.00,
@@ -2669,9 +2128,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Zimbabwe,716,country,2010 onwards,3.19,2.84,0.02,0.32,0.01,0.00,0.00,0.00,0.00
 2020,Zimbabwe,716,country,2010 onwards,3.50,2.99,0.01,0.49,0.00,0.01,0.00,0.00,0.00
 2021,Zimbabwe,716,country,2010 onwards,2.72,1.77,0.04,0.85,0.06,0.00,0.00,0.00,
-2022,Zimbabwe,716,country,2010 onwards,2.68,1.74,0.04,0.83,0.06,0.00,0.00,0.00,
-2023,Zimbabwe,716,country,2010 onwards,2.63,1.71,0.04,0.82,0.06,0.00,0.00,0.00,
-2024,Zimbabwe,716,country,2010 onwards,2.59,1.68,0.04,0.80,0.06,0.00,0.00,0.00,
 2010,Africa,002,group,2010 onwards,9.90,3.47,1.88,3.45,0.85,0.17,0.03,0.04,0.00
 2011,Africa,002,group,2010 onwards,10.39,3.60,1.98,3.61,0.95,0.17,0.03,0.04,0.00
 2012,Africa,002,group,2010 onwards,9.98,3.48,1.64,3.66,0.94,0.17,0.05,0.04,0.00
@@ -2684,9 +2140,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Africa,002,group,2010 onwards,9.88,3.85,1.46,3.65,0.66,0.17,0.05,0.04,0.00
 2020,Africa,002,group,2010 onwards,9.42,3.65,1.48,3.37,0.70,0.16,0.04,0.02,0.00
 2021,Africa,002,group,2010 onwards,9.22,3.66,1.41,3.28,0.64,0.17,0.05,0.02,0.00
-2022,Africa,002,group,2010 onwards,9.01,3.57,1.38,3.20,0.63,0.16,0.04,0.02,0.00
-2023,Africa,002,group,2010 onwards,8.80,3.49,1.35,3.13,0.61,0.16,0.04,0.02,0.00
-2024,Africa,002,group,2010 onwards,8.60,3.41,1.32,3.06,0.60,0.15,0.04,0.02,0.00
 2010,Americas,019,group,2010 onwards,14.30,2.86,2.77,3.24,0.64,2.82,0.31,1.60,0.06
 2011,Americas,019,group,2010 onwards,14.38,2.90,2.93,3.14,0.59,2.81,0.29,1.65,0.07
 2012,Americas,019,group,2010 onwards,14.48,3.38,2.87,3.22,0.58,2.65,0.36,1.34,0.08
@@ -2699,9 +2152,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Americas,019,group,2010 onwards,15.17,4.01,2.76,3.20,0.33,2.94,0.34,1.52,0.08
 2020,Americas,019,group,2010 onwards,15.00,3.95,2.52,3.35,0.36,3.06,0.33,1.34,0.09
 2021,Americas,019,group,2010 onwards,15.78,4.24,2.62,3.04,0.38,3.51,0.35,1.57,0.06
-2022,Americas,019,group,2010 onwards,15.69,4.22,2.61,3.03,0.38,3.49,0.35,1.56,0.06
-2023,Americas,019,group,2010 onwards,15.59,4.19,2.59,3.01,0.37,3.47,0.35,1.55,0.06
-2024,Americas,019,group,2010 onwards,15.48,4.16,2.57,2.99,0.37,3.45,0.35,1.54,0.06
 2010,Asia,142,group,2010 onwards,20.65,8.79,2.22,2.66,1.41,1.71,0.55,3.03,0.28
 2011,Asia,142,group,2010 onwards,20.68,8.86,2.23,2.66,1.34,1.77,0.58,2.96,0.29
 2012,Asia,142,group,2010 onwards,21.33,9.24,2.26,2.58,1.20,1.93,0.60,3.27,0.24
@@ -2714,9 +2164,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Asia,142,group,2010 onwards,24.64,11.29,2.21,2.44,1.59,2.72,0.52,3.59,0.28
 2020,Asia,142,group,2010 onwards,24.48,11.25,1.96,2.37,1.70,2.73,0.53,3.66,0.30
 2021,Asia,142,group,2010 onwards,24.73,11.37,2.05,2.47,1.42,2.86,0.58,3.67,0.33
-2022,Asia,142,group,2010 onwards,24.58,11.30,2.04,2.45,1.41,2.84,0.57,3.64,0.33
-2023,Asia,142,group,2010 onwards,24.43,11.23,2.02,2.44,1.40,2.82,0.57,3.62,0.33
-2024,Asia,142,group,2010 onwards,24.28,11.16,2.01,2.42,1.39,2.81,0.56,3.60,0.32
 2010,Australia and New Zealand,053,group,2010 onwards,27.64,2.15,9.02,5.33,2.18,4.84,0.88,2.89,0.37
 2011,Australia and New Zealand,053,group,2010 onwards,27.09,2.45,8.28,5.50,2.00,4.66,0.89,2.87,0.43
 2012,Australia and New Zealand,053,group,2010 onwards,26.60,3.73,7.77,5.14,1.79,4.46,1.07,2.44,0.19
@@ -2729,9 +2176,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Australia and New Zealand,053,group,2010 onwards,24.50,3.92,6.46,5.53,1.54,3.54,1.25,2.16,0.10
 2020,Australia and New Zealand,053,group,2010 onwards,23.91,3.74,6.38,5.22,1.58,3.68,1.09,1.85,0.37
 2021,Australia and New Zealand,053,group,2010 onwards,24.55,4.12,6.45,4.93,1.71,3.69,1.16,2.38,0.10
-2022,Australia and New Zealand,053,group,2010 onwards,24.34,4.08,6.40,4.89,1.70,3.66,1.15,2.36,0.10
-2023,Australia and New Zealand,053,group,2010 onwards,24.12,4.05,6.34,4.84,1.68,3.63,1.14,2.34,0.10
-2024,Australia and New Zealand,053,group,2010 onwards,23.89,4.01,6.28,4.80,1.66,3.59,1.13,2.31,0.10
 2010,Caribbean,029,group,2010 onwards,8.68,1.26,1.34,2.85,2.44,0.45,0.05,0.29,0.00
 2011,Caribbean,029,group,2010 onwards,9.09,0.94,1.36,3.42,2.45,0.49,0.06,0.37,0.00
 2012,Caribbean,029,group,2010 onwards,8.44,1.10,1.29,3.13,1.94,0.50,0.04,0.42,0.00
@@ -2744,9 +2188,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Caribbean,029,group,2010 onwards,11.23,1.53,2.07,4.59,1.98,0.61,0.10,0.34,0.01
 2020,Caribbean,029,group,2010 onwards,11.18,1.29,2.10,5.02,1.91,0.55,0.06,0.25,0.01
 2021,Caribbean,029,group,2010 onwards,11.38,1.24,2.44,4.88,1.81,0.66,0.08,0.25,0.01
-2022,Caribbean,029,group,2010 onwards,11.32,1.23,2.43,4.86,1.80,0.66,0.08,0.25,0.01
-2023,Caribbean,029,group,2010 onwards,11.27,1.23,2.41,4.84,1.79,0.66,0.08,0.25,0.01
-2024,Caribbean,029,group,2010 onwards,11.21,1.22,2.40,4.81,1.78,0.65,0.08,0.25,0.01
 2010,Central America,013,group,2010 onwards,10.63,1.17,0.98,4.54,1.54,1.52,0.30,0.54,0.03
 2011,Central America,013,group,2010 onwards,9.80,1.27,0.78,3.44,1.57,1.55,0.27,0.79,0.13
 2012,Central America,013,group,2010 onwards,10.22,1.84,0.80,3.90,1.33,1.33,0.37,0.49,0.17
@@ -2759,9 +2200,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Central America,013,group,2010 onwards,12.10,3.79,1.11,4.02,0.20,1.86,0.37,0.65,0.10
 2020,Central America,013,group,2010 onwards,11.93,3.48,1.04,4.04,0.33,1.90,0.34,0.63,0.16
 2021,Central America,013,group,2010 onwards,12.03,3.88,1.13,3.53,0.28,2.11,0.38,0.67,0.05
-2022,Central America,013,group,2010 onwards,11.92,3.85,1.12,3.49,0.28,2.09,0.38,0.66,0.05
-2023,Central America,013,group,2010 onwards,11.80,3.81,1.11,3.46,0.28,2.07,0.38,0.65,0.04
-2024,Central America,013,group,2010 onwards,11.69,3.77,1.10,3.43,0.27,2.05,0.37,0.65,0.04
 2010,Central Asia,143,group,2010 onwards,2.08,0.86,0.09,0.93,0.18,0.02,0.00,0.01,0.00
 2011,Central Asia,143,group,2010 onwards,2.16,0.85,0.14,0.93,0.21,0.02,0.00,0.01,0.00
 2012,Central Asia,143,group,2010 onwards,2.35,1.06,0.09,0.92,0.24,0.02,0.01,0.01,0.00
@@ -2774,9 +2212,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Central Asia,143,group,2010 onwards,3.11,2.25,0.13,0.57,0.11,0.03,0.01,0.01,0.00
 2020,Central Asia,143,group,2010 onwards,3.38,2.48,0.15,0.63,0.07,0.03,0.01,0.01,0.01
 2021,Central Asia,143,group,2010 onwards,3.89,2.90,0.21,0.60,0.09,0.05,0.01,0.02,0.00
-2022,Central Asia,143,group,2010 onwards,3.82,2.85,0.21,0.59,0.09,0.05,0.01,0.02,0.00
-2023,Central Asia,143,group,2010 onwards,3.75,2.79,0.21,0.58,0.09,0.05,0.01,0.02,0.00
-2024,Central Asia,143,group,2010 onwards,3.68,2.75,0.20,0.57,0.09,0.05,0.01,0.02,0.00
 2010,"China with Hong Kong, Macao and Taiwan",159,group,2010 onwards,32.55,14.97,3.34,0.65,1.03,3.35,0.71,7.79,0.71
 2011,"China with Hong Kong, Macao and Taiwan",159,group,2010 onwards,33.06,15.42,3.41,0.49,1.10,3.41,0.81,7.77,0.65
 2012,"China with Hong Kong, Macao and Taiwan",159,group,2010 onwards,34.07,15.49,3.42,0.44,0.88,3.74,0.84,8.62,0.64
@@ -2789,9 +2224,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,"China with Hong Kong, Macao and Taiwan",159,group,2010 onwards,41.02,18.19,3.32,0.35,1.68,6.02,0.58,10.08,0.80
 2020,"China with Hong Kong, Macao and Taiwan",159,group,2010 onwards,41.48,18.15,2.98,0.31,2.19,6.12,0.61,10.31,0.82
 2021,"China with Hong Kong, Macao and Taiwan",159,group,2010 onwards,41.90,18.18,2.75,0.43,1.85,6.36,0.77,10.60,0.96
-2022,"China with Hong Kong, Macao and Taiwan",159,group,2010 onwards,41.94,18.20,2.75,0.43,1.85,6.37,0.77,10.61,0.96
-2023,"China with Hong Kong, Macao and Taiwan",159,group,2010 onwards,42.02,18.23,2.75,0.43,1.86,6.38,0.78,10.63,0.96
-2024,"China with Hong Kong, Macao and Taiwan",159,group,2010 onwards,42.11,18.28,2.76,0.43,1.86,6.39,0.78,10.65,0.96
 2010,Eastern Africa,014,group,2010 onwards,4.67,3.51,0.16,0.22,0.71,0.06,0.01,0.01,0.00
 2011,Eastern Africa,014,group,2010 onwards,4.92,3.68,0.15,0.23,0.78,0.06,0.01,0.01,0.00
 2012,Eastern Africa,014,group,2010 onwards,5.04,3.73,0.17,0.24,0.79,0.08,0.03,0.00,0.00
@@ -2804,9 +2236,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Eastern Africa,014,group,2010 onwards,5.79,4.02,0.19,0.57,0.82,0.11,0.05,0.03,0.00
 2020,Eastern Africa,014,group,2010 onwards,5.79,4.03,0.16,0.57,0.88,0.10,0.04,0.01,0.00
 2021,Eastern Africa,014,group,2010 onwards,5.93,4.19,0.14,0.65,0.82,0.08,0.04,0.01,0.00
-2022,Eastern Africa,014,group,2010 onwards,5.78,4.08,0.14,0.63,0.80,0.08,0.03,0.01,0.00
-2023,Eastern Africa,014,group,2010 onwards,5.63,3.97,0.14,0.62,0.78,0.08,0.03,0.01,0.00
-2024,Eastern Africa,014,group,2010 onwards,5.48,3.87,0.13,0.60,0.76,0.08,0.03,0.01,0.00
 2010,Eastern Asia,030,group,2010 onwards,34.54,13.47,4.15,2.17,1.54,3.63,1.16,7.72,0.71
 2011,Eastern Asia,030,group,2010 onwards,34.91,13.87,4.17,2.05,1.65,3.69,1.21,7.61,0.66
 2012,Eastern Asia,030,group,2010 onwards,35.72,14.06,4.18,1.92,1.29,4.00,1.26,8.41,0.60
@@ -2819,9 +2248,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Eastern Asia,030,group,2010 onwards,41.16,16.40,4.00,1.77,1.96,5.85,0.93,9.51,0.74
 2020,Eastern Asia,030,group,2010 onwards,41.34,16.37,3.69,1.63,2.35,5.88,0.95,9.71,0.76
 2021,Eastern Asia,030,group,2010 onwards,41.61,16.42,3.43,1.69,2.04,6.16,1.09,9.90,0.87
-2022,Eastern Asia,030,group,2010 onwards,41.66,16.44,3.44,1.69,2.05,6.16,1.10,9.91,0.87
-2023,Eastern Asia,030,group,2010 onwards,41.74,16.47,3.45,1.70,2.05,6.18,1.10,9.93,0.88
-2024,Eastern Asia,030,group,2010 onwards,41.84,16.51,3.45,1.70,2.06,6.19,1.10,9.95,0.88
 2010,Eastern Europe,151,group,2010 onwards,16.63,3.93,4.72,6.49,0.39,0.44,0.27,0.32,0.08
 2011,Eastern Europe,151,group,2010 onwards,16.24,4.24,4.44,5.94,0.47,0.42,0.30,0.35,0.09
 2012,Eastern Europe,151,group,2010 onwards,17.07,4.40,5.13,5.83,0.42,0.42,0.29,0.56,0.02
@@ -2834,9 +2260,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Eastern Europe,151,group,2010 onwards,16.40,4.19,5.42,5.10,0.11,0.61,0.36,0.56,0.04
 2020,Eastern Europe,151,group,2010 onwards,16.08,3.99,5.48,4.62,0.11,0.70,0.46,0.68,0.05
 2021,Eastern Europe,151,group,2010 onwards,17.08,4.35,5.80,4.67,0.11,0.85,0.44,0.82,0.05
-2022,Eastern Europe,151,group,2010 onwards,17.27,4.40,5.86,4.72,0.11,0.86,0.44,0.83,0.05
-2023,Eastern Europe,151,group,2010 onwards,17.45,4.45,5.92,4.77,0.11,0.87,0.45,0.83,0.05
-2024,Eastern Europe,151,group,2010 onwards,17.51,4.46,5.95,4.79,0.11,0.87,0.45,0.84,0.05
 2010,Europe,150,group,2010 onwards,22.20,4.01,6.83,5.86,0.62,1.89,0.81,2.13,0.06
 2011,Europe,150,group,2010 onwards,22.26,4.08,6.77,5.74,0.64,1.86,0.78,2.34,0.06
 2012,Europe,150,group,2010 onwards,21.88,4.16,6.99,5.53,0.54,1.78,0.77,2.09,0.02
@@ -2849,9 +2272,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Europe,150,group,2010 onwards,21.59,4.18,7.17,5.30,0.43,1.83,0.91,1.75,0.03
 2020,Europe,150,group,2010 onwards,20.81,4.05,6.93,4.95,0.39,1.81,0.88,1.77,0.03
 2021,Europe,150,group,2010 onwards,21.64,4.22,6.99,5.06,0.39,2.05,0.95,1.94,0.03
-2022,Europe,150,group,2010 onwards,21.69,4.23,7.01,5.07,0.39,2.06,0.95,1.95,0.03
-2023,Europe,150,group,2010 onwards,21.73,4.24,7.02,5.08,0.39,2.06,0.95,1.95,0.03
-2024,Europe,150,group,2010 onwards,21.74,4.24,7.02,5.09,0.39,2.06,0.95,1.95,0.03
 2010,European Union (27),097,group,2010 onwards,23.84,3.90,7.19,5.43,0.77,2.23,1.15,3.12,0.05
 2011,European Union (27),097,group,2010 onwards,23.84,3.70,7.25,5.44,0.76,2.15,1.06,3.43,0.05
 2012,European Union (27),097,group,2010 onwards,22.69,3.67,7.08,5.28,0.62,2.00,1.06,2.95,0.02
@@ -2864,9 +2284,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,European Union (27),097,group,2010 onwards,23.29,3.77,7.52,5.59,0.62,2.06,1.25,2.47,0.01
 2020,European Union (27),097,group,2010 onwards,22.19,3.66,7.13,5.27,0.56,1.98,1.13,2.44,0.02
 2021,European Union (27),097,group,2010 onwards,22.97,3.65,7.17,5.43,0.57,2.25,1.26,2.62,0.01
-2022,European Union (27),097,group,2010 onwards,22.90,3.64,7.14,5.41,0.57,2.24,1.26,2.61,0.01
-2023,European Union (27),097,group,2010 onwards,22.82,3.63,7.12,5.39,0.56,2.24,1.26,2.61,0.01
-2024,European Union (27),097,group,2010 onwards,22.84,3.63,7.13,5.40,0.57,2.24,1.26,2.61,0.01
 2010,Land Locked Developing Countries (LLDCs),432,group,2010 onwards,3.78,3.03,0.05,0.43,0.25,0.01,0.00,0.01,0.00
 2011,Land Locked Developing Countries (LLDCs),432,group,2010 onwards,3.99,3.11,0.06,0.44,0.35,0.01,0.00,0.00,0.00
 2012,Land Locked Developing Countries (LLDCs),432,group,2010 onwards,4.04,3.14,0.06,0.45,0.38,0.01,0.00,0.00,0.00
@@ -2879,9 +2296,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Land Locked Developing Countries (LLDCs),432,group,2010 onwards,4.96,3.86,0.11,0.64,0.32,0.02,0.00,0.01,0.00
 2020,Land Locked Developing Countries (LLDCs),432,group,2010 onwards,5.04,3.88,0.06,0.69,0.36,0.02,0.00,0.01,0.00
 2021,Land Locked Developing Countries (LLDCs),432,group,2010 onwards,5.30,4.07,0.07,0.76,0.36,0.03,0.01,0.01,0.00
-2022,Land Locked Developing Countries (LLDCs),432,group,2010 onwards,5.18,3.98,0.07,0.74,0.35,0.03,0.01,0.01,0.00
-2023,Land Locked Developing Countries (LLDCs),432,group,2010 onwards,5.07,3.89,0.07,0.72,0.34,0.03,0.01,0.01,0.00
-2024,Land Locked Developing Countries (LLDCs),432,group,2010 onwards,4.95,3.80,0.07,0.71,0.33,0.03,0.00,0.01,0.00
 2010,Least Developed Countries (LDCs),199,group,2010 onwards,11.60,7.63,0.60,1.16,1.81,0.33,0.01,0.03,0.03
 2011,Least Developed Countries (LDCs),199,group,2010 onwards,11.85,7.89,0.60,1.25,1.79,0.28,0.02,0.02,0.00
 2012,Least Developed Countries (LDCs),199,group,2010 onwards,11.77,7.67,0.62,1.36,1.73,0.31,0.03,0.04,0.01
@@ -2894,9 +2308,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Least Developed Countries (LDCs),199,group,2010 onwards,12.10,8.08,0.49,1.50,1.64,0.27,0.03,0.09,0.00
 2020,Least Developed Countries (LDCs),199,group,2010 onwards,11.92,8.08,0.44,1.38,1.64,0.28,0.02,0.07,0.00
 2021,Least Developed Countries (LDCs),199,group,2010 onwards,11.86,7.87,0.54,1.54,1.58,0.27,0.02,0.03,0.00
-2022,Least Developed Countries (LDCs),199,group,2010 onwards,11.60,7.70,0.53,1.51,1.54,0.26,0.02,0.03,0.00
-2023,Least Developed Countries (LDCs),199,group,2010 onwards,11.33,7.52,0.51,1.48,1.51,0.26,0.02,0.03,0.00
-2024,Least Developed Countries (LDCs),199,group,2010 onwards,11.08,7.35,0.50,1.44,1.48,0.25,0.02,0.03,0.00
 2010,Low Income Food Deficit Countries (LIFDCs),901,group,2010 onwards,5.85,2.62,0.61,1.44,1.02,0.11,0.02,0.04,0.00
 2011,Low Income Food Deficit Countries (LIFDCs),901,group,2010 onwards,6.17,2.71,0.61,1.52,1.18,0.10,0.03,0.02,0.00
 2012,Low Income Food Deficit Countries (LIFDCs),901,group,2010 onwards,5.82,2.48,0.63,1.44,1.10,0.11,0.04,0.03,0.00
@@ -2909,9 +2320,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Low Income Food Deficit Countries (LIFDCs),901,group,2010 onwards,5.98,2.65,0.65,1.65,0.83,0.13,0.03,0.05,0.00
 2020,Low Income Food Deficit Countries (LIFDCs),901,group,2010 onwards,5.72,2.57,0.56,1.53,0.88,0.12,0.03,0.03,0.00
 2021,Low Income Food Deficit Countries (LIFDCs),901,group,2010 onwards,5.87,2.63,0.60,1.63,0.84,0.12,0.03,0.03,0.00
-2022,Low Income Food Deficit Countries (LIFDCs),901,group,2010 onwards,5.73,2.56,0.59,1.59,0.82,0.11,0.03,0.03,0.00
-2023,Low Income Food Deficit Countries (LIFDCs),901,group,2010 onwards,5.59,2.50,0.57,1.55,0.80,0.11,0.03,0.03,0.00
-2024,Low Income Food Deficit Countries (LIFDCs),901,group,2010 onwards,5.45,2.44,0.56,1.51,0.78,0.11,0.03,0.03,0.00
 2010,Melanesia,054,group,2010 onwards,18.98,1.44,0.55,14.72,1.68,0.26,0.02,0.24,0.07
 2011,Melanesia,054,group,2010 onwards,18.91,1.48,0.63,13.64,2.66,0.25,0.03,0.17,0.05
 2012,Melanesia,054,group,2010 onwards,18.99,1.38,0.88,13.19,2.82,0.29,0.03,0.36,0.04
@@ -2924,9 +2332,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Melanesia,054,group,2010 onwards,16.69,1.25,0.68,13.37,0.75,0.21,0.04,0.34,0.05
 2020,Melanesia,054,group,2010 onwards,14.58,1.22,0.78,11.50,0.53,0.15,0.02,0.34,0.03
 2021,Melanesia,054,group,2010 onwards,11.28,1.18,0.97,8.24,0.39,0.12,0.03,0.32,0.03
-2022,Melanesia,054,group,2010 onwards,11.08,1.16,0.95,8.10,0.38,0.12,0.03,0.31,0.03
-2023,Melanesia,054,group,2010 onwards,10.89,1.14,0.94,7.96,0.37,0.12,0.03,0.31,0.03
-2024,Melanesia,054,group,2010 onwards,10.70,1.12,0.92,7.82,0.37,0.11,0.03,0.30,0.03
 2010,Micronesia (region),057,group,2010 onwards,72.73,0.11,20.91,48.75,0.60,1.87,0.02,0.04,0.44
 2011,Micronesia (region),057,group,2010 onwards,72.97,0.07,17.32,53.02,0.89,1.25,0.01,0.07,0.34
 2012,Micronesia (region),057,group,2010 onwards,73.55,0.28,15.92,55.42,0.54,0.96,0.02,0.09,0.32
@@ -2939,9 +2344,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Micronesia (region),057,group,2010 onwards,59.49,0.45,6.34,38.31,13.10,0.66,0.34,0.23,0.07
 2020,Micronesia (region),057,group,2010 onwards,59.33,0.52,6.33,39.42,12.20,0.37,0.24,0.23,0.02
 2021,Micronesia (region),057,group,2010 onwards,59.37,0.43,6.67,38.45,12.72,0.50,0.32,0.27,0.00
-2022,Micronesia (region),057,group,2010 onwards,59.11,0.43,6.64,38.28,12.67,0.50,0.32,0.27,0.00
-2023,Micronesia (region),057,group,2010 onwards,58.85,0.43,6.61,38.11,12.61,0.50,0.32,0.26,0.00
-2024,Micronesia (region),057,group,2010 onwards,58.61,0.42,6.59,37.96,12.56,0.50,0.32,0.26,0.00
 2010,Middle Africa,017,group,2010 onwards,9.92,3.52,1.64,3.39,1.12,0.21,0.02,0.01,0.00
 2011,Middle Africa,017,group,2010 onwards,11.14,3.43,1.82,4.28,1.39,0.20,0.02,0.01,0.00
 2012,Middle Africa,017,group,2010 onwards,11.55,3.32,1.91,4.51,1.56,0.22,0.02,0.01,0.00
@@ -2954,9 +2356,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Middle Africa,017,group,2010 onwards,9.44,2.83,1.54,4.08,0.74,0.25,0.01,0.00,0.00
 2020,Middle Africa,017,group,2010 onwards,8.50,2.52,1.49,3.56,0.69,0.23,0.00,0.00,0.00
 2021,Middle Africa,017,group,2010 onwards,9.11,2.59,1.71,3.98,0.59,0.23,0.01,0.00,0.00
-2022,Middle Africa,017,group,2010 onwards,8.84,2.51,1.66,3.86,0.58,0.23,0.01,0.00,0.00
-2023,Middle Africa,017,group,2010 onwards,8.57,2.43,1.61,3.74,0.56,0.22,0.01,0.00,0.00
-2024,Middle Africa,017,group,2010 onwards,8.29,2.36,1.56,3.62,0.54,0.21,0.01,0.00,0.00
 2010,Net Food Importing Developing Countries (NFIDCs),902,group,2010 onwards,10.83,5.79,0.82,2.28,1.37,0.33,0.06,0.16,0.02
 2011,Net Food Importing Developing Countries (NFIDCs),902,group,2010 onwards,11.06,6.01,0.87,2.31,1.37,0.30,0.04,0.16,0.01
 2012,Net Food Importing Developing Countries (NFIDCs),902,group,2010 onwards,11.11,5.91,0.84,2.52,1.37,0.30,0.07,0.10,0.01
@@ -2969,9 +2368,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Net Food Importing Developing Countries (NFIDCs),902,group,2010 onwards,11.95,6.48,0.94,2.81,1.26,0.27,0.07,0.12,0.01
 2020,Net Food Importing Developing Countries (NFIDCs),902,group,2010 onwards,11.69,6.44,0.89,2.65,1.26,0.26,0.08,0.10,0.01
 2021,Net Food Importing Developing Countries (NFIDCs),902,group,2010 onwards,11.46,6.29,0.96,2.57,1.21,0.28,0.07,0.08,0.01
-2022,Net Food Importing Developing Countries (NFIDCs),902,group,2010 onwards,11.24,6.17,0.94,2.52,1.19,0.27,0.06,0.08,0.01
-2023,Net Food Importing Developing Countries (NFIDCs),902,group,2010 onwards,11.02,6.05,0.92,2.47,1.17,0.27,0.06,0.08,0.01
-2024,Net Food Importing Developing Countries (NFIDCs),902,group,2010 onwards,10.81,5.93,0.90,2.42,1.15,0.26,0.06,0.08,0.01
 2010,Northern Africa,015,group,2010 onwards,14.98,5.67,2.32,5.57,0.74,0.54,0.10,0.04,0.00
 2011,Northern Africa,015,group,2010 onwards,14.62,5.96,2.58,4.76,0.76,0.45,0.06,0.04,0.00
 2012,Northern Africa,015,group,2010 onwards,13.12,5.10,1.90,4.99,0.65,0.32,0.12,0.04,0.00
@@ -2984,9 +2380,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Northern Africa,015,group,2010 onwards,15.91,6.43,2.96,5.77,0.35,0.22,0.13,0.05,0.00
 2020,Northern Africa,015,group,2010 onwards,14.47,5.77,3.01,4.95,0.40,0.19,0.11,0.04,0.00
 2021,Northern Africa,015,group,2010 onwards,13.22,5.50,2.99,4.17,0.16,0.24,0.13,0.03,0.00
-2022,Northern Africa,015,group,2010 onwards,13.01,5.41,2.94,4.10,0.15,0.24,0.13,0.03,0.00
-2023,Northern Africa,015,group,2010 onwards,12.82,5.34,2.90,4.04,0.15,0.23,0.13,0.03,0.00
-2024,Northern Africa,015,group,2010 onwards,12.66,5.26,2.86,3.99,0.15,0.23,0.13,0.03,0.00
 2010,Northern America,021,group,2010 onwards,21.94,4.42,4.23,3.29,0.26,6.13,0.32,3.24,0.05
 2011,Northern America,021,group,2010 onwards,21.65,4.29,4.47,3.16,0.14,6.00,0.28,3.25,0.05
 2012,Northern America,021,group,2010 onwards,21.49,4.85,4.37,3.16,0.14,5.69,0.31,2.90,0.07
@@ -2999,9 +2392,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Northern America,021,group,2010 onwards,22.22,5.21,4.48,2.78,0.15,6.17,0.49,2.88,0.07
 2020,Northern America,021,group,2010 onwards,22.01,5.20,4.21,3.03,0.23,6.46,0.35,2.45,0.07
 2021,Northern America,021,group,2010 onwards,23.70,5.77,4.35,2.41,0.23,7.36,0.52,3.00,0.06
-2022,Northern America,021,group,2010 onwards,23.59,5.74,4.33,2.40,0.23,7.33,0.51,2.98,0.06
-2023,Northern America,021,group,2010 onwards,23.44,5.71,4.30,2.39,0.23,7.28,0.51,2.97,0.06
-2024,Northern America,021,group,2010 onwards,23.30,5.67,4.27,2.37,0.23,7.23,0.51,2.95,0.06
 2010,Northern Europe,154,group,2010 onwards,24.22,4.36,8.07,6.17,0.34,4.05,0.12,1.08,0.01
 2011,Northern Europe,154,group,2010 onwards,24.73,4.45,8.16,6.12,0.35,4.31,0.16,1.17,0.03
 2012,Northern Europe,154,group,2010 onwards,24.26,4.52,8.46,5.68,0.22,4.22,0.18,0.97,0.01
@@ -3014,9 +2404,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Northern Europe,154,group,2010 onwards,22.74,4.87,7.70,5.04,0.24,3.94,0.18,0.75,0.01
 2020,Northern Europe,154,group,2010 onwards,22.39,5.05,7.50,5.00,0.20,3.73,0.15,0.76,0.01
 2021,Northern Europe,154,group,2010 onwards,22.24,4.91,6.98,5.05,0.17,4.09,0.18,0.85,0.01
-2022,Northern Europe,154,group,2010 onwards,22.07,4.87,6.92,5.01,0.17,4.06,0.18,0.85,0.01
-2023,Northern Europe,154,group,2010 onwards,21.89,4.83,6.87,4.97,0.17,4.03,0.18,0.84,0.01
-2024,Northern Europe,154,group,2010 onwards,21.76,4.80,6.83,4.94,0.17,4.01,0.17,0.83,0.01
 2010,Oceania,009,group,2010 onwards,25.78,1.94,6.73,8.21,2.14,3.63,0.64,2.19,0.30
 2011,Oceania,009,group,2010 onwards,25.33,2.16,6.19,8.09,2.27,3.48,0.65,2.14,0.35
 2012,Oceania,009,group,2010 onwards,25.00,3.07,5.89,7.72,2.16,3.33,0.78,1.89,0.17
@@ -3029,9 +2416,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Oceania,009,group,2010 onwards,22.90,3.13,4.80,8.23,1.50,2.59,0.90,1.65,0.09
 2020,Oceania,009,group,2010 onwards,21.87,2.99,4.76,7.52,1.46,2.66,0.77,1.44,0.28
 2021,Oceania,009,group,2010 onwards,21.41,3.24,4.86,6.44,1.49,2.66,0.83,1.80,0.09
-2022,Oceania,009,group,2010 onwards,21.18,3.20,4.81,6.37,1.48,2.63,0.82,1.78,0.09
-2023,Oceania,009,group,2010 onwards,20.94,3.17,4.75,6.30,1.46,2.60,0.81,1.76,0.08
-2024,Oceania,009,group,2010 onwards,20.69,3.13,4.70,6.23,1.44,2.57,0.80,1.74,0.08
 2010,Polynesia,061,group,2010 onwards,48.92,0.62,0.47,29.35,9.52,4.90,0.17,2.97,0.92
 2011,Polynesia,061,group,2010 onwards,48.46,0.65,0.38,29.08,10.03,4.16,0.18,2.15,1.84
 2012,Polynesia,061,group,2010 onwards,49.53,1.43,1.35,28.26,9.42,3.68,0.27,3.29,1.83
@@ -3044,9 +2428,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Polynesia,061,group,2010 onwards,45.03,1.10,1.10,28.52,8.65,2.47,0.24,2.24,0.70
 2020,Polynesia,061,group,2010 onwards,44.60,0.86,1.20,29.07,8.13,1.70,0.10,2.84,0.69
 2021,Polynesia,061,group,2010 onwards,46.31,1.17,1.26,30.96,6.98,2.46,0.20,2.92,0.35
-2022,Polynesia,061,group,2010 onwards,46.20,1.17,1.25,30.88,6.97,2.46,0.20,2.92,0.35
-2023,Polynesia,061,group,2010 onwards,46.09,1.17,1.25,30.81,6.95,2.45,0.20,2.91,0.35
-2024,Polynesia,061,group,2010 onwards,45.98,1.17,1.25,30.73,6.93,2.45,0.20,2.90,0.34
 2010,Small Island Developing States (SIDS),722,group,2010 onwards,12.75,1.14,1.27,6.45,2.84,0.66,0.06,0.29,0.03
 2011,Small Island Developing States (SIDS),722,group,2010 onwards,13.11,0.94,1.28,6.57,3.09,0.77,0.09,0.35,0.04
 2012,Small Island Developing States (SIDS),722,group,2010 onwards,12.77,1.05,1.30,6.41,2.74,0.72,0.09,0.43,0.04
@@ -3059,9 +2440,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Small Island Developing States (SIDS),722,group,2010 onwards,13.97,1.33,1.75,7.66,1.87,0.79,0.13,0.40,0.03
 2020,Small Island Developing States (SIDS),722,group,2010 onwards,13.70,1.15,1.77,7.70,1.92,0.71,0.09,0.33,0.02
 2021,Small Island Developing States (SIDS),722,group,2010 onwards,12.87,1.11,2.04,6.69,1.82,0.76,0.10,0.33,0.02
-2022,Small Island Developing States (SIDS),722,group,2010 onwards,12.76,1.10,2.02,6.63,1.80,0.75,0.10,0.33,0.02
-2023,Small Island Developing States (SIDS),722,group,2010 onwards,12.65,1.09,2.01,6.57,1.78,0.75,0.10,0.33,0.02
-2024,Small Island Developing States (SIDS),722,group,2010 onwards,12.54,1.08,1.99,6.52,1.77,0.74,0.10,0.32,0.02
 2010,South America,005,group,2010 onwards,9.53,2.31,2.33,2.71,0.44,0.64,0.33,0.69,0.08
 2011,South America,005,group,2010 onwards,10.30,2.50,2.60,2.98,0.42,0.70,0.32,0.70,0.07
 2012,South America,005,group,2010 onwards,10.56,2.91,2.54,3.00,0.55,0.69,0.42,0.40,0.06
@@ -3074,9 +2452,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,South America,005,group,2010 onwards,10.55,3.26,1.99,3.11,0.38,0.73,0.21,0.78,0.09
 2020,South America,005,group,2010 onwards,10.41,3.28,1.67,3.20,0.35,0.75,0.32,0.75,0.09
 2021,South America,005,group,2010 onwards,10.73,3.31,1.74,3.23,0.42,0.95,0.22,0.80,0.07
-2022,South America,005,group,2010 onwards,10.68,3.29,1.73,3.21,0.41,0.95,0.22,0.80,0.07
-2023,South America,005,group,2010 onwards,10.62,3.27,1.72,3.19,0.41,0.94,0.22,0.79,0.07
-2024,South America,005,group,2010 onwards,10.56,3.26,1.71,3.18,0.41,0.94,0.22,0.79,0.07
 2010,South-eastern Asia,035,group,2010 onwards,31.96,12.24,2.84,9.48,4.20,1.53,0.78,0.79,0.10
 2011,South-eastern Asia,035,group,2010 onwards,32.64,12.78,2.94,9.74,3.78,1.63,0.89,0.61,0.28
 2012,South-eastern Asia,035,group,2010 onwards,33.21,13.36,3.10,9.25,3.82,1.89,0.92,0.75,0.13
@@ -3089,9 +2464,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,South-eastern Asia,035,group,2010 onwards,38.42,16.60,2.99,8.62,5.06,2.92,1.18,0.97,0.09
 2020,South-eastern Asia,035,group,2010 onwards,37.18,15.67,2.69,8.61,4.88,2.84,1.23,1.13,0.14
 2021,South-eastern Asia,035,group,2010 onwards,37.70,15.51,3.91,9.41,3.49,3.09,1.26,0.92,0.11
-2022,South-eastern Asia,035,group,2010 onwards,37.43,15.40,3.88,9.35,3.47,3.06,1.25,0.92,0.11
-2023,South-eastern Asia,035,group,2010 onwards,37.15,15.29,3.85,9.28,3.44,3.04,1.24,0.91,0.10
-2024,South-eastern Asia,035,group,2010 onwards,36.89,15.18,3.82,9.21,3.42,3.02,1.23,0.90,0.10
 2010,Southern Africa,018,group,2010 onwards,5.68,0.16,1.45,3.34,0.13,0.28,0.06,0.27,0.00
 2011,Southern Africa,018,group,2010 onwards,5.50,0.17,1.73,2.66,0.10,0.36,0.12,0.36,0.00
 2012,Southern Africa,018,group,2010 onwards,7.09,0.18,1.97,4.04,0.11,0.33,0.17,0.28,0.00
@@ -3104,9 +2476,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Southern Africa,018,group,2010 onwards,6.19,0.35,2.31,2.88,0.16,0.30,0.13,0.06,0.00
 2020,Southern Africa,018,group,2010 onwards,5.33,0.29,2.29,2.29,0.09,0.20,0.14,0.03,0.00
 2021,Southern Africa,018,group,2010 onwards,5.69,0.30,2.46,2.48,0.08,0.27,0.07,0.03,0.00
-2022,Southern Africa,018,group,2010 onwards,5.61,0.30,2.42,2.44,0.08,0.27,0.07,0.03,0.00
-2023,Southern Africa,018,group,2010 onwards,5.53,0.30,2.39,2.41,0.08,0.26,0.07,0.03,0.00
-2024,Southern Africa,018,group,2010 onwards,5.46,0.29,2.36,2.38,0.08,0.26,0.07,0.03,0.00
 2010,Southern Asia,034,group,2010 onwards,6.56,4.60,0.35,0.82,0.47,0.28,0.01,0.03,0.01
 2011,Southern Asia,034,group,2010 onwards,6.25,4.28,0.34,0.88,0.35,0.35,0.01,0.05,0.00
 2012,Southern Asia,034,group,2010 onwards,6.92,4.78,0.41,0.88,0.37,0.40,0.00,0.06,0.00
@@ -3119,9 +2488,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Southern Asia,034,group,2010 onwards,9.21,6.81,0.60,0.96,0.33,0.42,0.03,0.06,0.00
 2020,Southern Asia,034,group,2010 onwards,9.27,7.11,0.37,0.88,0.34,0.48,0.02,0.06,0.00
 2021,Southern Asia,034,group,2010 onwards,9.66,7.45,0.39,0.86,0.40,0.49,0.01,0.06,0.00
-2022,Southern Asia,034,group,2010 onwards,9.56,7.38,0.39,0.85,0.39,0.49,0.01,0.06,0.00
-2023,Southern Asia,034,group,2010 onwards,9.47,7.31,0.38,0.84,0.39,0.48,0.01,0.06,0.00
-2024,Southern Asia,034,group,2010 onwards,9.37,7.23,0.38,0.83,0.38,0.48,0.01,0.05,0.00
 2010,Southern Europe,039,group,2010 onwards,30.64,3.42,9.68,5.66,1.42,2.59,3.01,4.81,0.05
 2011,Southern Europe,039,group,2010 onwards,31.07,3.32,9.79,5.77,1.36,2.45,2.74,5.60,0.04
 2012,Southern Europe,039,group,2010 onwards,29.23,3.19,9.47,5.54,1.13,2.29,2.69,4.89,0.02
@@ -3134,9 +2500,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Southern Europe,039,group,2010 onwards,31.21,3.26,10.08,7.11,1.27,2.42,3.07,4.00,0.01
 2020,Southern Europe,039,group,2010 onwards,28.90,2.90,9.70,6.14,1.14,2.19,2.78,4.03,0.03
 2021,Southern Europe,039,group,2010 onwards,30.20,3.04,9.64,6.29,1.25,2.62,3.14,4.22,0.01
-2022,Southern Europe,039,group,2010 onwards,30.25,3.04,9.66,6.30,1.25,2.62,3.15,4.22,0.01
-2023,Southern Europe,039,group,2010 onwards,30.30,3.05,9.67,6.31,1.25,2.63,3.15,4.23,0.01
-2024,Southern Europe,039,group,2010 onwards,30.39,3.06,9.70,6.33,1.26,2.64,3.16,4.24,0.01
 2010,Western Africa,011,group,2010 onwards,13.32,2.82,3.61,5.69,1.08,0.05,0.01,0.05,0.00
 2011,Western Africa,011,group,2010 onwards,14.34,2.94,3.66,6.40,1.19,0.09,0.02,0.04,0.00
 2012,Western Africa,011,group,2010 onwards,12.93,2.85,2.82,5.91,1.18,0.10,0.02,0.04,0.00
@@ -3149,9 +2512,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Western Africa,011,group,2010 onwards,11.33,3.11,1.72,5.56,0.72,0.17,0.02,0.04,0.00
 2020,Western Africa,011,group,2010 onwards,11.31,2.98,1.81,5.52,0.79,0.17,0.01,0.03,0.00
 2021,Western Africa,011,group,2010 onwards,10.96,2.99,1.51,5.39,0.87,0.16,0.01,0.03,0.00
-2022,Western Africa,011,group,2010 onwards,10.72,2.93,1.48,5.27,0.85,0.16,0.01,0.02,0.00
-2023,Western Africa,011,group,2010 onwards,10.47,2.86,1.44,5.15,0.83,0.16,0.01,0.02,0.00
-2024,Western Africa,011,group,2010 onwards,10.24,2.80,1.41,5.03,0.81,0.15,0.01,0.02,0.00
 2010,Western Asia,145,group,2010 onwards,7.51,1.42,2.17,2.67,0.75,0.25,0.06,0.19,0.00
 2011,Western Asia,145,group,2010 onwards,7.22,1.46,2.10,2.43,0.76,0.23,0.06,0.18,0.00
 2012,Western Asia,145,group,2010 onwards,7.99,2.10,1.77,3.00,0.46,0.26,0.07,0.33,0.00
@@ -3164,9 +2524,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Western Asia,145,group,2010 onwards,7.52,2.01,1.60,2.69,0.38,0.49,0.10,0.23,0.02
 2020,Western Asia,145,group,2010 onwards,7.50,1.99,1.66,2.85,0.31,0.39,0.06,0.15,0.11
 2021,Western Asia,145,group,2010 onwards,7.20,1.98,1.74,2.37,0.40,0.43,0.07,0.14,0.07
-2022,Western Asia,145,group,2010 onwards,7.06,1.94,1.70,2.33,0.39,0.42,0.07,0.13,0.07
-2023,Western Asia,145,group,2010 onwards,6.91,1.90,1.67,2.28,0.38,0.41,0.07,0.13,0.07
-2024,Western Asia,145,group,2010 onwards,6.80,1.87,1.64,2.24,0.38,0.41,0.07,0.13,0.07
 2010,Western Europe,155,group,2010 onwards,23.01,4.43,7.17,4.87,0.47,2.44,0.24,3.32,0.07
 2011,Western Europe,155,group,2010 onwards,23.22,4.24,7.23,5.19,0.50,2.33,0.26,3.42,0.06
 2012,Western Europe,155,group,2010 onwards,22.19,4.38,7.08,4.99,0.42,2.17,0.31,2.79,0.04
@@ -3179,9 +2536,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,Western Europe,155,group,2010 onwards,21.36,4.49,7.27,4.35,0.34,2.09,0.47,2.33,0.02
 2020,Western Europe,155,group,2010 onwards,20.79,4.49,6.68,4.50,0.32,2.14,0.43,2.21,0.02
 2021,Western Europe,155,group,2010 onwards,21.55,4.57,6.75,4.72,0.28,2.30,0.45,2.46,0.02
-2022,Western Europe,155,group,2010 onwards,21.44,4.55,6.71,4.69,0.28,2.29,0.45,2.45,0.02
-2023,Western Europe,155,group,2010 onwards,21.33,4.52,6.68,4.67,0.28,2.28,0.45,2.44,0.02
-2024,Western Europe,155,group,2010 onwards,21.30,4.52,6.67,4.66,0.28,2.28,0.45,2.44,0.02
 2010,World,001,group,2010 onwards,18.41,6.67,2.76,3.22,1.14,1.66,0.47,2.30,0.19
 2011,World,001,group,2010 onwards,18.50,6.74,2.78,3.22,1.11,1.69,0.48,2.28,0.19
 2012,World,001,group,2010 onwards,18.74,7.01,2.75,3.16,1.02,1.74,0.50,2.38,0.16
@@ -3194,9 +2548,6 @@ year,area,area_code,area_type,series,all_fish_kg,freshwater_fish_kg,bottom_livin
 2019,World,001,group,2010 onwards,20.56,8.33,2.65,3.05,1.15,2.22,0.45,2.52,0.18
 2020,World,001,group,2010 onwards,20.26,8.24,2.44,2.94,1.23,2.23,0.45,2.53,0.19
 2021,World,001,group,2010 onwards,20.52,8.36,2.49,2.95,1.05,2.39,0.49,2.58,0.21
-2022,World,001,group,2010 onwards,20.35,8.29,2.47,2.93,1.04,2.37,0.49,2.55,0.20
-2023,World,001,group,2010 onwards,20.17,8.22,2.45,2.90,1.03,2.35,0.48,2.53,0.20
-2024,World,001,group,2010 onwards,20.00,8.15,2.43,2.88,1.02,2.33,0.48,2.51,0.20
 1961,Afghanistan,004,country,1961 to 2013,0.03,0.03,,,,,,,
 1962,Afghanistan,004,country,1961 to 2013,0.03,0.03,,,,,,,
 1963,Afghanistan,004,country,1961 to 2013,0.03,0.03,,,,,,,
