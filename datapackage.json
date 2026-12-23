@@ -1,7 +1,7 @@
 {
   "name": "fish-consumption-by-country",
   "title": "Fish and Seafood per Person by Country",
-  "description": "China now has as much fish and seafood per person as Japan, about 42 kg a year. In 1970 China had 4 kg and Japan 61. Fish and seafood available per person in about 180 countries and territories up to 2021, 140 of them back to 1961.",
+  "description": "China has as much fish and seafood per person as Japan, about 42 kg in 2021. In 1970 China had 4 kg and Japan 61. Fish and seafood available per person in about 180 countries and territories up to 2021, about 140 of them back to 1961.",
   "keywords": [
     "fish consumption by country",
     "seafood consumption by country",
@@ -261,7 +261,7 @@
     },
     {
       "name": "countries-latest",
-      "title": "Iceland had 91 kg of fish and seafood per person in 2021, four times the world average",
+      "title": "Iceland had 91 kg of fish and seafood per person in 2021, over four times the world average",
       "description": "Kilograms available per person in 2021, in 12 selected countries and the world.",
       "resources": [
         "fish-per-person"
